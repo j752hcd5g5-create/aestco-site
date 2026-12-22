@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>International Tender & RFP Bid Packs — Aesthetic Coherence</title>
+<meta name="description" content="Fixed-fee B2B tender and RFP bid pack preparation for EU, UK, US, GCC (UAE & Saudi Arabia), Australia, and New Zealand markets.">
+<style>
+:root{
+  --navy:#14213d;
+  --navy-deep:#0f192f;
+  --slate:#2b3a55;
+  --paper:#faf7f2;
+  --surface:#ffffff;
+  --surface-alt:#f3eee5;
+  --ink:#1c1c1c;
+  --muted:#5b6170;
+  --line:#e4ddd2;
+  --accent:#b8894a;
+  --accent-dark:#9a7038;
+  --accent-soft:#f6efe3;
+  --radius:10px;
+  --shadow:0 2px 16px rgba(20,33,61,.05);
+  --maxw:1080px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{font-size:16px;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  font-size:16.5px;
+  line-height:1.65;
+  overflow-x:hidden;
+}
+a{color:var(--navy);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent-dark)}
+h1,h2,.serif,.brand-name,.step-num{font-family:Georgia,"Iowan Old Style","Times New Roman",serif}
+h1,h2,h3,h4{color:var(--navy);margin:0 0 12px}
+h2{font-size:clamp(24px,3.2vw,32px);font-weight:400;line-height:1.2;letter-spacing:-.01em;margin-bottom:20px}
+h3{font-size:19px;font-weight:600;line-height:1.3}
+p{margin:0 0 16px}
+p:last-child{margin-bottom:0}
+ul{margin:0 0 16px;padding-left:20px}
+li{margin-bottom:6px}
+.muted{color:var(--muted)}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+
+/* Sticky Editorial Header */
+.site-header{
+  background:rgba(250,247,242,.96);
+  border-bottom:1px solid var(--line);
+  position:sticky;
+  top:0;
+  z-index:30;
+}
+.header-inner{
+  max-width:var(--maxw);
+  margin:0 auto;
+  padding:16px 24px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  flex-wrap:wrap;
+}
+.brand{
+  text-decoration:none;
+  display:inline-flex;
+  flex-direction:column;
+  gap:2px;
+}
+.brand-name{
+  font-size:17px;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--navy);
+  font-weight:600;
+}
+.brand-sub{
+  font-size:11.5px;
+  letter-spacing:.04em;
+  color:var(--muted);
+}
+.site-nav{
+  display:flex;
+  align-items:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+.site-nav a{
+  text-decoration:none;
+  font-size:14px;
+  font-weight:500;
+  color:var(--slate);
+  padding:4px 0;
+  border-bottom:2px solid transparent;
+  transition:color .15s,border-color .15s;
+}
+.site-nav a:hover{color:var(--navy);border-bottom-color:var(--line)}
+.site-nav a[aria-current="page"]{color:var(--navy);font-weight:600;border-bottom-color:var(--accent)}
+
+/* Main Container & Breadcrumb */
+.page-main{padding:28px 0 64px}
+.breadcrumb{
+  font-size:13px;
+  color:var(--muted);
+  margin:0 0 18px;
+  display:flex;
+  align-items:center;
+  gap:8px;
+  flex-wrap:wrap;
+}
+.breadcrumb a{color:var(--muted);text-decoration:none}
+.breadcrumb a:hover{color:var(--navy);text-decoration:underline}
+
+/* Hero Card */
+.hero{
+  background:linear-gradient(135deg,var(--navy) 0%,#1d2e4f 100%);
+  color:#f4f1ea;
+  border-radius:14px;
+  padding:clamp(32px,5vw,58px) clamp(24px,4.5vw,52px);
+  margin-bottom:36px;
+  box-shadow:var(--shadow);
+}
+.kicker{
+  display:inline-block;
+  font-size:11.5px;
+  font-weight:600;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:#e4c590;
+  margin-bottom:14px;
+}
+.hero h1{
+  color:#ffffff;
+  font-size:clamp(30px,4.4vw,46px);
+  font-weight:400;
+  line-height:1.12;
+  letter-spacing:-.015em;
+  max-width:22ch;
+  margin:0 0 18px;
+}
+.hero p.lead{
+  color:#d7dfec;
+  font-size:clamp(16px,1.8vw,18.5px);
+  line-height:1.6;
+  max-width:64ch;
+  margin:0 0 26px;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+
+/* Buttons */
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  background:var(--accent);
+  color:#ffffff;
+  padding:12px 22px;
+  border-radius:6px;
+  text-decoration:none;
+  font-size:14.5px;
+  font-weight:600;
+  border:1.5px solid var(--accent);
+  cursor:pointer;
+  transition:background .15s,border-color .15s;
+}
+.btn:hover{background:var(--accent-dark);border-color:var(--accent-dark);color:#ffffff}
+.btn-outline-light{
+  background:transparent;
+  color:#ffffff;
+  border-color:rgba(255,255,255,.35);
+}
+.btn-outline-light:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.65);color:#ffffff}
+.btn-navy{background:var(--navy);border-color:var(--navy);color:#ffffff}
+.btn-navy:hover{background:var(--slate);border-color:var(--slate);color:#ffffff}
+
+/* Metric Strip */
+.metric-strip{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:16px;
+  margin-bottom:44px;
+}
+.metric-card{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:20px 22px;
+  box-shadow:var(--shadow);
+}
+.metric-label{
+  font-size:12px;
+  font-weight:600;
+  text-transform:uppercase;
+  letter-spacing:.08em;
+  color:var(--muted);
+  margin-bottom:6px;
+}
+.metric-value{
+  font-family:Georgia,"Iowan Old Style","Times New Roman",serif;
+  font-size:23px;
+  color:var(--navy);
+  line-height:1.25;
+  margin-bottom:4px;
+}
+.metric-note{font-size:13.5px;color:var(--muted);margin:0}
+
+/* Sections & Cards */
+.section{padding:44px 0;border-top:1px solid var(--line)}
+.section:first-of-type{border-top:none;padding-top:8px}
+.section-head{max-width:66ch;margin-bottom:28px}
+.section-eyebrow{
+  font-size:11.5px;
+  font-weight:600;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--accent-dark);
+  margin-bottom:8px;
+}
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.card{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:28px;
+  box-shadow:var(--shadow);
+  display:flex;
+  flex-direction:column;
+}
+.card-accent{border-top:3px solid var(--navy)}
+.card-gold{border-top:3px solid var(--accent)}
+.step-num{
+  font-size:14px;
+  letter-spacing:.1em;
+  color:var(--accent-dark);
+  margin-bottom:10px;
+}
+.card-fee{
+  font-size:14.5px;
+  font-weight:600;
+  color:var(--slate);
+  margin:8px 0 14px;
+  padding-bottom:12px;
+  border-bottom:1px solid var(--line);
+}
+.card-foot{
+  margin-top:auto;
+  padding-top:16px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  font-size:14px;
+  font-weight:600;
+}
+.card-link{
+  color:var(--navy);
+  text-decoration:none;
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+}
+.card-link:hover{color:var(--accent-dark)}
+
+/* Callout & Notice */
+.callout{
+  background:var(--surface-alt);
+  border:1px solid var(--line);
+  border-left:3px solid var(--accent);
+  border-radius:var(--radius);
+  padding:20px 24px;
+  margin:20px 0;
+  font-size:15px;
+}
+.callout strong{color:var(--navy)}
+
+/* Details / FAQ */
+details{
+  border-bottom:1px solid var(--line);
+  padding:16px 0;
+}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{
+  cursor:pointer;
+  font-weight:600;
+  color:var(--navy);
+  list-style:none;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:16px;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--accent-dark);font-size:20px;font-weight:400;line-height:1}
+details[open] summary::after{content:"−"}
+details p{margin-top:10px;color:var(--muted);max-width:74ch;font-size:15px}
+
+/* Pricing Table / Comparison */
+.pricing-list{list-style:none;padding:0;margin:0}
+.pricing-list li{
+  padding:10px 0;
+  border-bottom:1px solid var(--line);
+  display:flex;
+  justify-content:space-between;
+  gap:16px;
+  font-size:15px;
+}
+.pricing-list li:last-child{border-bottom:none}
+
+/* Footer */
+.site-footer{
+  background:var(--navy);
+  color:#c9d2e2;
+  padding:48px 0 36px;
+  font-size:13.5px;
+  line-height:1.65;
+}
+.site-footer a{color:#f4f1ea;text-decoration-color:rgba(244,241,234,.4)}
+.site-footer a:hover{color:#e4c590}
+.footer-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:32px;
+  padding-bottom:28px;
+  border-bottom:1px solid rgba(255,255,255,.12);
+}
+.footer-title{
+  font-family:Georgia,"Iowan Old Style","Times New Roman",serif;
+  color:#ffffff;
+  font-size:15px;
+  letter-spacing:.04em;
+  margin:0 0 10px;
+}
+.footer-links{list-style:none;padding:0;margin:0}
+.footer-links li{margin-bottom:6px}
+.footer-bottom{
+  padding-top:20px;
+  font-size:12.5px;
+  color:#9eaac0;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  gap:12px;
+}
+
+@media(max-width:680px){
+  .header-inner{padding:14px 18px}
+  .wrap{padding:0 18px}
+  .site-nav{gap:12px}
+  .site-nav a{font-size:13.5px}
+  .card{padding:22px}
+}
+</style>
+</head>
+<body>
+<header class="site-header no-print">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <span class="brand-name">Aesthetic Coherence</span>
+      <span class="brand-sub">Operational Diagnostics, Compliance &amp; Commercial Automation</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation"><a href="/">Overview</a><a href="/accessibility/">Accessibility</a><a href="/tenders/" aria-current="page">Tenders</a><a href="/diagnostics/">Diagnostics</a><a href="/matchmaking/">Matchmaking</a><a href="/call-xray/">Call X-Ray</a></nav>
+  </div>
+</header>
+<main class="page-main">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Aesthetic Coherence</a> <span>/</span> <span>International Tender &amp; RFP Bid Packs</span>
+    </nav>
+
+    <section class="hero">
+      <span class="kicker">Practice 02 · Public &amp; Enterprise Procurement</span>
+      <h1>International Tender &amp; RFP Bid Packs</h1>
+      <p class="lead">For suppliers bidding on public-sector and enterprise tenders across the EU, UK, US, GCC (UAE &amp; Saudi Arabia), Australia, and New Zealand. Structured compliance matrices, capability statements, and submission-ready bid packs delivered within 5 business days.</p>
+      <div class="hero-actions">
+        <a class="btn" href="mailto:tenders@aestco.com?subject=Tender%20Bid%20Pack%20Inquiry">Contact tenders@aestco.com</a>
+        <a class="btn btn-outline-light" href="#pricing">View Regional Pricing</a>
+      </div>
+    </section>
+
+    <div class="metric-strip">
+      <div class="metric-card">
+        <div class="metric-label">Fixed Multi-Currency Fee</div>
+        <div class="metric-value">€690 · $750 USD</div>
+        <p class="metric-note">Also A$1,150 AUD · NZ$1,300 NZD — paid upfront</p>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Turnaround</div>
+        <div class="metric-value">5 Business Days</div>
+        <p class="metric-note">Digital DOCX, PDF &amp; CSV pack via email</p>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Dedicated Desk</div>
+        <div class="metric-value">Async Email</div>
+        <p class="metric-note"><a href="mailto:tenders@aestco.com">tenders@aestco.com</a> · 2-business-day SLA</p>
+      </div>
+    </div>
+
+    <section id="pricing" class="section">
+      <div class="section-head">
+        <div class="section-eyebrow">Scope &amp; Markets</div>
+        <h2>Structured bid documentation built for evaluator scoring</h2>
+      </div>
+      <div class="grid-2">
+        <div class="card card-accent">
+          <h3>Deliverables Included</h3>
+          <ul>
+            <li><strong>Structured Compliance Matrix:</strong> Requirement-by-requirement mapping of mandatory technical, commercial, and governance criteria.</li>
+            <li><strong>Capability Statements:</strong> Concise, buyer-aligned company profile, methodology, and delivery assurance narratives.</li>
+            <li><strong>Submission-Ready Bid Pack:</strong> Cleanly formatted DOCX and PDF draft structured to the issuer's evaluation rubric, with explicit placeholders for confidential pricing and signatures.</li>
+            <li><strong>Confidentiality Assurance:</strong> Client RFP documents and commercial profiles are handled strictly for bid preparation and never reused, published, or shared with third parties.</li>
+          </ul>
+        </div>
+        <div class="card card-gold">
+          <h3>Regional Fixed Pricing</h3>
+          <ul class="pricing-list">
+            <li><span>European Union (EU)</span><strong>€690 EUR</strong></li>
+            <li><span>United States &amp; GCC (UAE / Saudi Arabia)</span><strong>$750 USD</strong></li>
+            <li><span>Australia</span><strong>A$1,150 AUD</strong></li>
+            <li><span>New Zealand</span><strong>NZ$1,300 NZD</strong></li>
+            <li><span>United Kingdom</span><strong>€690 EUR / $750 USD eq.</strong></li>
+          </ul>
+          <p class="muted" style="margin-top:14px;font-size:14px">Fixed fee, paid upfront. Full refund if cancelled prior to drafting start; one round of scoped factual revisions included.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div class="section-eyebrow">Regional Alignment</div>
+        <h2>Market-specific procurement conventions</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <h3>GCC (UAE &amp; Saudi Arabia)</h3>
+          <p class="muted">Separate UAE and Saudi Arabia framing, strict confidentiality handling, and clear technical-vs-commercial envelope structure.</p>
+        </div>
+        <div class="card">
+          <h3>EU &amp; UK Public Sector</h3>
+          <p class="muted">Alignment with TED/Find a Tender evaluation criteria, quality-price weighting, and GDPR/ESG compliance sections.</p>
+        </div>
+        <div class="card">
+          <h3>US, Australia &amp; New Zealand</h3>
+          <p class="muted">Structured response matrices matching state, municipal, federal, AusTender, and GETS RFP evaluation formats.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="site-footer no-print">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-title">Aesthetic Coherence</div>
+        <p>Eenmanszaak · KvK 82087040 · VAT / BTW-id NL003639351B98 · Moordrecht, Netherlands.</p>
+        <p>Operating company for specialist B2B &amp; digital ventures.</p>
+        <p>Async B2B desk: <a href="mailto:hello@aestco.com">hello@aestco.com</a> (2 business days).</p>
+      </div>
+      <div>
+        <div class="footer-title">B2B Practices</div>
+        <ul class="footer-links">
+          <li><a href="/">Overview</a></li>
+          <li><a href="/accessibility/">US ADA Title II Accessibility</a></li>
+          <li><a href="/tenders/">International Tender &amp; RFP Bid Packs</a></li>
+          <li><a href="/diagnostics/">Operational Bottleneck Diagnosis</a></li>
+          <li><a href="/matchmaking/">Cross-Industry Partner Matchmaking</a></li>
+          <li><a href="/call-xray/">14-Day Call Reality X-Ray &amp; Phone Systems</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-title">Privacy &amp; AI Governance</div>
+        <p><strong>AVG / GDPR Privacy Notice:</strong> Client and inquiry data is used strictly to deliver ordered B2B services or requested proposals and is never sold or shared with third parties. Explicit opt-in consent is required prior to outreach.</p>
+        <p><strong>EU AI Act Art. 50 Disclosure:</strong> Any AI-assisted drafting, transcription, or analysis used in client engagements is explicitly disclosed and human-reviewed prior to delivery. Client-side diagnostic scoring uses deterministic arithmetic rules.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Aesthetic Coherence · Moordrecht, Netherlands</span>
+      <span>Fixed-scope B2B delivery · Email-only desks · Zero third-party ad trackers</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

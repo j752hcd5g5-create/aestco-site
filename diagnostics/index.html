@@ -1,0 +1,1542 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Operational Bottleneck Diagnosis — Aesthetic Coherence</title>
+<meta name="description" content="Interactive 10–12 question branching Socratic bottleneck scorecard with deterministic client-side scoring and a printable 1-page leak report.">
+<style>
+:root{
+  --navy:#14213d;
+  --navy-deep:#0f192f;
+  --slate:#2b3a55;
+  --paper:#faf7f2;
+  --surface:#ffffff;
+  --surface-alt:#f3eee5;
+  --ink:#1c1c1c;
+  --muted:#5b6170;
+  --line:#e4ddd2;
+  --accent:#b8894a;
+  --accent-dark:#9a7038;
+  --accent-soft:#f6efe3;
+  --radius:10px;
+  --shadow:0 2px 16px rgba(20,33,61,.05);
+  --maxw:1080px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{font-size:16px;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+  font-size:16.5px;
+  line-height:1.65;
+  overflow-x:hidden;
+}
+a{color:var(--navy);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent-dark)}
+h1,h2,.serif,.brand-name,.step-num{font-family:Georgia,"Iowan Old Style","Times New Roman",serif}
+h1,h2,h3,h4{color:var(--navy);margin:0 0 12px}
+h2{font-size:clamp(24px,3.2vw,32px);font-weight:400;line-height:1.2;letter-spacing:-.01em;margin-bottom:20px}
+h3{font-size:19px;font-weight:600;line-height:1.3}
+p{margin:0 0 16px}
+p:last-child{margin-bottom:0}
+ul{margin:0 0 16px;padding-left:20px}
+li{margin-bottom:6px}
+.muted{color:var(--muted)}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+
+/* Sticky Editorial Header */
+.site-header{
+  background:rgba(250,247,242,.96);
+  border-bottom:1px solid var(--line);
+  position:sticky;
+  top:0;
+  z-index:30;
+}
+.header-inner{
+  max-width:var(--maxw);
+  margin:0 auto;
+  padding:16px 24px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  flex-wrap:wrap;
+}
+.brand{
+  text-decoration:none;
+  display:inline-flex;
+  flex-direction:column;
+  gap:2px;
+}
+.brand-name{
+  font-size:17px;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--navy);
+  font-weight:600;
+}
+.brand-sub{
+  font-size:11.5px;
+  letter-spacing:.04em;
+  color:var(--muted);
+}
+.site-nav{
+  display:flex;
+  align-items:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+.site-nav a{
+  text-decoration:none;
+  font-size:14px;
+  font-weight:500;
+  color:var(--slate);
+  padding:4px 0;
+  border-bottom:2px solid transparent;
+  transition:color .15s,border-color .15s;
+}
+.site-nav a:hover{color:var(--navy);border-bottom-color:var(--line)}
+.site-nav a[aria-current="page"]{color:var(--navy);font-weight:600;border-bottom-color:var(--accent)}
+
+/* Main Container & Breadcrumb */
+.page-main{padding:28px 0 64px}
+.breadcrumb{
+  font-size:13px;
+  color:var(--muted);
+  margin:0 0 18px;
+  display:flex;
+  align-items:center;
+  gap:8px;
+  flex-wrap:wrap;
+}
+.breadcrumb a{color:var(--muted);text-decoration:none}
+.breadcrumb a:hover{color:var(--navy);text-decoration:underline}
+
+/* Hero Card */
+.hero{
+  background:linear-gradient(135deg,var(--navy) 0%,#1d2e4f 100%);
+  color:#f4f1ea;
+  border-radius:14px;
+  padding:clamp(32px,5vw,58px) clamp(24px,4.5vw,52px);
+  margin-bottom:36px;
+  box-shadow:var(--shadow);
+}
+.kicker{
+  display:inline-block;
+  font-size:11.5px;
+  font-weight:600;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:#e4c590;
+  margin-bottom:14px;
+}
+.hero h1{
+  color:#ffffff;
+  font-size:clamp(30px,4.4vw,46px);
+  font-weight:400;
+  line-height:1.12;
+  letter-spacing:-.015em;
+  max-width:22ch;
+  margin:0 0 18px;
+}
+.hero p.lead{
+  color:#d7dfec;
+  font-size:clamp(16px,1.8vw,18.5px);
+  line-height:1.6;
+  max-width:64ch;
+  margin:0 0 26px;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+
+/* Buttons */
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  background:var(--accent);
+  color:#ffffff;
+  padding:12px 22px;
+  border-radius:6px;
+  text-decoration:none;
+  font-size:14.5px;
+  font-weight:600;
+  border:1.5px solid var(--accent);
+  cursor:pointer;
+  transition:background .15s,border-color .15s;
+}
+.btn:hover{background:var(--accent-dark);border-color:var(--accent-dark);color:#ffffff}
+.btn-outline-light{
+  background:transparent;
+  color:#ffffff;
+  border-color:rgba(255,255,255,.35);
+}
+.btn-outline-light:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.65);color:#ffffff}
+.btn-navy{background:var(--navy);border-color:var(--navy);color:#ffffff}
+.btn-navy:hover{background:var(--slate);border-color:var(--slate);color:#ffffff}
+
+/* Metric Strip */
+.metric-strip{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:16px;
+  margin-bottom:44px;
+}
+.metric-card{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:20px 22px;
+  box-shadow:var(--shadow);
+}
+.metric-label{
+  font-size:12px;
+  font-weight:600;
+  text-transform:uppercase;
+  letter-spacing:.08em;
+  color:var(--muted);
+  margin-bottom:6px;
+}
+.metric-value{
+  font-family:Georgia,"Iowan Old Style","Times New Roman",serif;
+  font-size:23px;
+  color:var(--navy);
+  line-height:1.25;
+  margin-bottom:4px;
+}
+.metric-note{font-size:13.5px;color:var(--muted);margin:0}
+
+/* Sections & Cards */
+.section{padding:44px 0;border-top:1px solid var(--line)}
+.section:first-of-type{border-top:none;padding-top:8px}
+.section-head{max-width:66ch;margin-bottom:28px}
+.section-eyebrow{
+  font-size:11.5px;
+  font-weight:600;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--accent-dark);
+  margin-bottom:8px;
+}
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.card{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:28px;
+  box-shadow:var(--shadow);
+  display:flex;
+  flex-direction:column;
+}
+.card-accent{border-top:3px solid var(--navy)}
+.card-gold{border-top:3px solid var(--accent)}
+.step-num{
+  font-size:14px;
+  letter-spacing:.1em;
+  color:var(--accent-dark);
+  margin-bottom:10px;
+}
+.card-fee{
+  font-size:14.5px;
+  font-weight:600;
+  color:var(--slate);
+  margin:8px 0 14px;
+  padding-bottom:12px;
+  border-bottom:1px solid var(--line);
+}
+.card-foot{
+  margin-top:auto;
+  padding-top:16px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  font-size:14px;
+  font-weight:600;
+}
+.card-link{
+  color:var(--navy);
+  text-decoration:none;
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+}
+.card-link:hover{color:var(--accent-dark)}
+
+/* Callout & Notice */
+.callout{
+  background:var(--surface-alt);
+  border:1px solid var(--line);
+  border-left:3px solid var(--accent);
+  border-radius:var(--radius);
+  padding:20px 24px;
+  margin:20px 0;
+  font-size:15px;
+}
+.callout strong{color:var(--navy)}
+
+/* Details / FAQ */
+details{
+  border-bottom:1px solid var(--line);
+  padding:16px 0;
+}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{
+  cursor:pointer;
+  font-weight:600;
+  color:var(--navy);
+  list-style:none;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:16px;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--accent-dark);font-size:20px;font-weight:400;line-height:1}
+details[open] summary::after{content:"−"}
+details p{margin-top:10px;color:var(--muted);max-width:74ch;font-size:15px}
+
+/* Pricing Table / Comparison */
+.pricing-list{list-style:none;padding:0;margin:0}
+.pricing-list li{
+  padding:10px 0;
+  border-bottom:1px solid var(--line);
+  display:flex;
+  justify-content:space-between;
+  gap:16px;
+  font-size:15px;
+}
+.pricing-list li:last-child{border-bottom:none}
+
+/* Footer */
+.site-footer{
+  background:var(--navy);
+  color:#c9d2e2;
+  padding:48px 0 36px;
+  font-size:13.5px;
+  line-height:1.65;
+}
+.site-footer a{color:#f4f1ea;text-decoration-color:rgba(244,241,234,.4)}
+.site-footer a:hover{color:#e4c590}
+.footer-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:32px;
+  padding-bottom:28px;
+  border-bottom:1px solid rgba(255,255,255,.12);
+}
+.footer-title{
+  font-family:Georgia,"Iowan Old Style","Times New Roman",serif;
+  color:#ffffff;
+  font-size:15px;
+  letter-spacing:.04em;
+  margin:0 0 10px;
+}
+.footer-links{list-style:none;padding:0;margin:0}
+.footer-links li{margin-bottom:6px}
+.footer-bottom{
+  padding-top:20px;
+  font-size:12.5px;
+  color:#9eaac0;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  gap:12px;
+}
+
+@media(max-width:680px){
+  .header-inner{padding:14px 18px}
+  .wrap{padding:0 18px}
+  .site-nav{gap:12px}
+  .site-nav a{font-size:13.5px}
+  .card{padding:22px}
+}
+
+/* Diagnostic Interactive Components (harmonized with Aesthetic Coherence Hub) */
+.hidden{display:none !important}
+.diag-card{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:clamp(24px,3.5vw,38px);
+  box-shadow:var(--shadow);
+  margin-bottom:24px;
+}
+.diag-card.top-rule{border-top:3px solid var(--navy)}
+.buckets-preview{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:14px;
+  margin:22px 0 26px;
+}
+.bucket-mini{
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-left:3px solid var(--accent);
+  border-radius:8px;
+  padding:14px 16px;
+}
+.bucket-mini strong{display:block;color:var(--navy);font-size:14.5px;margin-bottom:4px}
+.bucket-mini span{font-size:13px;color:var(--muted);line-height:1.45;display:block}
+
+.setup-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:18px 0 20px}
+.field label{display:block;font-size:13px;font-weight:600;color:var(--navy);margin-bottom:6px}
+.field input,.field select{
+  width:100%;
+  padding:11px 13px;
+  border:1px solid var(--line);
+  border-radius:6px;
+  background:#fff;
+  color:var(--ink);
+  font:inherit;
+  font-size:15px;
+}
+.field input:focus,.field select:focus{outline:2px solid var(--accent);border-color:var(--accent)}
+
+.btn-accent{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn-accent:hover{background:var(--accent-dark);border-color:var(--accent-dark);color:#fff}
+.btn-secondary{
+  display:inline-flex;align-items:center;justify-content:center;
+  background:#fff;color:var(--navy);border:1.5px solid var(--line);
+  padding:11px 18px;border-radius:6px;font:inherit;font-size:14px;font-weight:600;cursor:pointer;
+}
+.btn-secondary:hover{border-color:var(--navy);background:var(--paper)}
+
+.progress-wrap{margin-bottom:22px}
+.progress-meta{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--muted);margin-bottom:8px}
+.step-tag{
+  display:inline-block;background:var(--accent-soft);color:var(--navy);
+  border:1px solid var(--line);padding:3px 10px;border-radius:999px;font-size:12px;font-weight:600;
+}
+.progress-track{height:7px;background:var(--line);border-radius:999px;overflow:hidden}
+.progress-fill{height:100%;background:var(--accent);width:10%;transition:width .25s ease}
+
+.q-prompt{font-family:Georgia,"Iowan Old Style","Times New Roman",serif;font-size:clamp(21px,2.8vw,27px);font-weight:400;line-height:1.25;margin:0 0 10px;color:var(--navy)}
+.socratic-note{font-size:14.5px;color:var(--muted);border-left:2px solid var(--accent);padding-left:14px;margin:0 0 20px;font-style:italic}
+.num-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:10px 0}
+.num-input{max-width:170px;padding:12px 14px;border:1.5px solid var(--line);border-radius:6px;font-size:18px;font-weight:600;color:var(--navy);background:#fff}
+.num-input:focus{outline:2px solid var(--accent);border-color:var(--accent)}
+.num-unit{font-size:14.5px;color:var(--muted);font-weight:500}
+.choice-list{display:grid;gap:10px;margin:10px 0}
+.choice-item{
+  display:flex;align-items:flex-start;gap:12px;padding:14px 16px;
+  border:1.5px solid var(--line);border-radius:8px;background:#fff;cursor:pointer;
+  transition:border-color .15s,background .15s;
+}
+.choice-item:hover{border-color:var(--accent);background:var(--paper)}
+.choice-item.selected{border-color:var(--navy);background:var(--accent-soft)}
+.choice-item input{margin-top:4px;accent-color:var(--navy)}
+.choice-title{display:block;font-weight:600;color:var(--navy);font-size:15px}
+.choice-sub{display:block;font-size:13.5px;color:var(--muted);margin-top:2px}
+.error-msg{color:#9b2226;font-size:13.5px;font-weight:600;margin:10px 0 0}
+.wizard-nav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:26px;padding-top:18px;border-top:1px solid var(--line)}
+
+/* Report Sheet */
+.report-actions{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.report-actions-group{display:flex;gap:10px;flex-wrap:wrap}
+.report-sheet{
+  background:#fff;border:1px solid var(--line);border-top:4px solid var(--navy);
+  border-radius:var(--radius);padding:clamp(24px,4vw,40px);box-shadow:var(--shadow);
+}
+.report-header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;border-bottom:2px solid var(--navy);padding-bottom:16px;margin-bottom:18px}
+.report-brand{font-family:Georgia,serif;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-dark);font-weight:600}
+.report-title{font-family:Georgia,serif;font-size:clamp(22px,3vw,28px);font-weight:400;color:var(--navy);margin:4px 0 0}
+.meta-row{font-size:13px;color:var(--muted);text-align:right}
+.disclaimer-bar{
+  background:var(--accent-soft);border:1px solid var(--line);border-left:3px solid var(--accent);
+  border-radius:6px;padding:10px 14px;font-size:13px;color:var(--navy);margin-bottom:20px;
+}
+.kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-bottom:22px}
+.kpi-box{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:14px 16px}
+.kpi-label{font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600}
+.kpi-val{font-family:Georgia,serif;font-size:21px;color:var(--navy);margin-top:4px}
+.kpi-sub{font-size:12px;color:var(--muted);margin-top:2px}
+.scores-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-bottom:22px}
+.score-card{border:1px solid var(--line);border-radius:8px;padding:14px 16px;background:#fff}
+.meter-label{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;font-weight:600;color:var(--navy);margin-bottom:8px}
+.meter-track{height:8px;background:var(--line);border-radius:999px;overflow:hidden;margin-bottom:8px}
+.meter-fill{height:100%;border-radius:999px}
+.sev-high{background:#9b2226}.sev-mod{background:var(--accent)}.sev-low{background:#2d6a4f}
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+.badge-high{background:#fdecea;color:#9b2226}.badge-mod{background:var(--accent-soft);color:#7a531d}.badge-low{background:#e7f4ec;color:#1f513b}
+.top2-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-bottom:22px}
+.top2-card{border:1px solid var(--line);border-left:3px solid var(--navy);border-radius:8px;padding:16px 18px;background:var(--paper)}
+.quickwin-box{background:var(--navy);color:#f4f1ea;border-radius:10px;padding:22px 24px;margin-bottom:20px}
+.quickwin-box h3{color:#e4c590;margin:0 0 8px;font-size:16px}
+.quickwin-box p{color:#d7dfec;font-size:14.5px;margin:0 0 10px}
+.report-cta-row{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:16px;border-top:1px solid var(--line)}
+.cta-panel{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:var(--radius);padding:24px 28px;margin-top:20px;box-shadow:var(--shadow)}
+.consent-row{display:flex;align-items:flex-start;gap:10px;font-size:13.5px;color:var(--muted);margin:14px 0 16px;cursor:pointer}
+.consent-row input{margin-top:4px;accent-color:var(--navy)}
+.staged-confirm{margin-top:16px;padding:14px 16px;background:#eef6f0;border:1px solid #b7dfc4;border-radius:8px;color:#1b4332;font-size:14px}
+
+@media print{
+  @page{size:A4 portrait;margin:12mm}
+  body{background:#fff !important;font-size:10pt !important;line-height:1.4 !important}
+  header,footer,.no-print,#intro-view,#wizard-view,.report-actions,#audit-cta-panel,.hero,.breadcrumb{display:none !important}
+  .page-main{padding:0 !important}
+  .wrap{max-width:none !important;padding:0 !important}
+  .report-sheet{border:none !important;box-shadow:none !important;padding:0 !important}
+  .disclaimer-bar{padding:6px 10px;margin-bottom:10px;font-size:8.5pt}
+  .meter-fill,.kpi-box,.quickwin-box,.disclaimer-bar{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<header class="site-header no-print">
+  <div class="header-inner">
+    <a class="brand" href="/">
+      <span class="brand-name">Aesthetic Coherence</span>
+      <span class="brand-sub">Operational Diagnostics, Compliance &amp; Commercial Automation</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation"><a href="/">Overview</a><a href="/accessibility/">Accessibility</a><a href="/tenders/">Tenders</a><a href="/diagnostics/" aria-current="page">Diagnostics</a><a href="/matchmaking/">Matchmaking</a><a href="/call-xray/">Call X-Ray</a></nav>
+  </div>
+</header>
+<main class="page-main">
+  <div class="wrap">
+    <nav class="breadcrumb no-print" aria-label="Breadcrumb">
+      <a href="/">Aesthetic Coherence</a> <span>/</span> <span>Operational Bottleneck Diagnosis</span>
+    </nav>
+
+    <section class="hero no-print">
+      <span class="kicker">Practice 03 · Deterministic Self-Serve Diagnostic</span>
+      <h1>Operational Bottleneck Diagnosis</h1>
+      <p class="lead">Walk through 10 to 12 branching Socratic questions across Owner Dependency, Phone &amp; Admin Drag, Unused Capacity, and Margin &amp; Cash Leaks. Generate a printable 1-Page Bottleneck &amp; Leak Report in under 3 minutes — 100% client-side with zero data transmitted.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#intro-view">Begin Scorecard</a>
+        <a class="btn btn-outline-light" href="mailto:hello@aestco.com?subject=Operational%20Bottleneck%20Audit%20Inquiry">Desk: hello@aestco.com</a>
+      </div>
+    </section>
+
+    <!-- INTRO VIEW -->
+    <section id="intro-view" class="diag-card top-rule" aria-labelledby="intro-heading">
+      <h1 id="intro-heading" class="hero-title">Socratic Bottleneck Diagnosis Scorecard</h1>
+      <p class="lead">Answer 10 to 12 branching questions about how work actually moves through your business. In 3 minutes, turn your own operational numbers into a printable <strong>1-Page Bottleneck &amp; Leak Report</strong>.</p>
+
+      <div class="buckets-preview" aria-label="Four diagnostic buckets">
+        <div class="bucket-mini"><strong>1. Owner Dependency</strong><span>Decision queues &amp; 14-day absence risk</span></div>
+        <div class="bucket-mini"><strong>2. Phone &amp; Admin Drag</strong><span>Inbox triage, quoting &amp; missed leads</span></div>
+        <div class="bucket-mini"><strong>3. Unused Capacity</strong><span>Idle team hours, slots &amp; off-peak troughs</span></div>
+        <div class="bucket-mini"><strong>4. Margin &amp; Cash Leaks</strong><span>Scope creep, rework &amp; slow receivables</span></div>
+      </div>
+
+      <div class="setup-grid">
+        <div class="field">
+          <label for="biz-name">Business name (optional, appears on your 1-page report)</label>
+          <input id="biz-name" type="text" maxlength="80" placeholder="e.g. Northstar Technical Services">
+        </div>
+        <div class="field">
+          <label for="currency-select">Reporting currency</label>
+          <select id="currency-select">
+            <option value="EUR" selected>EUR (€)</option>
+            <option value="USD">USD ($)</option>
+          </select>
+        </div>
+      </div>
+
+      <p class="sans" style="font-size:13.5px;color:var(--muted);margin:0 0 20px">
+        100% client-side in your browser — zero external trackers, zero paid APIs, and nothing is transmitted. All financial figures in the report are <strong>owner-input estimates (illustrative, not audited financials)</strong>. <strong>EU AI Act Art. 50 Disclosure:</strong> Scoring uses deterministic client-side rule-based arithmetic with no live AI decision-making; any subsequent AI-assisted analysis in a paid engagement is explicitly disclosed and human-reviewed.
+      </p>
+
+      <button id="start-btn" type="button" class="btn btn-accent">Start Diagnosis &rarr;</button>
+    </section>
+
+    <!-- WIZARD VIEW -->
+    <section id="wizard-view" class="diag-card top-rule hidden" aria-live="polite" aria-labelledby="q-prompt">
+      <div class="progress-wrap">
+        <div class="progress-meta">
+          <span id="bucket-tag" class="step-tag">Bucket</span>
+          <span id="progress-text">Question 1 of 11</span>
+        </div>
+        <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="10" id="progress-bar">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+      </div>
+
+      <h2 id="q-prompt" class="q-prompt"></h2>
+      <p id="q-socratic" class="socratic-note"></p>
+
+      <div id="q-body"></div>
+      <p id="q-error" class="error-msg hidden" role="alert"></p>
+
+      <div class="wizard-nav">
+        <button id="back-btn" type="button" class="btn-secondary">&larr; Back</button>
+        <button id="next-btn" type="button" class="btn">Next &rarr;</button>
+      </div>
+    </section>
+
+    <!-- REPORT VIEW -->
+    <section id="report-view" class="hidden" aria-labelledby="report-title">
+      <div class="report-actions no-print">
+        <button id="restart-btn" type="button" class="btn-secondary">&larr; Adjust Answers</button>
+        <div class="report-actions-group">
+          <button id="print-btn" type="button" class="btn">Print / Save as PDF</button>
+          <button id="dl-html-btn" type="button" class="btn-secondary">Download 1-Page HTML</button>
+          <button id="dl-md-btn" type="button" class="btn-secondary">Download Summary (.md)</button>
+        </div>
+      </div>
+
+      <article id="report-sheet" class="report-sheet"></article>
+
+      <!-- Staged Placeholder CTA Panel (Zero live Stripe / zero live email) -->
+      <div id="audit-cta-panel" class="cta-panel no-print hidden" aria-live="polite">
+        <h3>Staged Placeholder — Paid Diagnostic Audit &amp; Growth Retainer</h3>
+        <p><strong>Not live yet:</strong> No payment link is active and no email is sent from this staged prototype. In production, this step connects to a fixed-fee Bottleneck Audit or Growth Retainer intake via <code>hello@aestco.com</code>.</p>
+        <form id="staged-lead-form" novalidate>
+          <div class="setup-grid" style="margin:12px 0">
+            <div class="field">
+              <label for="lead-name">Your name (optional preview)</label>
+              <input id="lead-name" type="text" maxlength="80" placeholder="Alex van Dijk">
+            </div>
+            <div class="field">
+              <label for="lead-email">Work email (optional preview)</label>
+              <input id="lead-email" type="email" maxlength="120" placeholder="alex@company.com">
+            </div>
+          </div>
+          <label class="consent-row" for="avg-consent">
+            <input type="checkbox" id="avg-consent" name="avg_consent">
+            <span>I give explicit opt-in consent under GDPR (AVG) and the 1 July 2026 Dutch ACM telemarketing opt-in rules for Aesthetic Coherence to use my diagnostic inputs and contact details solely to prepare a scoped B2B audit proposal (no cold calling; unchecked by default; local staging simulation only — no data leaves your browser).</span>
+          </label>
+          <p id="lead-error" class="error-msg hidden" role="alert"></p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <button type="submit" class="btn btn-accent">Simulate Staged Request (No Network Send)</button>
+            <button type="button" id="close-cta-btn" class="btn-secondary">Close Preview</button>
+          </div>
+          <div id="staged-confirm" class="staged-confirm hidden"></div>
+        </form>
+      </div>
+    </section>
+  
+  </div>
+</main>
+<footer class="site-footer no-print">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-title">Aesthetic Coherence</div>
+        <p>Eenmanszaak · KvK 82087040 · VAT / BTW-id NL003639351B98 · Moordrecht, Netherlands.</p>
+        <p>Operating company for specialist B2B &amp; digital ventures.</p>
+        <p>Async B2B desk: <a href="mailto:hello@aestco.com">hello@aestco.com</a> (2 business days).</p>
+      </div>
+      <div>
+        <div class="footer-title">B2B Practices</div>
+        <ul class="footer-links">
+          <li><a href="/">Overview</a></li>
+          <li><a href="/accessibility/">US ADA Title II Accessibility</a></li>
+          <li><a href="/tenders/">International Tender &amp; RFP Bid Packs</a></li>
+          <li><a href="/diagnostics/">Operational Bottleneck Diagnosis</a></li>
+          <li><a href="/matchmaking/">Cross-Industry Partner Matchmaking</a></li>
+          <li><a href="/call-xray/">14-Day Call Reality X-Ray &amp; Phone Systems</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-title">Privacy &amp; AI Governance</div>
+        <p><strong>AVG / GDPR Privacy Notice:</strong> Client and inquiry data is used strictly to deliver ordered B2B services or requested proposals and is never sold or shared with third parties. Explicit opt-in consent is required prior to outreach.</p>
+        <p><strong>EU AI Act Art. 50 Disclosure:</strong> Any AI-assisted drafting, transcription, or analysis used in client engagements is explicitly disclosed and human-reviewed prior to delivery. Client-side diagnostic scoring uses deterministic arithmetic rules.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Aesthetic Coherence · Moordrecht, Netherlands</span>
+      <span>Fixed-scope B2B delivery · Email-only desks · Zero third-party ad trackers</span>
+    </div>
+  </div>
+</footer>
+<script id="diagnostic-engine">
+(function(root) {
+  "use strict";
+
+  var BUCKETS = {
+    owner_dependency: { id: "owner_dependency", name: "Owner Dependency", short: "Owner Dependency" },
+    admin_drag:       { id: "admin_drag",       name: "Phone & Admin Drag", short: "Phone & Admin Drag" },
+    unused_capacity:  { id: "unused_capacity",  name: "Unused Capacity", short: "Unused Capacity" },
+    margin_cash:      { id: "margin_cash",      name: "Margin & Cash Leaks", short: "Margin & Cash Leaks" }
+  };
+
+  var QUESTIONS = [
+    // BUCKET 1: OWNER DEPENDENCY
+    {
+      id: "od_hours",
+      bucket: "owner_dependency",
+      type: "number",
+      min: 0, max: 70, step: 1, defaultVal: 14, suffix: "hrs / week",
+      presets: [4, 12, 22, 35],
+      prompt: "In a typical week, how many hours do you personally spend on routine decisions, approvals, or fixing day-to-day work?",
+      socratic: "Why we ask: When routine sign-offs route through your desk, your personal calendar quietly becomes the company's growth ceiling."
+    },
+    {
+      id: "od_two_weeks",
+      bucket: "owner_dependency",
+      type: "choice",
+      prompt: "If you stepped away for 14 days with zero phone or email access, what would actually break first?",
+      socratic: "Why we ask: The 14-day absence test separates real operating systems from habits that only work because you are watching.",
+      options: [
+        { value: "nothing",  label: "Nothing critical — written playbooks and delegated authority cover daily delivery." },
+        { value: "slowdown", label: "Delivery would slow down and a few client questions would wait, but revenue keeps moving." },
+        { value: "stalls",   label: "Quoting, quality sign-off, or key client work would stall within 48 hours." },
+        { value: "stops",    label: "Operations and cash collection would effectively stop until I returned." }
+      ]
+    },
+    {
+      id: "od_high_blocker",
+      bucket: "owner_dependency",
+      type: "choice",
+      condition: function(a) { return Number(a.od_hours) >= 15 || a.od_two_weeks === "stalls" || a.od_two_weeks === "stops"; },
+      prompt: "Where do team members or clients most often wait on you before they can move forward?",
+      socratic: "Why we ask: Pinpointing the exact approval queue shows which single decision rule will free the most owner hours first.",
+      options: [
+        { value: "pricing_quotes",     label: "Pricing, custom quotes, and scope approvals" },
+        { value: "client_escalations", label: "Client questions, exceptions, and relationship sign-off" },
+        { value: "delivery_qa",        label: "Reviewing team output and final quality checks" },
+        { value: "hiring_cash",        label: "Approving spend, schedules, and day-to-day priorities" }
+      ]
+    },
+    {
+      id: "od_mod_guardrail",
+      bucket: "owner_dependency",
+      type: "choice",
+      condition: function(a) { return !(Number(a.od_hours) >= 15 || a.od_two_weeks === "stalls" || a.od_two_weeks === "stops"); },
+      prompt: "Even though daily work runs reasonably well, what still pulls you back into operations during busy weeks?",
+      socratic: "Why we ask: Moderate bottlenecks stay invisible until volume spikes — catching the trigger prevents future relapse.",
+      options: [
+        { value: "rare_exceptions", label: "Only genuinely rare strategic exceptions" },
+        { value: "unwritten_edge",  label: "Edge cases that live in my head rather than a checklist" },
+        { value: "key_person",      label: "Covering when one key team member is out" },
+        { value: "growth_ceiling",  label: "Onboarding new clients or new staff still requires my personal time" }
+      ]
+    },
+
+    // BUCKET 2: PHONE & ADMIN DRAG
+    {
+      id: "ad_hours",
+      bucket: "admin_drag",
+      type: "number",
+      min: 0, max: 60, step: 1, defaultVal: 12, suffix: "hrs / week",
+      presets: [3, 10, 18, 30],
+      prompt: "Across you and your team, how many hours per week go to phone tag, inbox triage, scheduling, quoting, and chasing admin?",
+      socratic: "Why we ask: Admin drag rarely shows up as its own line on a P&L, yet it quietly consumes billable capacity every week."
+    },
+    {
+      id: "ad_missed_leads",
+      bucket: "admin_drag",
+      type: "choice",
+      prompt: "When a qualified prospect calls or emails while you are busy delivering work, how quickly do they get a structured reply?",
+      socratic: "Why we ask: Slow or inconsistent intake turns paid attention and word-of-mouth into silent revenue leakage.",
+      options: [
+        { value: "under_1h", label: "Within an hour — structured intake or dedicated coverage logs and replies immediately." },
+        { value: "same_day", label: "Same business day, though it depends on who checks the inbox." },
+        { value: "days_late", label: "1–3 days later — we regularly play phone tag or reply after hours." },
+        { value: "lost",     label: "We miss calls or drop follow-ups altogether during busy weeks." }
+      ]
+    },
+    {
+      id: "ad_high_hotspot",
+      bucket: "admin_drag",
+      type: "choice",
+      condition: function(a) { return Number(a.ad_hours) >= 10 || a.ad_missed_leads === "days_late" || a.ad_missed_leads === "lost"; },
+      prompt: "Which single administrative loop eats the most hours every week?",
+      socratic: "Why we ask: Automating one repetitive loop end-to-end beats buying five disconnected tools.",
+      options: [
+        { value: "intake_quoting",       label: "Lead intake, discovery calls, and repetitive quoting" },
+        { value: "scheduling_chasing",   label: "Booking, rescheduling, and chasing clients for missing info" },
+        { value: "invoicing_compliance", label: "Invoicing, timesheets, reminders, and compliance paperwork" }
+      ]
+    },
+
+    // BUCKET 3: UNUSED CAPACITY
+    {
+      id: "uc_idle_pct",
+      bucket: "unused_capacity",
+      type: "number",
+      min: 0, max: 80, step: 1, defaultVal: 15, suffix: "% idle",
+      presets: [5, 15, 25, 40],
+      prompt: "Roughly what percentage of your team's paid hours, equipment, or delivery slots sits idle or under-booked in an average week?",
+      socratic: "Why we ask: Fixed overhead is already paid for. Recovering unused capacity is often the fastest margin expansion available."
+    },
+    {
+      id: "uc_troughs",
+      bucket: "unused_capacity",
+      type: "choice",
+      prompt: "How predictable are your quiet periods or off-peak capacity gaps?",
+      socratic: "Why we ask: Predictable troughs can be filled with structured offers or partner referrals without adding fixed cost.",
+      options: [
+        { value: "steady",           label: "Steady utilization — demand matches capacity closely week to week." },
+        { value: "predictable_gaps", label: "Predictable quiet days or months we haven't systematically filled yet." },
+        { value: "feast_famine",     label: "Feast-or-famine swings: overloaded one week, scrambling to fill slots the next." },
+        { value: "chronic_spare",    label: "Chronically under-utilized — we could handle 30%+ more volume with the same fixed cost." }
+      ]
+    },
+    {
+      id: "uc_asset_type",
+      bucket: "unused_capacity",
+      type: "choice",
+      condition: function(a) { return Number(a.uc_idle_pct) >= 15 || a.uc_troughs !== "steady"; },
+      prompt: "What type of unused capacity is sitting on the table right now?",
+      socratic: "Why we ask: People hours, physical slots, and dormant client lists each require a different low-cost activation play.",
+      options: [
+        { value: "people_hours",   label: "Skilled staff or specialist billable hours" },
+        { value: "physical_slots", label: "Physical venue, equipment, vehicles, or calendar slots" },
+        { value: "warm_list",      label: "Warm past-client database we rarely re-activate or cross-sell" }
+      ]
+    },
+
+    // BUCKET 4: MARGIN & CASH LEAKS
+    {
+      id: "mc_hourly_rate",
+      bucket: "margin_cash",
+      type: "number",
+      min: 25, max: 1000, step: 5, defaultVal: 110, prefixCurrency: true, suffix: "/ hour",
+      presets: [75, 110, 150, 220],
+      prompt: "What is your approximate blended hourly value (or average job value divided by delivery hours)?",
+      socratic: "Why we ask: Using your own rate — rather than a generic benchmark — keeps the illustrative leak estimate grounded in your reality."
+    },
+    {
+      id: "mc_rework_pct",
+      bucket: "margin_cash",
+      type: "number",
+      min: 0, max: 50, step: 1, defaultVal: 10, suffix: "% of work",
+      presets: [3, 10, 18, 25],
+      prompt: "What percentage of delivered work is lost to unbilled scope creep, rework, ad-hoc discounting, or preventable errors?",
+      socratic: "Why we ask: On a 20% net-margin business, a 10% unbilled rework leak quietly cuts real profit in half."
+    },
+    {
+      id: "mc_leak_driver",
+      bucket: "margin_cash",
+      type: "choice",
+      condition: function(a) { return Number(a.mc_rework_pct) >= 8; },
+      prompt: "What is the primary driver behind that rework, scope creep, or margin erosion?",
+      socratic: "Why we ask: Fixing the upstream handoff where scope leaks start stops margin bleed permanently.",
+      options: [
+        { value: "scope_creep",   label: "Unclear proposals / saying yes to extras without change orders" },
+        { value: "rework_errors", label: "Missing checklists causing handoff errors and rework" },
+        { value: "unbilled_time", label: "Unlogged small tasks, revisions, and client support hours" },
+        { value: "discounting",   label: "Ad-hoc discounting to close deals or keep nervous clients happy" }
+      ]
+    },
+    {
+      id: "mc_cash_lag",
+      bucket: "margin_cash",
+      type: "choice",
+      condition: function(a) { return Number(a.mc_rework_pct) < 8; },
+      prompt: "Since rework is relatively contained, how fast do completed jobs turn into cleared cash?",
+      socratic: "Why we ask: Even profitable SMEs feel cash-strapped when invoicing lags or receivables drift past 30 days.",
+      options: [
+        { value: "fast",        label: "Fast — upfront deposits or payment within 14 days via automated billing." },
+        { value: "net30_slow",  label: "Invoices go out late or regularly slip to 30–45 days." },
+        { value: "net60_plus",  label: "60+ day receivables or frequent manual payment chasing." },
+        { value: "upfront_gap", label: "We finance materials/labour upfront and only bill at final delivery." }
+      ]
+    }
+  ];
+
+  function clamp(n, min, max) {
+    var x = Number(n);
+    if (!Number.isFinite(x)) return min;
+    return Math.max(min, Math.min(max, x));
+  }
+
+  function getActiveQuestions(answers) {
+    var a = answers || {};
+    return QUESTIONS.filter(function(q) {
+      return typeof q.condition === "function" ? Boolean(q.condition(a)) : true;
+    });
+  }
+
+  function round50(n) {
+    if (!Number.isFinite(n) || n <= 0) return 0;
+    return Math.round(n / 50) * 50;
+  }
+
+  function severityBand(score) {
+    if (score >= 65) return { label: "High Bottleneck", cls: "high" };
+    if (score >= 35) return { label: "Moderate Drag", cls: "mod" };
+    return { label: "Healthy / Low Drag", cls: "low" };
+  }
+
+  function buildObservation(bucketId, score, a) {
+    if (bucketId === "owner_dependency") {
+      var hrs = clamp(a.od_hours, 0, 70);
+      var mapHigh = {
+        pricing_quotes: "pricing and custom quote approvals",
+        client_escalations: "client escalations and exceptions",
+        delivery_qa: "final quality sign-off on team output",
+        hiring_cash: "day-to-day spend and schedule approvals"
+      };
+      var mapMod = {
+        rare_exceptions: "only rare strategic exceptions",
+        unwritten_edge: "unwritten edge cases that still live in your head",
+        key_person: "covering when a single key team member is absent",
+        growth_ceiling: "onboarding new clients and staff"
+      };
+      if (score >= 65) {
+        return "You spend ~" + hrs + " hrs/wk on routine decisions, and a 14-day absence risks stalling delivery. Your primary queue is " + (mapHigh[a.od_high_blocker] || "routine operational sign-offs") + ".";
+      }
+      if (score >= 35) {
+        return "Routine approvals take ~" + hrs + " hrs/wk. Daily operations survive short absences, but " + (mapHigh[a.od_high_blocker] || mapMod[a.od_mod_guardrail] || "unwritten rules") + " still pulls you back in during spikes.";
+      }
+      return "Low owner bottleneck (~" + hrs + " hrs/wk on routine decisions). Keep lightweight checklists updated so " + (mapMod[a.od_mod_guardrail] || "edge cases") + " stay delegated as volume grows.";
+    }
+
+    if (bucketId === "admin_drag") {
+      var adHrs = clamp(a.ad_hours, 0, 60);
+      var hotMap = {
+        intake_quoting: "lead intake, discovery calls, and repetitive quoting",
+        scheduling_chasing: "booking, rescheduling, and chasing clients for missing info",
+        invoicing_compliance: "invoicing, timesheets, and compliance paperwork"
+      };
+      if (score >= 65) {
+        return "Admin and phone drag consumes ~" + adHrs + " hrs/wk, and inbound prospects face delays or missed replies. The heaviest loop is " + (hotMap[a.ad_high_hotspot] || "manual intake and follow-up") + ".";
+      }
+      if (score >= 35) {
+        return "Admin overhead sits around ~" + adHrs + " hrs/wk with manual handoffs around " + (hotMap[a.ad_high_hotspot] || "inbox triage and follow-up") + ". Standardizing intake will reclaim billable hours quickly.";
+      }
+      return "Lean admin footprint (~" + adHrs + " hrs/wk) with fast inbound response. Protect this baseline as lead volume rises.";
+    }
+
+    if (bucketId === "unused_capacity") {
+      var idle = clamp(a.uc_idle_pct, 0, 80);
+      var assetMap = {
+        people_hours: "skilled team billable hours",
+        physical_slots: "physical venue, equipment, or calendar slots",
+        warm_list: "your warm past-client database"
+      };
+      if (score >= 65) {
+        return "Roughly " + idle + "% of capacity sits idle with recurring troughs. The clearest under-monetized asset is " + (assetMap[a.uc_asset_type] || "unbooked delivery capacity") + ".";
+      }
+      if (score >= 35) {
+        return "About " + idle + "% capacity headroom appears during quiet periods, centered on " + (assetMap[a.uc_asset_type] || "off-peak slots") + ". Targeted off-peak packaging or partner referrals can fill these gaps at near-zero fixed cost.";
+      }
+      return "Utilization is healthy (~" + idle + "% spare buffer), leaving room for quality without heavy idle overhead.";
+    }
+
+    // margin_cash
+    var rework = clamp(a.mc_rework_pct, 0, 50);
+    var leakMap = {
+      scope_creep: "unclear proposals and unbilled extras",
+      rework_errors: "missing handoff checklists causing rework",
+      unbilled_time: "unlogged small tasks and revisions",
+      discounting: "ad-hoc discounting to close or retain clients"
+    };
+    var cashMap = {
+      fast: "clean upfront/fast billing",
+      net30_slow: "delayed invoicing and 30–45 day payment drift",
+      net60_plus: "60+ day receivables and manual chasing",
+      upfront_gap: "funding labour/materials before milestone billing"
+    };
+    if (score >= 65) {
+      return "Estimated " + rework + "% margin erosion, driven primarily by " + (leakMap[a.mc_leak_driver] || "uncontrolled scope and rework") + ". Tightening scope gates protects operating margin immediately.";
+    }
+    if (score >= 35) {
+      return "Moderate margin/cash friction (" + rework + "% rework/leak estimate; " + (leakMap[a.mc_leak_driver] || cashMap[a.mc_cash_lag] || "billing lag") + "). Small contract and checklist fixes yield high-leverage margin gains.";
+    }
+    return "Tight margin discipline (~" + rework + "% rework) paired with " + (cashMap[a.mc_cash_lag] || "healthy cash conversion") + ".";
+  }
+
+  function buildQuickWin(topBucketId, a, currencySymbol) {
+    var rate = clamp(a.mc_hourly_rate, 25, 1000);
+    if (topBucketId === "owner_dependency") {
+      var recLow = Math.max(2, Math.round(clamp(a.od_hours, 0, 70) * 0.30));
+      var recHigh = Math.max(recLow + 1, Math.round(clamp(a.od_hours, 0, 70) * 0.50));
+      return {
+        title: "Delegated Quote & Decision Guardrail Pack + AI SOP Drafter",
+        scope: "Turn your top approval queue (" + (a.od_high_blocker || a.od_mod_guardrail || "routine sign-offs").replace(/_/g, " ") + ") into a 1-page decision matrix with pre-approved price/scope thresholds. Record 3 real examples, convert them into a checklist SOP, and require staff to bring a filled 5-line brief only for true exceptions.",
+        stack: "€0/low-cost stack: structured web form / Tally + Notion/Google Docs SOP + n8n/Zapier exception routing.",
+        hoursEstimate: recLow + "–" + recHigh + " owner hrs/week recovered (≈ " + currencySymbol + round50(recLow * 4.33 * rate).toLocaleString("en-US") + "–" + currencySymbol + round50(recHigh * 4.33 * rate).toLocaleString("en-US") + "/mo owner-input estimate)"
+      };
+    }
+    if (topBucketId === "admin_drag") {
+      var adLow = Math.max(2, Math.round(clamp(a.ad_hours, 0, 60) * 0.35));
+      var adHigh = Math.max(adLow + 1, Math.round(clamp(a.ad_hours, 0, 60) * 0.55));
+      return {
+        title: "Automated 2-Minute Lead Intake, Triage & Quote-Draft Workflow",
+        scope: "Replace phone tag and manual inbox sorting with a single structured intake form that auto-acknowledges prospects in under 60 seconds, gathers mandatory specs/photos upfront, and drafts a scoped quote or booking link automatically.",
+        stack: "€0/low-cost stack: native email rules / M365 shared inbox + n8n workflow + templated quote generator.",
+        hoursEstimate: adLow + "–" + adHigh + " team hrs/week recovered (≈ " + currencySymbol + round50(adLow * 4.33 * rate).toLocaleString("en-US") + "–" + currencySymbol + round50(adHigh * 4.33 * rate).toLocaleString("en-US") + "/mo owner-input estimate)"
+      };
+    }
+    if (topBucketId === "unused_capacity") {
+      var idleHrs = Math.round(40 * (clamp(a.uc_idle_pct, 0, 80) / 100));
+      var capLow = Math.max(2, Math.round(idleHrs * 0.30));
+      var capHigh = Math.max(capLow + 1, Math.round(idleHrs * 0.50));
+      return {
+        title: "Off-Peak Capacity Packaging & Warm-Client Reactivation Sequence",
+        scope: "Package your under-booked " + (a.uc_asset_type || "capacity").replace(/_/g, " ") + " into a fixed-scope off-peak offer (or complementary partner referral bundle) and trigger a 2-step automated check-in to past clients 7 days before predictable troughs.",
+        stack: "€0/low-cost stack: CRM/CSV segment + scheduled n8n reactivation trigger + fixed-fee booking/checkout page.",
+        hoursEstimate: capLow + "–" + capHigh + " billable hrs/week activated per delivery unit (≈ " + currencySymbol + round50(capLow * 4.33 * rate).toLocaleString("en-US") + "–" + currencySymbol + round50(capHigh * 4.33 * rate).toLocaleString("en-US") + "/mo owner-input estimate)"
+      };
+    }
+    // margin_cash
+    var rwHrs = Math.round(40 * (clamp(a.mc_rework_pct, 0, 50) / 100));
+    var mLow = Math.max(2, Math.round(rwHrs * 0.40));
+    var mHigh = Math.max(mLow + 1, Math.round(rwHrs * 0.65));
+    return {
+      title: "Automated Scope-Gate, Change-Order Trigger & Milestone Billing",
+      scope: "Lock every job with a 1-page fixed scope checklist + explicit out-of-scope change-order button before work starts, and automate milestone invoices + polite 7/14/21-day payment reminders.",
+      stack: "€0/low-cost stack: standardized scope template + accounting auto-reminders + n8n handoff checklist gate.",
+      hoursEstimate: mLow + "–" + mHigh + " unbilled/rework hrs/week saved per delivery unit (≈ " + currencySymbol + round50(mLow * 4.33 * rate).toLocaleString("en-US") + "–" + currencySymbol + round50(mHigh * 4.33 * rate).toLocaleString("en-US") + "/mo owner-input estimate)"
+    };
+  }
+
+  function evaluateDiagnostic(rawAnswers, meta) {
+    var a = rawAnswers || {};
+    var m = meta || {};
+    var currency = m.currency === "USD" ? "USD" : "EUR";
+    var sym = currency === "USD" ? "$" : "€";
+
+    var odHours = clamp(a.od_hours, 0, 70);
+    var adHours = clamp(a.ad_hours, 0, 60);
+    var ucIdle  = clamp(a.uc_idle_pct, 0, 80);
+    var rate    = clamp(a.mc_hourly_rate, 25, 1000);
+    var rework  = clamp(a.mc_rework_pct, 0, 50);
+
+    // 1. Owner Dependency (0..100)
+    var odTwoMap = { nothing: 3, slowdown: 16, stalls: 28, stops: 35 };
+    var odHighMap = { pricing_quotes: 10, client_escalations: 9, delivery_qa: 8, hiring_cash: 7 };
+    var odModMap  = { rare_exceptions: 0, unwritten_edge: 5, key_person: 6, growth_ceiling: 7 };
+    var odScore = clamp(
+      Math.min(55, Math.round((odHours / 35) * 55)) +
+      (odTwoMap[a.od_two_weeks] || 0) +
+      (odHighMap[a.od_high_blocker] || odModMap[a.od_mod_guardrail] || 0),
+      0, 100
+    );
+
+    // 2. Phone & Admin Drag (0..100)
+    var adLeadMap = { under_1h: 3, same_day: 14, days_late: 27, lost: 35 };
+    var adHotMap  = { intake_quoting: 10, scheduling_chasing: 9, invoicing_compliance: 8 };
+    var adScore = clamp(
+      Math.min(55, Math.round((adHours / 30) * 55)) +
+      (adLeadMap[a.ad_missed_leads] || 0) +
+      (adHotMap[a.ad_high_hotspot] || 0),
+      0, 100
+    );
+
+    // 3. Unused Capacity (0..100)
+    var ucTroughMap = { steady: 4, predictable_gaps: 19, feast_famine: 29, chronic_spare: 35 };
+    var ucAssetMap  = { people_hours: 9, physical_slots: 10, warm_list: 7 };
+    var ucScore = clamp(
+      Math.min(55, Math.round((ucIdle / 50) * 55)) +
+      (ucTroughMap[a.uc_troughs] || 0) +
+      (ucAssetMap[a.uc_asset_type] || 0),
+      0, 100
+    );
+
+    // 4. Margin & Cash Leaks (0..100)
+    var mcDriverMap = { scope_creep: 32, rework_errors: 30, unbilled_time: 28, discounting: 25 };
+    var mcCashMap   = { fast: 5, net30_slow: 18, net60_plus: 30, upfront_gap: 24 };
+    var mcScore = clamp(
+      Math.min(65, Math.round((rework / 30) * 65)) +
+      (rework >= 8 ? (mcDriverMap[a.mc_leak_driver] || 20) : (mcCashMap[a.mc_cash_lag] || 5)),
+      0, 100
+    );
+
+    // Monthly leak estimates (owner-input illustrative ranges, 4.33 wks/mo)
+    var odLow  = round50(odHours * 4.33 * rate * 0.50);
+    var odHigh = round50(odHours * 4.33 * rate * 0.75);
+
+    var adLow  = round50(adHours * 4.33 * rate * 0.45);
+    var adHigh = round50(adHours * 4.33 * rate * 0.70);
+
+    var ucLow  = round50(40 * (ucIdle / 100) * 4.33 * rate * 0.35);
+    var ucHigh = round50(40 * (ucIdle / 100) * 4.33 * rate * 0.60);
+
+    var mcLow  = round50(40 * (rework / 100) * 4.33 * rate * 0.50);
+    var mcHigh = round50(40 * (rework / 100) * 4.33 * rate * 0.80);
+
+    var buckets = [
+      {
+        id: "owner_dependency",
+        name: BUCKETS.owner_dependency.name,
+        score: odScore,
+        severity: severityBand(odScore),
+        monthlyLow: odLow,
+        monthlyHigh: odHigh,
+        observation: buildObservation("owner_dependency", odScore, a)
+      },
+      {
+        id: "admin_drag",
+        name: BUCKETS.admin_drag.name,
+        score: adScore,
+        severity: severityBand(adScore),
+        monthlyLow: adLow,
+        monthlyHigh: adHigh,
+        observation: buildObservation("admin_drag", adScore, a)
+      },
+      {
+        id: "unused_capacity",
+        name: BUCKETS.unused_capacity.name,
+        score: ucScore,
+        severity: severityBand(ucScore),
+        monthlyLow: ucLow,
+        monthlyHigh: ucHigh,
+        observation: buildObservation("unused_capacity", ucScore, a)
+      },
+      {
+        id: "margin_cash",
+        name: BUCKETS.margin_cash.name,
+        score: mcScore,
+        severity: severityBand(mcScore),
+        monthlyLow: mcLow,
+        monthlyHigh: mcHigh,
+        observation: buildObservation("margin_cash", mcScore, a)
+      }
+    ];
+
+    var ranked = buckets.slice().sort(function(x, y) {
+      if (y.score !== x.score) return y.score - x.score;
+      return y.monthlyHigh - x.monthlyHigh;
+    });
+
+    var monthlyLow  = odLow + adLow + ucLow + mcLow;
+    var monthlyHigh = odHigh + adHigh + ucHigh + mcHigh;
+    var overallScore = Math.round((odScore + adScore + ucScore + mcScore) / 4);
+    var activeQs = getActiveQuestions(a);
+
+    return {
+      meta: {
+        businessName: (m.businessName || "").trim() || "Your Business",
+        currency: currency,
+        symbol: sym,
+        generatedDate: m.generatedDate || new Date().toISOString().slice(0, 10),
+        questionsAnswered: activeQs.length,
+        estimateLabel: "Owner-input estimate (illustrative, not audited financials)"
+      },
+      overallScore: overallScore,
+      overallSeverity: severityBand(overallScore),
+      monthlyLow: monthlyLow,
+      monthlyHigh: monthlyHigh,
+      annualLow: monthlyLow * 12,
+      annualHigh: monthlyHigh * 12,
+      buckets: buckets,
+      top2: [ranked[0], ranked[1]],
+      quickWin: buildQuickWin(ranked[0].id, a, sym)
+    };
+  }
+
+  root.SocraticDiagnosticEngine = {
+    BUCKETS: BUCKETS,
+    QUESTIONS: QUESTIONS,
+    getActiveQuestions: getActiveQuestions,
+    evaluateDiagnostic: evaluateDiagnostic
+  };
+})(typeof window !== "undefined" ? window : globalThis);
+</script>
+<script>
+(function() {
+  "use strict";
+
+  var Engine = window.SocraticDiagnosticEngine;
+  var state = {
+    businessName: "",
+    currency: "EUR",
+    answers: {},
+    stepIndex: 0,
+    lastResult: null
+  };
+
+  var $ = function(id) { return document.getElementById(id); };
+
+  function esc(str) {
+    return String(str)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function fmtMoney(n, sym) {
+    return sym + Math.round(n).toLocaleString("en-US");
+  }
+
+  function showView(viewId) {
+    ["intro-view", "wizard-view", "report-view"].forEach(function(id) {
+      $(id).classList.toggle("hidden", id !== viewId);
+    });
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  function getActive() {
+    return Engine.getActiveQuestions(state.answers);
+  }
+
+  function renderQuestion() {
+    var active = getActive();
+    if (state.stepIndex >= active.length) state.stepIndex = active.length - 1;
+    if (state.stepIndex < 0) state.stepIndex = 0;
+
+    var q = active[state.stepIndex];
+    var pct = Math.round(((state.stepIndex + 1) / active.length) * 100);
+    var sym = state.currency === "USD" ? "$" : "€";
+
+    $("bucket-tag").textContent = Engine.BUCKETS[q.bucket].name;
+    $("progress-text").textContent = "Question " + (state.stepIndex + 1) + " of " + active.length;
+    $("progress-fill").style.width = pct + "%";
+    $("progress-bar").setAttribute("aria-valuenow", String(pct));
+    $("q-prompt").textContent = q.prompt;
+    $("q-socratic").innerHTML = "<b>Socratic check — </b>" + esc(q.socratic.replace(/^Why we ask:s*/i, ""));
+    $("q-error").classList.add("hidden");
+    $("q-error").textContent = "";
+
+    var body = $("q-body");
+    body.innerHTML = "";
+
+    if (q.type === "choice") {
+      var list = document.createElement("div");
+      list.className = "options-list";
+      list.setAttribute("role", "radiogroup");
+      list.setAttribute("aria-labelledby", "q-prompt");
+
+      q.options.forEach(function(opt, idx) {
+        var label = document.createElement("label");
+        label.className = "opt-card" + (state.answers[q.id] === opt.value ? " selected" : "");
+        var input = document.createElement("input");
+        input.type = "radio";
+        input.name = "q_" + q.id;
+        input.value = opt.value;
+        input.checked = state.answers[q.id] === opt.value;
+        input.addEventListener("change", function() {
+          state.answers[q.id] = opt.value;
+          Array.prototype.forEach.call(list.children, function(el) { el.classList.remove("selected"); });
+          label.classList.add("selected");
+          $("q-error").classList.add("hidden");
+        });
+        var span = document.createElement("span");
+        span.className = "opt-text";
+        span.textContent = opt.label;
+        label.appendChild(input);
+        label.appendChild(span);
+        list.appendChild(label);
+        if (idx === 0 && !state.answers[q.id]) {
+          // keep unselected until user chooses
+        }
+      });
+      body.appendChild(list);
+    } else if (q.type === "number") {
+      var currentVal = state.answers[q.id] !== undefined ? state.answers[q.id] : q.defaultVal;
+      state.answers[q.id] = currentVal;
+
+      var wrap = document.createElement("div");
+      wrap.className = "num-input-wrap";
+
+      var box = document.createElement("div");
+      box.className = "num-box";
+
+      if (q.prefixCurrency) {
+        var pre = document.createElement("span");
+        pre.className = "num-prefix";
+        pre.textContent = sym;
+        box.appendChild(pre);
+      }
+
+      var input = document.createElement("input");
+      input.type = "number";
+      input.id = "active-num-input";
+      input.min = String(q.min);
+      input.max = String(q.max);
+      input.step = String(q.step || 1);
+      input.value = String(currentVal);
+      input.setAttribute("aria-label", q.prompt);
+      input.addEventListener("input", function() {
+        state.answers[q.id] = input.value === "" ? "" : Number(input.value);
+        $("q-error").classList.add("hidden");
+      });
+      box.appendChild(input);
+
+      if (q.suffix) {
+        var suf = document.createElement("span");
+        suf.className = "num-suffix";
+        suf.textContent = q.suffix;
+        box.appendChild(suf);
+      }
+
+      wrap.appendChild(box);
+      body.appendChild(wrap);
+
+      if (q.presets && q.presets.length) {
+        var chips = document.createElement("div");
+        chips.className = "chips";
+        q.presets.forEach(function(val) {
+          var btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "chip";
+          btn.textContent = (q.prefixCurrency ? sym : "") + val + (q.suffix ? " " + q.suffix : "");
+          btn.addEventListener("click", function() {
+            input.value = String(val);
+            state.answers[q.id] = val;
+            $("q-error").classList.add("hidden");
+          });
+          chips.appendChild(btn);
+        });
+        body.appendChild(chips);
+      }
+    }
+
+    $("back-btn").textContent = state.stepIndex === 0 ? "← Setup" : "← Back";
+    $("next-btn").textContent = state.stepIndex === active.length - 1 ? "Generate 1-Page Report →" : "Next →";
+  }
+
+  function validateCurrent() {
+    var active = getActive();
+    var q = active[state.stepIndex];
+    var val = state.answers[q.id];
+
+    if (q.type === "choice") {
+      if (!val) {
+        $("q-error").textContent = "Please choose the option that best matches your current operations.";
+        $("q-error").classList.remove("hidden");
+        return false;
+      }
+      return true;
+    }
+
+    var num = Number(val);
+    if (val === "" || val === undefined || !Number.isFinite(num) || num < q.min || num > q.max) {
+      $("q-error").textContent = "Please enter a number between " + q.min + " and " + q.max + ".";
+      $("q-error").classList.remove("hidden");
+      return false;
+    }
+    state.answers[q.id] = num;
+    return true;
+  }
+
+  function renderReport() {
+    var res = Engine.evaluateDiagnostic(state.answers, {
+      businessName: state.businessName,
+      currency: state.currency
+    });
+    state.lastResult = res;
+    var sym = res.meta.symbol;
+
+    var metersHtml = res.buckets.map(function(b) {
+      return '<div class="meter-item">' +
+        '<div class="meter-top">' +
+          '<span class="meter-label">' + esc(b.name) + '</span>' +
+          '<span class="meter-score sev-' + b.severity.cls + '">' + b.score + ' / 100</span>' +
+        '</div>' +
+        '<div class="meter-bar"><div class="meter-fill fill-' + b.severity.cls + '" style="width:' + b.score + '%"></div></div>' +
+        '<div class="meter-foot">' +
+          '<span>' + esc(b.severity.label) + '</span>' +
+          '<span>Est. ' + fmtMoney(b.monthlyLow, sym) + '–' + fmtMoney(b.monthlyHigh, sym) + '/mo*</span>' +
+        '</div>' +
+      '</div>';
+    }).join("");
+
+    var top2Html = res.top2.map(function(b, idx) {
+      return '<div class="bn-card rank-' + (idx + 1) + '">' +
+        '<div class="bn-rank">Priority #' + (idx + 1) + ' Bottleneck · Score ' + b.score + '/100</div>' +
+        '<div class="bn-title">' + esc(b.name) + '</div>' +
+        '<p class="bn-body">' + esc(b.observation) + '</p>' +
+      '</div>';
+    }).join("");
+
+    var sheetHtml =
+      '<div class="report-head">' +
+        '<div>' +
+          '<h1 id="report-title">1-Page Bottleneck &amp; Leak Report</h1>' +
+          '<div class="report-sub sans">Prepared for <strong>' + esc(res.meta.businessName) + '</strong> · Aesthetic Coherence Diagnostic</div>' +
+        '</div>' +
+        '<div class="meta-row">' +
+          '<div>Date: <strong>' + esc(res.meta.generatedDate) + '</strong></div>' +
+          '<div>Path: ' + res.meta.questionsAnswered + ' Socratic questions · Scale: 0 (healthy) – 100 (severe)</div>' +
+        '</div>' +
+      '</div>' +
+
+      '<div class="disclaimer-bar">' +
+        '<strong>Transparency Notice:</strong> All monetary and hour-recovery figures below are <strong>' + esc(res.meta.estimateLabel) + '</strong>, calculated directly from your self-reported inputs.' +
+      '</div>' +
+
+      '<div class="kpi-strip">' +
+        '<div class="kpi-box">' +
+          '<div class="kpi-label">Composite Bottleneck Index</div>' +
+          '<div class="kpi-val sev-' + res.overallSeverity.cls + '">' + res.overallScore + ' / 100</div>' +
+          '<div class="kpi-note">' + esc(res.overallSeverity.label) + '</div>' +
+        '</div>' +
+        '<div class="kpi-box">' +
+          '<div class="kpi-label">Est. Monthly Leak Range*</div>' +
+          '<div class="kpi-val">' + fmtMoney(res.monthlyLow, sym) + ' – ' + fmtMoney(res.monthlyHigh, sym) + '</div>' +
+          '<div class="kpi-note">Owner-input estimate / month</div>' +
+        '</div>' +
+        '<div class="kpi-box">' +
+          '<div class="kpi-label">Est. Annualized Leak Range*</div>' +
+          '<div class="kpi-val">' + fmtMoney(res.annualLow, sym) + ' – ' + fmtMoney(res.annualHigh, sym) + '</div>' +
+          '<div class="kpi-note">Owner-input estimate / 12 months</div>' +
+        '</div>' +
+      '</div>' +
+
+      '<h2 class="section-h">4-Bucket Bottleneck Scorecard (0–100 Severity)</h2>' +
+      '<div class="meters-grid">' + metersHtml + '</div>' +
+
+      '<h2 class="section-h">Top 2 Ranked Bottlenecks</h2>' +
+      '<div class="top2-grid">' + top2Html + '</div>' +
+
+      '<h2 class="section-h">1 Concrete AI / Automation Quick Win (Matched to #1 Bottleneck)</h2>' +
+      '<div class="quickwin-box">' +
+        '<div class="qw-head">' +
+          '<h3 class="qw-title">' + esc(res.quickWin.title) + '</h3>' +
+          '<span class="qw-est">' + esc(res.quickWin.hoursEstimate) + '</span>' +
+        '</div>' +
+        '<p class="qw-desc">' + esc(res.quickWin.scope) + '</p>' +
+        '<div class="qw-meta sans"><strong>Suggested Implementation:</strong> ' + esc(res.quickWin.stack) + '</div>' +
+      '</div>' +
+
+      '<div class="cta-box">' +
+        '<div>' +
+          '<h3>Next Step: Scoped Bottleneck Audit or Growth Retainer</h3>' +
+          '<p>Want a verified workflow audit and fixed-scope automation build for your #1 bottleneck? Desk: hello@aestco.com (Staged placeholder — no live checkout or automated email yet).</p>' +
+        '</div>' +
+        '<a href="#audit-cta" id="open-cta-btn" class="btn btn-accent no-print">Request Paid Audit (Placeholder)</a>' +
+      '</div>' +
+
+      '<div class="formula-foot sans">' +
+        '*Owner-input estimate (illustrative, not audited financials). Monthly ranges combine your reported owner routine hours (50%–75% recoverable), admin drag hours (45%–70% recoverable), idle capacity % (35%–60% of a 40h baseline delivery unit), and rework/leak % (50%–80% of a 40h baseline delivery unit), multiplied by 4.33 weeks/month and your blended hourly rate (' + fmtMoney(state.answers.mc_hourly_rate || 110, sym) + '/hr).' +
+      '</div>';
+
+    $("report-sheet").innerHTML = sheetHtml;
+
+    var openCta = $("open-cta-btn");
+    if (openCta) {
+      openCta.addEventListener("click", function(e) {
+        e.preventDefault();
+        $("audit-cta-panel").classList.remove("hidden");
+        $("audit-cta-panel").scrollIntoView({ behavior: "smooth" });
+      });
+    }
+
+    showView("report-view");
+  }
+
+  function buildMarkdownSummary(res) {
+    var sym = res.meta.symbol;
+    var lines = [
+      "# 1-Page Bottleneck & Leak Report — " + res.meta.businessName,
+      "",
+      "- **Date:** " + res.meta.generatedDate,
+      "- **Prepared by:** Aesthetic Coherence Socratic Diagnostic (Local Staging)",
+      "- **Notice:** " + res.meta.estimateLabel,
+      "- **Composite Bottleneck Index:** " + res.overallScore + "/100 (" + res.overallSeverity.label + ")",
+      "- **Estimated Monthly Leak Range:** " + fmtMoney(res.monthlyLow, sym) + " – " + fmtMoney(res.monthlyHigh, sym) + " (owner-input estimate)",
+      "- **Estimated Annual Leak Range:** " + fmtMoney(res.annualLow, sym) + " – " + fmtMoney(res.annualHigh, sym) + " (owner-input estimate)",
+      "",
+      "## 4-Bucket Scorecard (0 = Healthy, 100 = Severe)",
+      ""
+    ];
+    res.buckets.forEach(function(b) {
+      lines.push("- **" + b.name + ":** " + b.score + "/100 (" + b.severity.label + ") — Est. " + fmtMoney(b.monthlyLow, sym) + "–" + fmtMoney(b.monthlyHigh, sym) + "/mo");
+    });
+    lines.push("", "## Top 2 Ranked Bottlenecks", "");
+    res.top2.forEach(function(b, idx) {
+      lines.push((idx + 1) + ". **" + b.name + " (" + b.score + "/100):** " + b.observation);
+    });
+    lines.push(
+      "",
+      "## 1 Concrete AI / Automation Quick Win",
+      "",
+      "- **Action:** " + res.quickWin.title,
+      "- **Scope:** " + res.quickWin.scope,
+      "- **Stack:** " + res.quickWin.stack,
+      "- **Estimated Impact:** " + res.quickWin.hoursEstimate,
+      "",
+      "## Next Step (Staged Placeholder)",
+      "",
+      "Paid Diagnostic Audit / Growth Retainer — staged placeholder only (no live payment or email). Desk: hello@aestco.com."
+    );
+    return lines.join("\n");
+  }
+
+  function downloadFile(filename, content, mime) {
+    var blob = new Blob([content], { type: mime });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement("a");
+    a.href = url;
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(function() { URL.revokeObjectURL(url); }, 1000);
+  }
+
+  // Event wiring
+  $("start-btn").addEventListener("click", function() {
+    state.businessName = $("biz-name").value.trim();
+    state.currency = $("currency-select").value === "USD" ? "USD" : "EUR";
+    state.stepIndex = 0;
+    showView("wizard-view");
+    renderQuestion();
+  });
+
+  $("back-btn").addEventListener("click", function() {
+    if (state.stepIndex === 0) {
+      showView("intro-view");
+      return;
+    }
+    state.stepIndex -= 1;
+    renderQuestion();
+  });
+
+  $("next-btn").addEventListener("click", function() {
+    if (!validateCurrent()) return;
+    var active = getActive();
+    if (state.stepIndex >= active.length - 1) {
+      renderReport();
+      return;
+    }
+    state.stepIndex += 1;
+    renderQuestion();
+  });
+
+  $("wizard-view").addEventListener("keydown", function(e) {
+    if (e.key === "Enter" && e.target && e.target.tagName !== "BUTTON") {
+      e.preventDefault();
+      $("next-btn").click();
+    }
+  });
+
+  $("restart-btn").addEventListener("click", function() {
+    $("audit-cta-panel").classList.add("hidden");
+    showView("wizard-view");
+    renderQuestion();
+  });
+
+  $("print-btn").addEventListener("click", function() {
+    window.print();
+  });
+
+  $("dl-md-btn").addEventListener("click", function() {
+    if (!state.lastResult) return;
+    var slug = state.lastResult.meta.businessName.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "business";
+    downloadFile("bottleneck-leak-report-" + slug + ".md", buildMarkdownSummary(state.lastResult), "text/markdown;charset=utf-8");
+  });
+
+  $("dl-html-btn").addEventListener("click", function() {
+    if (!state.lastResult) return;
+    var slug = state.lastResult.meta.businessName.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "business";
+    var styleText = document.querySelector("style").textContent;
+    var standalone = '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>1-Page Bottleneck & Leak Report — ' +
+      esc(state.lastResult.meta.businessName) + '</title><style>' + styleText + '</style></head><body><main><div class="wrap"><article class="report-sheet">' +
+      $("report-sheet").innerHTML + '</article></div></main></body></html>';
+    downloadFile("bottleneck-leak-report-" + slug + ".html", standalone, "text/html;charset=utf-8");
+  });
+
+  $("close-cta-btn").addEventListener("click", function() {
+    $("audit-cta-panel").classList.add("hidden");
+  });
+
+  $("staged-lead-form").addEventListener("submit", function(e) {
+    e.preventDefault();
+    var consent = $("avg-consent").checked;
+    if (!consent) {
+      $("lead-error").textContent = "Please tick the GDPR (AVG) consent box to test the staged submission.";
+      $("lead-error").classList.remove("hidden");
+      return;
+    }
+    $("lead-error").classList.add("hidden");
+    var confirmEl = $("staged-confirm");
+    confirmEl.textContent = "Local staging preview only — consent verified client-side. Zero network requests were made and no email or payment was triggered.";
+    confirmEl.classList.remove("hidden");
+  });
+})();
+</script>
+</body>
+</html>

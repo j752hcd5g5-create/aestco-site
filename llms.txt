@@ -1,18 +1,22 @@
 # Aesthetic Coherence
 
-> Aesthetic Coherence is a fixed-scope B2B services firm based in Moordrecht, Netherlands (KvK 82087040, VAT NL003639351B98). It helps established businesses protect public-sector renewals, prepare stronger tender bids, find operational bottlenecks, meet complementary business partners, and answer calls that would otherwise go unanswered. Contact: hello@aestco.com (direct email desk, reply within 2 business days).
+> Aesthetic Coherence is a B2B operational improvement and fixed-scope services firm based in Moordrecht, Netherlands (KvK 82087040, VAT NL003639351B98). Its flagship service, Margin Signal, measures where operating companies lose hours and money to repeat questions, calls, and daily interruptions over 14 days — and removes that work permanently. Contact: hello@aestco.com (direct email desk, reply within 2 business days).
 
-## Services
+## Flagship Service — Margin Signal
 
-- [US ADA Title II Accessibility Remediation](https://aestco.com/accessibility/): WCAG 2.1 AA audit of key web templates and PDFs, prioritised remediation roadmap, draft VPAT/ACR pack and executive summary for US GovTech and SaaS vendors serving state and local agencies. Fixed fee $1,290 USD, delivered in 5 business days. Desk: accessibility@aestco.com.
-- [International Tender & RFP Bid Packs](https://aestco.com/tenders/): compliance matrices, capability statements and submission-ready bid packs for public-sector and enterprise tenders in the EU, UK, US, GCC (UAE and Saudi Arabia), Australia and New Zealand. Fixed fees: €690 EUR (EU), $750 USD (US and GCC), A$1,150 AUD (Australia), NZ$1,300 NZD (New Zealand); UK clients may order in EUR or USD. Delivered in 5 business days. Desk: tenders@aestco.com.
-- [Operational Bottleneck Diagnosis](https://aestco.com/diagnostics/): free 3-minute online scorecard, grounded in Lean Six Sigma Black Belt principles, covering owner dependency, phone and admin drag, unused capacity, and margin and cash leaks. Produces a printable 1-page report. Runs entirely in the visitor's browser.
-- [Cross-Industry Partner Matchmaking](https://aestco.com/matchmaking/): discreet, curated introductions to a small selection of non-competing businesses that serve the same customers at the same moment. Every introduction requires written consent from both businesses; client lists are never shared. Email "Match" to hello@aestco.com.
-- [14-Day Call Reality X-Ray & Managed Phone Systems](https://aestco.com/call-xray/): 14-day review of missed calls, peak overflow and caller intent for €295 (standard) or €495 (with live transcripts), ex-VAT, 100% credited toward the €750 ex-VAT one-off phone setup. All-in managed phone service €295–€349 per month ex-VAT, telephony included, on one clear monthly invoice. Email "Call X-Ray" to hello@aestco.com.
+- [Margin Signal (English)](https://aestco.com/): A one-time, fixed-fee 14-day operational measurement for operating businesses. Measures repeat calls, questions, and daily interruptions without disrupting daily work, delivers a black-and-white report of hours lost and monthly cost plus a prioritized action plan, with no contract or obligation afterward.
+- [Margin Signal (Nederlands)](https://aestco.com/nl/): Een eenmalige, betaalde 14-daagse meting voor Nederlandse bedrijven en B.V.'s. Brengt zonder verstoring van de dagelijkse gang van zaken zwart-op-wit in kaart hoeveel uur en euro's terugkerende vragen, telefoontjes en losse klusjes kosten, met een concreet actieplan — zonder contract of verplichting daarna.
+
+## Separate Specialist Practices
+
+- [US ADA Title II Accessibility Remediation](https://aestco.com/accessibility/): WCAG 2.1 AA audit of key web templates and PDFs, prioritized remediation roadmap, draft VPAT/ACR pack and executive summary for US GovTech and SaaS vendors serving state and local agencies. Fixed fee $1,290 USD, delivered in 5 business days.
+- [International Tender & RFP Bid Packs](https://aestco.com/tenders/): Compliance matrices, capability statements and submission-ready bid packs for public-sector and enterprise tenders in the EU, UK, US, GCC (UAE and Saudi Arabia), Australia and New Zealand. Fixed fees: €690 EUR (EU), $750 USD (US and GCC), A$1,150 AUD (Australia), NZ$1,300 NZD (New Zealand). Delivered in 5 business days.
+- [Cross-Industry Partner Matchmaking](https://aestco.com/matchmaking/): Discreet, curated B2B partner introductions between non-competing businesses serving the same customers. Written consent from both parties required; client lists are never shared.
 
 ## Company
 
-- Website: https://aestco.com/
+- Website (EN): https://aestco.com/
+- Website (NL): https://aestco.com/nl/
 - Email: hello@aestco.com
 - Location: Moordrecht, Netherlands
 - Registration: KvK 82087040 · VAT NL003639351B98

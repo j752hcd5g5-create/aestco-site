@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="nl-NL">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Margin Signal — Uw week zit vol. Wat levert het echt op? | Aesthetic Coherence</title>
+  <meta name="description" content="Elke dag worden u en uw mensen opgehouden door dezelfde vragen en losse klusjes. Wij laten u in 14 dagen zwart-op-wit zien hoeveel uur en euro's dat kost — en halen het voorgoed weg.">
+  <link rel="canonical" href="https://aestco.com/nl/">
+  <link rel="alternate" hreflang="nl-NL" href="https://aestco.com/nl/">
+  <link rel="alternate" hreflang="en" href="https://aestco.com/">
+  <link rel="alternate" hreflang="x-default" href="https://aestco.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nl_NL">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:site_name" content="Aesthetic Coherence">
+  <meta property="og:title" content="Margin Signal — Uw week zit vol. Wat levert het echt op?">
+  <meta property="og:description" content="Wij laten u in 14 dagen zwart-op-wit zien hoeveel uur en euro's overbodig werk u elke week kost — en halen het daarna voorgoed weg.">
+  <meta property="og:url" content="https://aestco.com/nl/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Margin Signal — Uw week zit vol. Wat levert het echt op?">
+  <meta name="twitter:description" content="Wij laten u in 14 dagen zwart-op-wit zien hoeveel uur en euro's overbodig werk u elke week kost — en halen het daarna voorgoed weg.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Aesthetic Coherence",
+    "legalName": "Aesthetic Coherence",
+    "url": "https://aestco.com/nl/",
+    "email": "hello@aestco.com",
+    "identifier": "KvK 82087040",
+    "taxID": "NL003639351B98",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Westbaan 350 d 61",
+      "postalCode": "2841MR",
+      "addressLocality": "Moordrecht",
+      "addressCountry": "NL"
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --navy: #050a16;
+      --navy-mid: #091327;
+      --ivory: #faf7f2;
+      --ivory-85: rgba(250, 247, 242, 0.86);
+      --ivory-65: rgba(250, 247, 242, 0.66);
+      --ivory-55: rgba(250, 247, 242, 0.56);
+      --gold: #d8b26e;
+      --gold-bright: #f7e3b7;
+      --ice: rgba(226, 242, 255, 0.72);
+      --ice-line: rgba(226, 242, 255, 0.16);
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    html, body {
+      background: var(--navy);
+      color: var(--ivory);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+    }
+
+    /* BAND 1 — APPROVED HERO V5 REAL SPACE (100vh) */
+    .stage { position: relative; width: 100%; height: 100vh; min-height: 760px; max-height: 1040px; overflow: hidden; }
+    .backdrop { position: absolute; inset: -1.5%; z-index: 0; will-change: transform; }
+    .backdrop picture, .backdrop img { width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; }
+
+    .vignette {
+      position: absolute; inset: 0; z-index: 1; pointer-events: none;
+      background:
+        radial-gradient(60% 70% at 66% 42%, transparent 45%, rgba(5, 10, 22, 0.48) 100%),
+        linear-gradient(90deg, rgba(5, 10, 22, 0.56) 0%, rgba(5, 10, 22, 0.16) 34%, transparent 56%),
+        linear-gradient(180deg, transparent 84%, var(--navy) 100%);
+    }
+
+    #particles { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
+
+    .topbar {
+      position: absolute; top: 32px; left: 56px; right: 56px; z-index: 6;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .brand-lockup { display: flex; align-items: center; gap: 16px; text-decoration: none; }
+    .wordmark {
+      font-family: var(--serif); font-size: 13px; letter-spacing: 0.28em;
+      text-transform: uppercase; color: var(--ivory); text-shadow: 0 2px 16px rgba(0,0,0,0.6);
+    }
+    .wordmark-sep { width: 1px; height: 12px; background: rgba(247, 227, 183, 0.55); }
+    .wordmark-sub {
+      font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.24em;
+      text-transform: uppercase; color: var(--gold-bright); text-shadow: 0 0 14px rgba(216,178,110,0.45);
+    }
+
+    .lang-switch {
+      display: inline-flex; align-items: center; gap: 10px; padding: 7px 14px;
+      border: 1px solid rgba(247, 227, 183, 0.28);
+      background: rgba(5, 10, 22, 0.28);
+      backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+      font-family: var(--mono); font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase;
+    }
+    .lang-switch a, .lang-switch span.active { text-decoration: none; color: var(--ivory-55); transition: color 0.25s ease; }
+    .lang-switch a:hover { color: var(--ivory); }
+    .lang-switch span.active { color: var(--gold-bright); }
+    .lang-switch .sep { color: rgba(247, 227, 183, 0.35); }
+
+    .hero-copy {
+      position: absolute; left: 56px; top: 50%; transform: translateY(-54%);
+      z-index: 6; max-width: 470px;
+    }
+    h1 {
+      font-family: var(--serif); font-weight: 400; font-size: 62px; line-height: 1.07;
+      letter-spacing: -0.015em; color: var(--ivory); margin-bottom: 20px;
+      text-shadow: 0 6px 38px rgba(3, 7, 18, 0.72);
+    }
+    h1 em { display: block; margin-top: 4px; font-style: italic; color: #f3e2be; }
+    .subhead {
+      font-size: 18px; line-height: 1.55; font-weight: 300; color: var(--ivory-85);
+      margin-bottom: 34px; text-shadow: 0 2px 18px rgba(3, 7, 18, 0.7);
+    }
+    .cta {
+      display: inline-flex; align-items: center; gap: 14px; padding: 15px 28px;
+      border: 1px solid rgba(247, 227, 183, 0.58);
+      background: rgba(10, 19, 38, 0.28);
+      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+      color: var(--ivory); text-decoration: none;
+      font-size: 12px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase;
+      box-shadow: 0 0 34px rgba(216, 178, 110, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+      transition: background 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+    }
+    .cta:hover { background: var(--ivory); border-color: var(--ivory); color: var(--navy); }
+    .cta-arrow { color: var(--gold-bright); font-size: 15px; line-height: 1; }
+
+    .holo-layer { position: absolute; inset: 0; z-index: 4; pointer-events: none; perspective: 1400px; }
+    .holo-header {
+      position: absolute; top: 12.5%; left: 50.5%; width: 34%;
+      display: flex; align-items: center; justify-content: space-between;
+      transform: rotateY(-14deg) rotateZ(-8.5deg);
+      font-family: var(--mono); font-size: 10px; letter-spacing: 0.24em; text-transform: uppercase;
+      color: var(--gold-bright); text-shadow: 0 0 14px rgba(247, 227, 183, 0.65);
+    }
+    .holo-header span:last-child { color: var(--ice); }
+
+    .holo-node {
+      position: absolute; transform-style: preserve-3d; padding: 10px 15px;
+      background: linear-gradient(135deg, rgba(226, 242, 255, 0.08) 0%, rgba(7, 14, 28, 0.28) 100%);
+      backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px);
+      border-left: 1.5px solid rgba(226, 242, 255, 0.55);
+      border-top: 1px solid rgba(247, 227, 183, 0.22);
+      border-bottom: 1px solid rgba(226, 242, 255, 0.14);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.25);
+    }
+    .node-meta {
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      font-family: var(--mono); font-size: 9px; letter-spacing: 0.18em; text-transform: uppercase; margin-bottom: 3px;
+    }
+    .node-time { color: var(--gold-bright); }
+    .node-state { color: var(--ice); }
+    .node-quote { font-family: var(--serif); font-size: 13.5px; color: rgba(250, 247, 242, 0.90); text-shadow: 0 1px 10px rgba(0,0,0,0.72); white-space: nowrap; }
+    .node-1 { top: 22.5%; left: 38.5%; transform: rotateY(-12deg) rotateX(2deg); }
+    .node-2 { top: 21%; right: 4.5%; transform: rotateY(-15deg) rotateX(2deg); }
+
+    .holo-focal {
+      position: absolute; bottom: 24.5%; left: 50%; width: 392px; padding: 15px 20px 13px;
+      transform: rotateY(-13deg) rotateX(3deg) translateZ(26px);
+      background: linear-gradient(135deg, rgba(247, 227, 183, 0.16) 0%, rgba(8, 16, 33, 0.42) 52%, rgba(8, 16, 33, 0.52) 100%);
+      backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(247, 227, 183, 0.65);
+      box-shadow: 0 20px 54px rgba(0, 0, 0, 0.44), 0 0 38px rgba(216, 178, 110, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.46);
+    }
+    .ret { position: absolute; width: 11px; height: 11px; border-color: var(--gold-bright); border-style: solid; pointer-events: none; }
+    .ret.tl { top: -5px; left: -5px; border-width: 1.5px 0 0 1.5px; }
+    .ret.tr { top: -5px; right: -5px; border-width: 1.5px 1.5px 0 0; }
+    .ret.bl { bottom: -5px; left: -5px; border-width: 0 0 1.5px 1.5px; }
+    .ret.br { bottom: -5px; right: -5px; border-width: 0 1.5px 1.5px 0; }
+    .focal-head {
+      display: flex; align-items: center; justify-content: space-between;
+      font-family: var(--mono); font-size: 9.5px; letter-spacing: 0.2em; text-transform: uppercase;
+      color: var(--gold-bright); padding-bottom: 8px; margin-bottom: 9px;
+      border-bottom: 1px solid rgba(247, 227, 183, 0.30);
+    }
+    .focal-live { display: inline-flex; align-items: center; gap: 7px; }
+    .pulse-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--gold-bright); box-shadow: 0 0 10px var(--gold), 0 0 20px var(--gold-bright); }
+    .focal-row { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+    .focal-title { font-family: var(--serif); font-size: 20px; color: var(--ivory); text-shadow: 0 2px 14px rgba(0, 0, 0, 0.65); }
+    .focal-time { font-family: var(--mono); font-size: 11px; color: var(--gold-bright); letter-spacing: 0.14em; }
+    .focal-wave { width: 100%; height: 22px; margin-top: 8px; display: block; }
+
+    /* BELOW-THE-FOLD ARCHITECTURAL BANDS */
+    .band {
+      position: relative;
+      padding: 120px 56px;
+      background: var(--navy);
+      overflow: hidden;
+    }
+    .band-alt {
+      background: radial-gradient(65% 80% at 50% 0%, rgba(216, 178, 110, 0.06) 0%, transparent 65%), var(--navy-mid);
+      border-top: 1px solid rgba(226, 242, 255, 0.08);
+      border-bottom: 1px solid rgba(226, 242, 255, 0.08);
+    }
+    .container {
+      position: relative;
+      z-index: 2;
+      max-width: 1260px;
+      margin: 0 auto;
+    }
+    .band-eyebrow {
+      display: inline-flex; align-items: center; gap: 12px;
+      font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.24em;
+      text-transform: uppercase; color: var(--gold-bright); margin-bottom: 20px;
+    }
+    .band-eyebrow::before {
+      content: ""; width: 24px; height: 1px;
+      background: linear-gradient(90deg, var(--gold-bright), var(--ice));
+    }
+    h2 {
+      font-family: var(--serif); font-weight: 400; font-size: 46px; line-height: 1.12;
+      letter-spacing: -0.015em; color: var(--ivory); margin-bottom: 20px;
+    }
+    h2 em { font-style: italic; color: #f3e2be; }
+    .band-lead {
+      font-size: 17px; line-height: 1.65; font-weight: 300; color: var(--ivory-85);
+      max-width: 520px;
+    }
+
+    /* Decorative subtle orbital linework behind sections */
+    .orbital-bg {
+      position: absolute; pointer-events: none; z-index: 0; opacity: 0.48;
+    }
+
+    /* Section 2: 14-Day Call X-Ray */
+    .xray-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+      gap: 72px;
+      align-items: center;
+    }
+    .xray-perspective { perspective: 1300px; }
+    .xray-frame {
+      position: relative;
+      padding: 34px 36px 30px;
+      transform: rotateY(-7deg) rotateX(2deg);
+      background: linear-gradient(145deg, rgba(226, 242, 255, 0.06) 0%, rgba(10, 20, 42, 0.44) 55%, rgba(5, 10, 22, 0.62) 100%);
+      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(226, 242, 255, 0.18);
+      box-shadow: 0 30px 72px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+    }
+    .xray-head {
+      display: flex; align-items: center; justify-content: space-between;
+      padding-bottom: 16px; margin-bottom: 24px;
+      border-bottom: 1px solid var(--ice-line);
+      font-family: var(--mono); font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase;
+    }
+    .xray-head span:first-child { color: var(--gold-bright); }
+    .xray-head span:last-child { color: var(--ice); }
+
+    .signal-item { margin-bottom: 24px; }
+    .signal-top {
+      display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
+      margin-bottom: 10px;
+    }
+    .signal-label { font-family: var(--serif); font-size: 18px; color: var(--ivory); }
+    .signal-tag {
+      font-family: var(--mono); font-size: 9.5px; letter-spacing: 0.16em;
+      text-transform: uppercase; color: var(--ice);
+    }
+    .signal-tag.gold { color: var(--gold-bright); }
+    .signal-track {
+      height: 5px; width: 100%;
+      background: rgba(226, 242, 255, 0.08);
+      position: relative; overflow: hidden;
+    }
+    .signal-fill {
+      height: 100%;
+      background: linear-gradient(90deg, rgba(226, 242, 255, 0.22), rgba(226, 242, 255, 0.55));
+    }
+    .signal-fill.gold {
+      background: linear-gradient(90deg, rgba(216, 178, 110, 0.55), var(--gold-bright));
+      box-shadow: 0 0 18px rgba(247, 227, 183, 0.55);
+    }
+    .signal-desc {
+      margin-top: 8px; font-size: 13.5px; line-height: 1.5; color: var(--ivory-65);
+    }
+
+    .xray-foot {
+      margin-top: 26px; padding-top: 18px;
+      border-top: 1px solid rgba(247, 227, 183, 0.22);
+      display: flex; align-items: center; justify-content: space-between;
+      font-size: 13px; color: var(--ivory-65);
+    }
+    .xray-foot strong {
+      font-family: var(--serif); font-weight: 400; font-style: italic;
+      color: var(--gold-bright); font-size: 15px;
+    }
+
+    /* Section 3: Three Steps */
+    .steps-head { max-width: 620px; margin-bottom: 56px; }
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 28px;
+    }
+    .step-card {
+      position: relative;
+      padding: 34px 30px 32px;
+      background: linear-gradient(155deg, rgba(226, 242, 255, 0.045) 0%, rgba(7, 14, 28, 0.42) 100%);
+      backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(247, 227, 183, 0.22);
+      box-shadow: 0 18px 46px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+    }
+    .step-num {
+      font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.24em;
+      color: var(--gold-bright); margin-bottom: 18px; display: block;
+    }
+    .step-card h3 {
+      font-family: var(--serif); font-weight: 400; font-size: 26px;
+      color: var(--ivory); margin-bottom: 12px;
+    }
+    .step-card p {
+      font-size: 15px; line-height: 1.62; font-weight: 300; color: var(--ivory-65);
+    }
+
+    /* Section 4: Weekly Summary & Closing CTA */
+    .closing-band {
+      text-align: center;
+      padding: 136px 56px 116px;
+      background:
+        radial-gradient(48% 58% at 50% 44%, rgba(216, 178, 110, 0.12) 0%, rgba(226, 242, 255, 0.03) 45%, transparent 74%),
+        var(--navy);
+    }
+    .closing-inner { max-width: 680px; margin: 0 auto; position: relative; z-index: 2; }
+    .closing-band .band-eyebrow::before { display: none; }
+    .closing-promise {
+      font-size: 18px; line-height: 1.65; font-weight: 300; color: var(--ivory-85);
+      margin: 0 auto 34px; max-width: 580px;
+    }
+    .closing-band h2 { font-size: 52px; margin-bottom: 36px; }
+
+    /* Quiet Legal Footer */
+    footer {
+      border-top: 1px solid rgba(226, 242, 255, 0.10);
+      background: #040812;
+      padding: 34px 56px;
+    }
+    .footer-inner {
+      max-width: 1260px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between; gap: 20px;
+      flex-wrap: wrap;
+      font-family: var(--mono); font-size: 11px; letter-spacing: 0.12em; color: var(--ivory-55);
+    }
+    .footer-inner a { color: var(--ivory-65); text-decoration: none; }
+    .footer-inner a:hover { color: var(--gold-bright); }
+
+
+    .benefit-box {
+      margin-top: 28px;
+      padding-left: 18px;
+      border-left: 1px solid rgba(216, 178, 110, 0.45);
+    }
+    .benefit-title {
+      font-family: var(--mono);
+      font-size: 10px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 12px;
+    }
+    .benefit-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .benefit-list li {
+      font-size: 14.5px;
+      line-height: 1.55;
+      color: var(--ivory-85);
+    }
+    .benefit-list strong {
+      color: var(--ivory);
+      font-weight: 500;
+    }
+    .deliv-block {
+      margin-top: 22px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(226, 242, 255, 0.12);
+    }
+    .deliv-title {
+      font-family: var(--mono);
+      font-size: 10px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 12px;
+    }
+    .deliv-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .deliv-list li {
+      display: flex;
+      gap: 12px;
+      align-items: baseline;
+      font-size: 13.5px;
+      line-height: 1.52;
+      color: var(--ivory-85);
+    }
+    .deliv-num {
+      font-family: var(--mono);
+      font-size: 10px;
+      letter-spacing: 0.14em;
+      color: var(--gold);
+      flex-shrink: 0;
+    }
+
+    @media (max-width: 960px) {
+      .stage { height: 980px; min-height: 980px; max-height: none; }
+      .vignette {
+        background: linear-gradient(180deg, rgba(5, 10, 22, 0.42) 0%, transparent 16%, transparent 56%, rgba(5, 10, 22, 0.72) 72%, var(--navy) 100%);
+      }
+      .topbar { top: 16px; left: 18px; right: 18px; }
+      .brand-lockup { gap: 8px; }
+      .wordmark { font-size: 10px; letter-spacing: 0.2em; }
+      .wordmark-sub, .wordmark-sep { display: none; }
+      .lang-switch { padding: 5px 10px; font-size: 9px; gap: 7px; }
+      .holo-header, .node-2 { display: none; }
+      .node-1 { top: 13.5%; left: auto; right: 14px; padding: 7px 11px; transform: rotateY(-8deg); }
+      .node-meta { font-size: 8px; gap: 10px; }
+      .node-quote { font-size: 11px; }
+      .holo-focal { left: 20px; right: 20px; width: auto; bottom: 39.5%; padding: 12px 15px 10px; transform: rotateY(-5deg); }
+      .focal-head { font-size: 8.5px; padding-bottom: 6px; margin-bottom: 7px; }
+      .focal-title { font-size: 16.5px; }
+      .focal-time { font-size: 10px; }
+      .focal-wave { height: 16px; margin-top: 5px; }
+      .hero-copy { left: 20px; right: 20px; top: auto; bottom: 24px; transform: none; max-width: 100%; text-align: center; }
+      h1 { font-size: 35px; line-height: 1.08; margin-bottom: 8px; }
+      .subhead { font-size: 14px; margin-bottom: 18px; }
+      .cta { width: 100%; justify-content: center; padding: 13px 18px; font-size: 11px; }
+
+      .band { padding: 76px 20px; }
+      h2 { font-size: 31px; }
+      .band-lead { font-size: 15px; }
+      .xray-grid { grid-template-columns: 1fr; gap: 36px; }
+      .xray-frame { transform: none; padding: 24px 20px 22px; }
+      .signal-label { font-size: 16px; }
+      .xray-foot { flex-direction: column; align-items: flex-start; gap: 6px; }
+      .steps-head { margin-bottom: 34px; }
+      .steps-grid { grid-template-columns: 1fr; gap: 20px; }
+      .step-card { padding: 26px 22px; }
+      .closing-band { padding: 84px 20px 76px; }
+      .closing-band h2 { font-size: 34px; margin-bottom: 26px; }
+      .closing-promise { font-size: 15px; margin-bottom: 24px; }
+      footer { padding: 26px 20px; }
+      .footer-inner { flex-direction: column; text-align: center; font-size: 10px; }
+    }
+</style>
+</head>
+<body>
+  <main>
+    <!-- BAND 1: APPROVED HERO V5 REAL SPACE -->
+    <section class="stage" aria-label="Margin Signal">
+      <div class="backdrop" aria-hidden="true">
+        <picture>
+          <source media="(max-width: 960px)" srcset="../assets/real-space-mobile.jpg">
+          <img src="../assets/real-space-desktop.jpg" alt="">
+        </picture>
+      </div>
+      <div class="vignette" aria-hidden="true"></div>
+      <canvas id="particles" aria-hidden="true"></canvas>
+
+      <header class="topbar">
+        <a class="brand-lockup" href="./" aria-label="Aesthetic Coherence — Nederlands">
+          <span class="wordmark">Aesthetic Coherence</span>
+          <span class="wordmark-sep" aria-hidden="true"></span>
+          <span class="wordmark-sub">Margin Signal</span>
+        </a>
+        <nav class="lang-switch" aria-label="Taalkeuze">
+          <span class="active" aria-current="page">NL</span><span class="sep" aria-hidden="true">|</span><a href="../" hreflang="en" lang="en">EN</a>
+        </nav>
+      </header>
+
+      <div class="hero-copy">
+        <h1>
+          Uw week zit vol.
+          <em>Maar hoeveel daarvan levert echt iets op?</em>
+        </h1>
+        <p class="subhead">Elke dag worden u en uw mensen opgehouden door dezelfde vragen, telefoontjes en losse klusjes. Wij laten u in 14 dagen zwart-op-wit zien hoeveel uur en euro&rsquo;s dat kost — en halen het daarna voorgoed weg.</p>
+        <a class="cta" href="mailto:hello@aestco.com?subject=14-daagse%20meting%20%E2%80%94%20Margin%20Signal">
+          <span>Start de 14-daagse meting</span>
+          <span class="cta-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+
+      <aside class="holo-layer" aria-label="Een gewone werkweek">
+        <div class="holo-header">
+          <span>Een gewone werkweek</span>
+          <span>Wat er echt gebeurt</span>
+        </div>
+
+        <div class="holo-node node-1">
+          <div class="node-meta">
+            <span class="node-time">09:15</span>
+            <span class="node-state">Vanzelf opgelost</span>
+          </div>
+          <div class="node-quote">&ldquo;Weer dezelfde klantvraag&rdquo;</div>
+        </div>
+
+        <div class="holo-node node-2">
+          <div class="node-meta">
+            <span class="node-time">14:10</span>
+            <span class="node-state">Vanzelf opgelost</span>
+          </div>
+          <div class="node-quote">&ldquo;Weer een afspraak of planning nalopen&rdquo;</div>
+        </div>
+
+        <div class="holo-focal">
+          <span class="ret tl"></span><span class="ret tr"></span>
+          <span class="ret bl"></span><span class="ret br"></span>
+          <div class="focal-head">
+            <span>Een gewone werkweek</span>
+            <span class="focal-live"><span class="pulse-dot"></span>Direct naar u</span>
+          </div>
+          <div class="focal-row">
+            <span class="focal-title">Nieuwe klant die vandaag wil starten</span>
+            <span class="focal-time">15:20</span>
+          </div>
+          <svg class="focal-wave" viewBox="0 0 360 22" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="sigGlow" x1="0" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#e2f2ff" stop-opacity="0.22"/>
+                <stop offset="50%" stop-color="#f7e3b7" stop-opacity="1"/>
+                <stop offset="100%" stop-color="#e2f2ff" stop-opacity="0.22"/>
+              </linearGradient>
+            </defs>
+            <path d="M0 15 C42 15, 68 12, 102 13 C136 14, 154 4, 184 5 C214 6, 232 14, 268 12 C304 10, 330 14, 360 14" stroke="url(#sigGlow)" stroke-width="1.4"/>
+            <circle cx="184" cy="5" r="2.8" fill="#f7e3b7"/>
+            <circle cx="184" cy="5" r="6.5" stroke="#f7e3b7" stroke-opacity="0.45" stroke-width="0.9"/>
+          </svg>
+        </div>
+      </aside>
+    </section>
+
+    <!-- BAND 2: THE PROBLEM & THE DIAGNOSIS -->
+    <section class="band" aria-labelledby="xray-heading">
+      <svg class="orbital-bg" style="right:-180px; top:-140px; width:640px; height:640px;" viewBox="0 0 600 600" fill="none" aria-hidden="true">
+        <circle cx="300" cy="300" r="250" stroke="rgba(247,227,183,0.16)" stroke-width="1" stroke-dasharray="4 10"/>
+        <ellipse cx="300" cy="300" rx="280" ry="110" transform="rotate(-18 300 300)" stroke="rgba(226,242,255,0.14)" stroke-width="1"/>
+      </svg>
+
+      <div class="container xray-grid">
+        <div>
+          <div class="band-eyebrow">02 &middot; De 14-daagse meting</div>
+          <h2 id="xray-heading">Druk zijn is makkelijk. <em>Zien wat het u kost, is iets anders.</em></h2>
+          <p class="band-lead">Bijna elke ondernemer denkt dat hij het gewoon druk heeft. Intussen verdwijnt een groot deel van de week in vragen, telefoontjes en losse klusjes waar u en uw team eigenlijk niet mee bezig zouden moeten zijn.</p>
+          <p class="band-lead" style="margin-top: 16px; color: var(--ivory-65);">Met een eenmalige, betaalde 14-daagse meting kijken wij rustig mee, zonder iets op uw werkvloer te veranderen. Wij rekenen die verloren uren direct om naar euro&rsquo;s — daarna beslist u pas of u door wilt met de oplossing.</p>
+          <div class="benefit-box">
+            <div class="benefit-title">Uw directe voordeel</div>
+            <ul class="benefit-list">
+              <li><strong>Zwart-op-wit weten waar geld weglekt</strong> voordat u kiest voor een doorlopende oplossing.</li>
+              <li><strong>Precies zien hoeveel uur u en uw team elke week terugkrijgen</strong> voor klanten en groei.</li>
+              <li><strong>Volledig vrij</strong> om het zelf op te pakken of door ons te laten regelen.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="xray-perspective">
+          <div class="xray-frame">
+            <span class="ret tl"></span><span class="ret tr"></span>
+            <span class="ret bl"></span><span class="ret br"></span>
+            <div class="xray-head">
+              <span>Overzicht na 14 dagen</span>
+              <span>Zonder gedoe</span>
+            </div>
+
+            <div class="signal-item">
+              <div class="signal-top">
+                <span class="signal-label">Overbodig werk &amp; steeds dezelfde vragen</span>
+                <span class="signal-tag">Kost uren &amp; geld</span>
+              </div>
+              <div class="signal-track"><div class="signal-fill" style="width: 78%;"></div></div>
+              <p class="signal-desc">Dezelfde klantvragen, planning nalopen en losse klusjes die elke dag uw team ophouden.</p>
+            </div>
+
+            <div class="signal-item" style="margin-bottom: 0;">
+              <div class="signal-top">
+                <span class="signal-label">Werk dat echt geld oplevert</span>
+                <span class="signal-tag gold">Direct naar u</span>
+              </div>
+              <div class="signal-track"><div class="signal-fill gold" style="width: 28%;"></div></div>
+              <p class="signal-desc">Nieuwe klanten, lopende opdrachten en keuzes die uw bedrijf echt laten groeien.</p>
+            </div>
+
+            <div class="deliv-block">
+              <div class="deliv-title">Wat u na 14 dagen ontvangt</div>
+              <ul class="deliv-list">
+                <li><span class="deliv-num">01</span><span>Eén helder overzicht van welke vragen, telefoontjes en losse klusjes elke week de meeste tijd opslokken.</span></li>
+                <li><span class="deliv-num">02</span><span>Die verloren uren direct omgerekend naar euro&rsquo;s per maand en per jaar op basis van uw eigen cijfers.</span></li>
+                <li><span class="deliv-num">03</span><span>Een concreet plan van wat direct bij uw team weggehaald kan worden.</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND 3: THREE STEPS -->
+    <section class="band band-alt" aria-labelledby="steps-heading">
+      <div class="container">
+        <div class="steps-head">
+          <div class="band-eyebrow">03 &middot; Hoe het werkt</div>
+          <h2 id="steps-heading">Drie simpele stappen naar <em>rust en resultaat.</em></h2>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="ret tl"></span><span class="ret br"></span>
+            <span class="step-num">01 &middot; 14 dagen meekijken</span>
+            <h3>Zien waar tijd en geld weglekken</h3>
+            <p>Wij laten u zwart-op-wit zien waar elke week echt uren en euro&rsquo;s verdwijnen, zonder gedoe voor uw team.</p>
+          </article>
+          <article class="step-card">
+            <span class="ret tl"></span><span class="ret br"></span>
+            <span class="step-num">02 &middot; Overbodig werk weghalen</span>
+            <h3>Stil opgelost op de achtergrond</h3>
+            <p>Wat u en uw mensen niet zelf hoeven te doen, loopt netjes en stil op de achtergrond — zonder dat klanten iets missen.</p>
+          </article>
+          <article class="step-card">
+            <span class="ret tl"></span><span class="ret br"></span>
+            <span class="step-num">03 &middot; Tijd en geld terug</span>
+            <h3>Ruimte voor klanten en groei</h3>
+            <p>Meer rust op de werkvloer, minder onnodige uren en meer ruimte voor klanten en de groei van uw bedrijf.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAND 4: WEEKLY SUMMARY & CLOSING CTA -->
+    <section class="band closing-band" aria-labelledby="closing-heading">
+      <svg class="orbital-bg" style="left:50%; top:50%; transform:translate(-50%,-50%); width:720px; height:720px;" viewBox="0 0 700 700" fill="none" aria-hidden="true">
+        <circle cx="350" cy="350" r="290" stroke="rgba(247,227,183,0.14)" stroke-width="1" stroke-dasharray="3 11"/>
+        <ellipse cx="350" cy="350" rx="320" ry="120" transform="rotate(14 350 350)" stroke="rgba(226,242,255,0.12)" stroke-width="1"/>
+      </svg>
+
+      <div class="closing-inner">
+        <div class="band-eyebrow">04 &middot; Elke vrijdag helder</div>
+        <p class="closing-promise">Elke vrijdag krijgt u één duidelijk overzicht: wat er speelde, wat vanzelf is opgelost en hoeveel tijd en geld u heeft teruggewonnen.</p>
+        <h2 id="closing-heading">Eerst scherp meten. <em>Daarna gericht oplossen.</em></h2>
+        <a class="cta" href="mailto:hello@aestco.com?subject=14-daagse%20meting%20%E2%80%94%20Margin%20Signal">
+          <span>Start de 14-daagse meting</span>
+          <span class="cta-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>Aesthetic Coherence | <a href="mailto:hello@aestco.com">hello@aestco.com</a> | KvK 82087040</span>
+      <span><a href="../" hreflang="en" lang="en">English version &rarr;</a></span>
+    </div>
+  </footer>
+  
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script>
+    (function () {
+      const canvas = document.getElementById("particles");
+      const ctx = canvas.getContext("2d");
+      let w, h, dots;
+
+      function init() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        const rect = canvas.parentElement.getBoundingClientRect();
+        w = rect.width; h = rect.height;
+        canvas.width = w * dpr; canvas.height = h * dpr;
+        canvas.style.width = w + "px"; canvas.style.height = h + "px";
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        dots = [];
+        const count = w < 960 ? 40 : 88;
+        for (let i = 0; i < count; i++) {
+          const isIce = i % 3 === 0;
+          dots.push({
+            x: w < 960 ? Math.random() * w : w * (0.34 + Math.random() * 0.64),
+            y: Math.random() * h, r: 0.55 + Math.random() * 1.45,
+            vx: (Math.random() - 0.35) * 0.22, vy: (Math.random() - 0.55) * 0.16,
+            a: 0.18 + Math.random() * 0.50, c: isIce ? "226, 242, 255" : "247, 227, 183"
+          });
+        }
+      }
+      function draw() {
+        ctx.clearRect(0, 0, w, h);
+        for (const d of dots) {
+          d.x += d.vx; d.y += d.vy;
+          if (d.y < -8) d.y = h + 8;
+          ctx.beginPath(); ctx.arc(d.x, d.y, d.r, 0, Math.PI * 2);
+          ctx.fillStyle = "rgba(" + d.c + ", " + d.a.toFixed(2) + ")";
+          ctx.fill();
+        }
+      }
+      init(); draw();
+      if (location.hash !== "#static" && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        (function loop() { draw(); requestAnimationFrame(loop); })();
+      }
+      window.addEventListener("resize", function () { init(); draw(); });
+
+      window.addEventListener("DOMContentLoaded", function () {
+        if (typeof gsap === "undefined" || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+        const tl = gsap.timeline({ defaults: { ease: "power3.out" } });
+        tl.fromTo(".backdrop", { scale: 1.05 }, { scale: 1.0, duration: 2.1 }, 0)
+          .from(".topbar", { y: -10, opacity: 0, duration: 0.85 }, 0.1)
+          .from(".hero-copy > *", { y: 20, opacity: 0, duration: 0.95, stagger: 0.12 }, 0.2)
+          .from(".holo-header", { opacity: 0, duration: 0.9 }, 0.35)
+          .from(".holo-node", { y: 16, opacity: 0, duration: 0.9, stagger: 0.14 }, 0.4)
+          .from(".holo-focal", { y: 22, opacity: 0, duration: 1.0 }, 0.55);
+        if (navigator.webdriver || location.hash === "#static") { tl.progress(1); return; }
+        gsap.to(".holo-focal", { y: -6, duration: 3.6, repeat: -1, yoyo: true, ease: "sine.inOut" });
+        gsap.to(".node-1", { y: 5, duration: 4.2, repeat: -1, yoyo: true, ease: "sine.inOut" });
+        gsap.to(".node-2", { y: -5, duration: 4.6, repeat: -1, yoyo: true, ease: "sine.inOut" });
+        window.addEventListener("pointermove", function (e) {
+          const dx = (e.clientX / window.innerWidth - 0.5) * 7;
+          const dy = (e.clientY / window.innerHeight - 0.5) * -4;
+          gsap.to(".holo-focal", { rotationY: -13 + dx, rotationX: 3 + dy, duration: 1.3, ease: "power2.out", overwrite: "auto" });
+        });
+      });
+    })();
+  </script>
+
+</body>
+</html>

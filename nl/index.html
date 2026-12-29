@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="nl-NL">
+<html lang="nl">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Margin Signal: waar gaat uw week heen? | Aesthetic Coherence</title>
-  <meta name="description" content="Zie in 14 dagen wat dezelfde vragen, losse klusjes en gemiste aanvragen u kosten in uren en euro's. Daarna helpen we u dat werk kwijt te raken.">
+  <meta name="description" content="Zie in 14 dagen in euro's waar uren naar u terug kunnen komen en welke aanvragen nog klant kunnen worden. Er verandert niets tot u zelf beslist.">
   <link rel="canonical" href="https://aestco.com/nl/">
   <link rel="alternate" hreflang="nl-NL" href="https://aestco.com/nl/">
   <link rel="alternate" hreflang="en" href="https://aestco.com/">
@@ -14,12 +14,12 @@
   <meta property="og:locale:alternate" content="en_US">
   <meta property="og:site_name" content="Aesthetic Coherence">
   <meta property="og:title" content="Margin Signal: waar gaat uw week heen? | Aesthetic Coherence">
-  <meta property="og:description" content="Zie in 14 dagen wat dezelfde vragen, losse klusjes en gemiste aanvragen u kosten in uren en euro's. Daarna helpen we u dat werk kwijt te raken.">
+  <meta property="og:description" content="Zie in 14 dagen in euro's waar uren naar u terug kunnen komen en welke aanvragen nog klant kunnen worden. Er verandert niets tot u zelf beslist.">
   <meta property="og:url" content="https://aestco.com/nl/">
   <meta property="og:image" content="https://aestco.com/assets/real-space-desktop.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Margin Signal: waar gaat uw week heen? | Aesthetic Coherence">
-  <meta name="twitter:description" content="Zie in 14 dagen wat dezelfde vragen, losse klusjes en gemiste aanvragen u kosten in uren en euro's. Daarna helpen we u dat werk kwijt te raken.">
+  <meta name="twitter:description" content="Zie in 14 dagen in euro's waar uren naar u terug kunnen komen en welke aanvragen nog klant kunnen worden. Er verandert niets tot u zelf beslist.">
   <meta name="twitter:image" content="https://aestco.com/assets/real-space-desktop.jpg">
   <script type="application/ld+json">
   {
@@ -46,7 +46,7 @@
         "name": "Margin Signal — 14-daagse meting",
         "provider": { "@type": "Organization", "name": "Aesthetic Coherence" },
         "url": "https://aestco.com/nl/",
-        "description": "Een eenmalige, betaalde 14-daagse meting die in uren en euro's laat zien wat steeds dezelfde vragen, losse klusjes en gemiste aanvragen uw bedrijf kosten."
+        "description": "Een eenmalige, betaalde 14-daagse meting die in uren en euro's laat zien waar tijd naar u terug kan komen en welke aanvragen nog klant kunnen worden."
       },
       {
         "@type": "BreadcrumbList",
@@ -618,7 +618,358 @@
           rgba(5, 10, 22, 0) 100%);
       }
     }
-    </style>
+    
+    /* === V4: APPROVED HERO GLASS CONTINUATION ACROSS ALL SECTIONS === */
+    :root {
+      --ivory-65: rgba(247, 245, 239, 0.84);
+      --ivory-55: rgba(247, 245, 239, 0.74);
+    }
+
+    /* Section background photo layer (distinct crops/pans of the edited approved image) */
+    .band, .teaser-band, .closing-band, footer {
+      position: relative;
+      overflow: hidden;
+      isolation: isolate;
+      background: #060c1a !important;
+    }
+    .band > .container,
+    .teaser-band > .teaser-card,
+    .closing-band > .closing-inner,
+    footer > .footer-inner,
+    footer > .footer-legal {
+      position: relative;
+      z-index: 2;
+    }
+    .band-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+    .band-bg picture, .band-bg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      filter: saturate(1.04) contrast(1.03);
+    }
+    .band-bg::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(60% 62% at 68% 46%, rgba(216, 178, 110, 0.10) 0%, rgba(10, 19, 38, 0.34) 55%, rgba(5, 10, 22, 0.74) 100%),
+        linear-gradient(180deg, rgba(6, 12, 26, 0.68) 0%, rgba(8, 17, 34, 0.42) 32%, rgba(8, 17, 34, 0.46) 72%, rgba(6, 12, 26, 0.78) 100%);
+    }
+
+    /* Distinct crops/pans per section */
+    .bg-s2 img { object-position: 78% 44%; transform: scale(1.16); }
+    .bg-s3 img { object-position: 52% 76%; transform: scale(1.22); }
+    .bg-s4 img { object-position: 34% 28%; transform: scale(1.24); }
+    .bg-s5 img { object-position: 62% 50%; transform: scale(1.06); }
+    .bg-ft img { object-position: 50% 88%; transform: scale(1.18); }
+
+    /* Shared hero-grade holographic glass panels for lower sections */
+    .glass-panel {
+      position: relative;
+      padding: 36px 38px 34px;
+      background: linear-gradient(155deg, rgba(16, 30, 56, 0.60) 0%, rgba(9, 18, 36, 0.48) 58%, rgba(6, 12, 26, 0.64) 100%);
+      backdrop-filter: blur(14px) saturate(1.18);
+      -webkit-backdrop-filter: blur(14px) saturate(1.18);
+      border: 1px solid rgba(247, 227, 183, 0.34);
+      box-shadow: 0 26px 64px rgba(0, 0, 0, 0.46), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+    }
+    .xray-frame {
+      background: linear-gradient(148deg, rgba(18, 33, 62, 0.62) 0%, rgba(10, 20, 42, 0.50) 55%, rgba(6, 12, 26, 0.68) 100%);
+      backdrop-filter: blur(14px) saturate(1.18);
+      -webkit-backdrop-filter: blur(14px) saturate(1.18);
+      border: 1px solid rgba(247, 227, 183, 0.36);
+      box-shadow: 0 30px 72px rgba(0, 0, 0, 0.50), inset 0 1px 0 rgba(255, 255, 255, 0.24);
+    }
+    .benefit-box {
+      background: linear-gradient(155deg, rgba(247, 227, 183, 0.08) 0%, rgba(8, 17, 34, 0.44) 100%);
+      border: 1px solid rgba(247, 227, 183, 0.26);
+      padding: 20px 22px;
+      margin-top: 24px;
+    }
+    .benefit-list li, .deliv-list li {
+      font-size: 16px;
+      line-height: 1.58;
+      color: var(--ivory-80);
+    }
+    .signal-desc {
+      font-size: 16px;
+      line-height: 1.55;
+      color: var(--ivory-80);
+    }
+    .steps-head {
+      max-width: 680px;
+      margin-bottom: 44px;
+      padding: 28px 34px;
+      position: relative;
+      background: linear-gradient(155deg, rgba(16, 30, 56, 0.56) 0%, rgba(8, 17, 34, 0.44) 100%);
+      backdrop-filter: blur(12px) saturate(1.15);
+      -webkit-backdrop-filter: blur(12px) saturate(1.15);
+      border: 1px solid rgba(247, 227, 183, 0.30);
+      box-shadow: 0 20px 48px rgba(0, 0, 0, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+    }
+    .step-card {
+      background: linear-gradient(155deg, rgba(16, 30, 56, 0.60) 0%, rgba(8, 17, 34, 0.52) 100%);
+      backdrop-filter: blur(14px) saturate(1.18);
+      -webkit-backdrop-filter: blur(14px) saturate(1.18);
+      border: 1px solid rgba(247, 227, 183, 0.34);
+      box-shadow: 0 24px 56px rgba(0, 0, 0, 0.44), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+    }
+    .step-card p {
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--ivory-80);
+    }
+    .teaser-band {
+      padding: 96px 56px;
+      border-top: 1px solid rgba(247, 227, 183, 0.16);
+      border-bottom: 1px solid rgba(247, 227, 183, 0.16);
+    }
+    .teaser-card {
+      background: linear-gradient(155deg, rgba(16, 30, 56, 0.64) 0%, rgba(8, 17, 34, 0.54) 100%);
+      backdrop-filter: blur(16px) saturate(1.2);
+      -webkit-backdrop-filter: blur(16px) saturate(1.2);
+      border: 1px solid rgba(247, 227, 183, 0.38);
+      box-shadow: 0 26px 64px rgba(0, 0, 0, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+    }
+    .teaser-sub {
+      font-size: 16px;
+      line-height: 1.58;
+      color: var(--ivory-80);
+    }
+    .cta-secondary {
+      min-height: 46px;
+      background: rgba(10, 19, 38, 0.56);
+      border-color: rgba(247, 227, 183, 0.58);
+    }
+    .closing-band {
+      padding: 120px 56px 110px;
+    }
+    .closing-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 48px 46px 44px;
+      background: linear-gradient(155deg, rgba(16, 30, 56, 0.62) 0%, rgba(8, 17, 34, 0.52) 100%);
+      backdrop-filter: blur(16px) saturate(1.2);
+      -webkit-backdrop-filter: blur(16px) saturate(1.2);
+      border: 1px solid rgba(247, 227, 183, 0.38);
+      box-shadow: 0 30px 72px rgba(0, 0, 0, 0.50), inset 0 1px 0 rgba(255, 255, 255, 0.24);
+    }
+    .closing-promise {
+      font-size: 17px;
+      color: var(--ivory-80);
+    }
+    footer {
+      border-top: 1px solid rgba(247, 227, 183, 0.24);
+      padding: 36px 56px 40px;
+    }
+    .footer-inner, .footer-legal {
+      background: linear-gradient(155deg, rgba(12, 24, 46, 0.62) 0%, rgba(7, 14, 28, 0.58) 100%);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(247, 227, 183, 0.22);
+      padding: 18px 26px;
+    }
+    .footer-legal {
+      margin-top: 12px;
+      color: var(--ivory-80);
+    }
+    .footer-legal strong { color: var(--ivory); }
+    .footer-inner a { color: var(--gold-bright); }
+    .menu-toggle { min-height: 44px; min-width: 72px; align-items: center; justify-content: center; }
+    .cta { min-height: 48px; }
+
+    @media (max-width: 960px) {
+      .hero-copy .subhead { font-size: 16px !important; line-height: 1.56 !important; }
+      .band-lead { font-size: 16px !important; line-height: 1.6 !important; }
+      .glass-panel { padding: 26px 22px 24px; }
+      .steps-head { padding: 22px 20px; margin-bottom: 28px; }
+      .teaser-band { padding: 56px 20px; }
+      .closing-band { padding: 72px 20px 64px; }
+      .closing-inner { padding: 32px 22px 30px; }
+      footer { padding: 28px 20px 32px; }
+      .footer-inner, .footer-legal { padding: 16px 18px; }
+      .bg-s2 img { object-position: 62% 28%; transform: scale(1.08); }
+      .bg-s3 img { object-position: 48% 54%; transform: scale(1.12); }
+      .bg-s4 img { object-position: 38% 24%; transform: scale(1.14); }
+      .bg-s5 img { object-position: 50% 42%; transform: scale(1.06); }
+      .bg-ft img { object-position: 50% 72%; transform: scale(1.10); }
+    }
+
+
+    /* === V4B: WARM, LIT LOWER SECTIONS AND LIGHT GLASS === */
+    :is(.band, .teaser-band, footer) {
+      background: #b9976d !important;
+      border-color: rgba(247, 227, 183, 0.30);
+      color: #120e09;
+    }
+    .band-bg {
+      isolation: isolate;
+      background: #493927;
+      container-type: size;
+    }
+    .band-bg picture { position: absolute; inset: 0; }
+    .band-bg picture img {
+      filter: sepia(0.14) saturate(1.10) brightness(1.22) contrast(0.94);
+      mix-blend-mode: screen;
+      object-view-box: inset(2% 0% 8% 36%);
+    }
+    .band-bg::after { content: none; display: none; }
+    .orbital-bg { opacity: 0.65; }
+
+    .bg-s2 img { object-position: 30% 42%; transform: scale(1.04); }
+    .bg-s3 img { object-position: 0% 65%; transform: scale(1.08); }
+    .bg-s4 img { object-position: 100% 20%; transform: scale(1.04); }
+    .bg-s5 img { object-position: 55% 35%; transform: scale(1.00); }
+    .bg-ft img { object-position: 20% 70%; transform: scale(1.00); }
+
+    :is(.band, .teaser-band, footer) :is(.glass-panel, .xray-frame, .steps-head, .step-card, .teaser-card, .closing-inner, .footer-inner, .footer-legal) {
+      background: linear-gradient(145deg, rgba(255, 247, 229, 0.62) 0%, rgba(255, 238, 207, 0.54) 55%, rgba(255, 248, 232, 0.60) 100%);
+      -webkit-backdrop-filter: blur(3px) brightness(1.12) saturate(1.06);
+      backdrop-filter: blur(3px) brightness(1.12) saturate(1.06);
+      border: 1px solid rgba(255, 225, 160, 0.82);
+      box-shadow: 0 16px 42px rgba(75, 47, 20, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.48);
+    }
+    :is(.band, .teaser-band, footer) .ret {
+      border-color: #ffe9b8;
+      filter: drop-shadow(0 0 1px rgba(116, 78, 25, 0.75));
+    }
+    .band .benefit-box {
+      background: rgba(255, 245, 222, 0.10);
+      border: 1px solid rgba(255, 225, 160, 0.72);
+    }
+
+    body :is(.band, .teaser-band, footer) :is(h2, h3, p, li, div, span, strong, a):not(.ret) {
+      color: #100d09 !important;
+      text-shadow: none;
+    }
+    body :is(.band, .teaser-band, footer) :is(h2 em, .band-eyebrow, .teaser-eyebrow, .xray-head span, .signal-tag, .signal-tag.gold, .benefit-title, .deliv-title, .deliv-num, .step-num, footer a) {
+      color: #382404 !important;
+      font-weight: 600;
+    }
+    body :is(.band, .teaser-band, footer) h2 em { font-weight: 500; }
+    body :is(.band, .teaser-band) :is(p, li) { font-weight: 400; }
+    body :is(.band, .teaser-band) li strong { font-weight: 600; }
+
+    body :is(.band, .teaser-band, footer) :is(
+      h2, h3, p, li, .band-eyebrow, .teaser-eyebrow,
+      .xray-head span, .signal-label, .signal-tag,
+      .benefit-title, .deliv-title, .step-num, .footer-inner > span
+    ) {
+      text-shadow: 0 0 1px rgba(255, 246, 225, 0.65);
+    }
+
+    body :is(.band, .teaser-band) .band-eyebrow::before {
+      background: linear-gradient(90deg, #6d4c1b, #a47b3b);
+    }
+    :is(.band, .teaser-band) :is(.xray-head, .deliv-block) {
+      border-color: rgba(92, 64, 25, 0.32);
+    }
+    :is(.band, .teaser-band) .signal-track {
+      background: rgba(79, 55, 25, 0.18);
+    }
+    :is(.band, .teaser-band) .signal-fill {
+      background: linear-gradient(90deg, rgba(113, 79, 35, 0.55), rgba(89, 59, 23, 0.85));
+    }
+    :is(.band, .teaser-band) .signal-fill.gold {
+      background: linear-gradient(90deg, #d3a852, #9c6d23);
+      box-shadow: none;
+    }
+    body :is(.band, .teaser-band) :is(.cta, .cta-secondary) {
+      background: rgba(255, 246, 225, 0.66);
+      border: 1px solid #76551f;
+      color: #100d09 !important;
+      -webkit-backdrop-filter: blur(3px);
+      backdrop-filter: blur(3px);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.55), 0 4px 16px rgba(90,60,24,.12);
+    }
+    body :is(.band, .teaser-band) :is(.cta, .cta-secondary):hover {
+      background: rgba(255, 246, 225, 0.85);
+      color: #100d09 !important;
+    }
+
+    @media (max-width: 960px) {
+      .band-bg { background-color: #35291c; }
+      .band-bg picture, .band-bg picture img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        transform: none;
+        object-view-box: inset(1% 0% 40% 0%);
+        object-position: 35% 30%;
+      }
+      .band-bg picture img {
+        filter: sepia(0.10) saturate(1.08) brightness(1.12) contrast(0.96);
+      }
+      .bg-s4 picture img { object-position: 10% 15%; }
+      .bg-s5 picture img { object-position: 55% 35%; }
+      .bg-ft picture img { object-position: 85% 25%; }
+
+      :is(.bg-s2, .bg-s3) picture { top: 0; bottom: auto; height: 38%; position: absolute; }
+      :is(.bg-s2, .bg-s3)::before,
+      :is(.bg-s2, .bg-s3)::after {
+        content: "";
+        display: block;
+        position: absolute;
+        left: 0; right: 0;
+        background-image: url("../assets/real-space-mobile.jpg");
+        background-repeat: no-repeat;
+        background-size: max(100cqw, calc(var(--f) * 100cqh * .5625 / .60)) auto;
+        background-position: var(--px, 50%) 0%;
+        filter: sepia(0.10) saturate(1.08) brightness(1.12) contrast(0.96);
+        mix-blend-mode: screen;
+        -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 18%, #000 100%);
+        mask-image: linear-gradient(to bottom, transparent 0, #000 18%, #000 100%);
+      }
+      .bg-s2 picture img { object-position: 15% 20%; }
+      .bg-s3 picture img { object-position: 70% 20%; }
+
+      :is(.bg-s2, .bg-s3)::before {
+        --f: .38; --px: 85%;
+        top: 31%; height: 38%; z-index: 1;
+      }
+      :is(.bg-s2, .bg-s3)::after {
+        --f: .38; --px: 40%;
+        top: 62%; height: 38%; z-index: 2;
+      }
+      .bg-s3::before { --px: 10%; }
+      .bg-s3::after { --px: 95%; }
+    }
+
+
+    /* Hero tag contrast: darker translucent glass, without changing layout */
+    .holo-layer .holo-node {
+      background:
+        linear-gradient(rgba(8, 16, 33, 0.68), rgba(8, 16, 33, 0.68)),
+        linear-gradient(135deg, rgba(226, 242, 255, 0.08) 0%, rgba(7, 14, 28, 0.28) 100%);
+    }
+    .holo-layer .holo-focal {
+      background:
+        linear-gradient(rgba(8, 16, 33, 0.40), rgba(8, 16, 33, 0.40)),
+        linear-gradient(135deg, rgba(247, 227, 183, 0.16) 0%, rgba(8, 16, 33, 0.42) 52%, rgba(8, 16, 33, 0.52) 100%);
+    }
+    .holo-layer .holo-header > span {
+      background: linear-gradient(rgba(8, 16, 33, 0.72), rgba(8, 16, 33, 0.72));
+      backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px);
+      box-shadow: 0 0 0 4px rgba(8, 16, 33, 0.72), 0 0 0 5px rgba(247, 227, 183, 0.22);
+    }
+
+    @media (max-width: 960px) {
+      .holo-layer .holo-focal {
+        background:
+          linear-gradient(rgba(8, 16, 33, 0.48), rgba(8, 16, 33, 0.48)),
+          linear-gradient(135deg, rgba(247, 227, 183, 0.16) 0%, rgba(8, 16, 33, 0.42) 52%, rgba(8, 16, 33, 0.52) 100%);
+      }
+    }
+
+  </style>
 </head>
 <body>
   <main>
@@ -627,7 +978,7 @@
       <div class="backdrop" aria-hidden="true">
         <picture>
           <source media="(max-width: 960px)" srcset="../assets/real-space-mobile.jpg">
-          <img src="../assets/real-space-desktop.jpg" alt="Collega's aan het werk in een warme, actieve bedrijfsruimte met natuurlijk licht">
+          <img src="../assets/real-space-desktop.jpg" alt="Actieve werkruimte met warme eiken tafels, materiaalstalen, open notitieboeken, laptops, tropische planten en een zwevend holografisch glazen scherm met banen van licht">
         </picture>
       </div>
       <div class="vignette" aria-hidden="true"></div>
@@ -666,46 +1017,46 @@
       <div class="hero-copy">
         <h1>
           Uw week zit vol.
-          <em>Maar hoeveel daarvan levert echt iets op?</em>
+          <em>Wat zou u laten groeien met een paar uur terug?</em>
         </h1>
-        <p class="subhead">Elke dag gaan er uren naar dezelfde vragen en losse klusjes, en glippen er klanten weg die nooit worden teruggebeld. Wij laten u in 14 dagen zwart-op-wit zien wat dat kost en wat u aan omzet misloopt — en helpen u daarna dat werk kwijt te raken.</p>
+        <p class="subhead">De telefoon gaat terwijl u met een klant bezig bent. De offerte die u gisteravond wilde sturen, ligt er nog. In 14 dagen laten wij u zien waar uren naar u terug kunnen komen en welke aanvragen nog klant kunnen worden, en wat dat u in euro's oplevert.</p>
         <a class="cta" href="mailto:hello@aestco.com?subject=14-daagse%20meting%20%E2%80%94%20Margin%20Signal">
           <span>Start de 14-daagse meting</span>
           <span class="cta-arrow" aria-hidden="true">&rarr;</span>
         </a>
       </div>
 
-      <aside class="holo-layer" aria-label="Een gewone werkweek">
+      <aside class="holo-layer" aria-label="Een gewone week">
         <div class="holo-header">
-          <span>Een gewone werkweek</span>
-          <span>Wat er echt gebeurt</span>
+          <span>Een gewone week</span>
+          <span>In één oogopslag</span>
         </div>
 
         <div class="holo-node node-1">
           <div class="node-meta">
             <span class="node-time">09:15</span>
-            <span class="node-state">Vanzelf opgelost</span>
+            <span class="node-state">In uw overzicht</span>
           </div>
-          <div class="node-quote">&ldquo;Weer dezelfde klantvraag&rdquo;</div>
+          <div class="node-quote">&ldquo;Drie vragen over openingstijden&rdquo;</div>
         </div>
 
         <div class="holo-node node-2">
           <div class="node-meta">
             <span class="node-time">14:10</span>
-            <span class="node-state">Zichtbaar in 14 dagen</span>
+            <span class="node-state">In uw overzicht</span>
           </div>
-          <div class="node-quote">&ldquo;Gemiste oproep van een nieuwe klant&rdquo;</div>
+          <div class="node-quote">&ldquo;Nieuwe aanvraag, het terugbellen waard&rdquo;</div>
         </div>
 
         <div class="holo-focal">
           <span class="ret tl"></span><span class="ret tr"></span>
           <span class="ret bl"></span><span class="ret br"></span>
           <div class="focal-head">
-            <span>Een gewone werkweek</span>
+            <span>Een gewone week</span>
             <span class="focal-live"><span class="pulse-dot"></span>Direct naar u</span>
           </div>
           <div class="focal-row">
-            <span class="focal-title">Nieuwe klant die vandaag wil starten</span>
+            <span class="focal-title">&ldquo;Nieuwe klant wil vandaag starten&rdquo;</span>
             <span class="focal-time">15:20</span>
           </div>
           <svg class="focal-wave" viewBox="0 0 360 22" fill="none" aria-hidden="true">
@@ -724,25 +1075,28 @@
       </aside>
     </section>
 
-    <!-- BAND 2: DE 14-DAAGSE METING -->
+    <!-- BAND 2: THE 14-DAY MEASUREMENT -->
     <section class="band" aria-labelledby="measurement-heading">
+      <div class="band-bg bg-s2" aria-hidden="true"><picture><source media="(max-width: 960px)" srcset="../assets/real-space-mobile.jpg"><img src="../assets/real-space-desktop.jpg" alt=""></picture></div>
       <svg class="orbital-bg" style="right:-180px; top:-140px; width:640px; height:640px;" viewBox="0 0 600 600" fill="none" aria-hidden="true">
         <circle cx="300" cy="300" r="250" stroke="rgba(247,227,183,0.16)" stroke-width="1" stroke-dasharray="4 10"/>
         <ellipse cx="300" cy="300" rx="280" ry="110" transform="rotate(-18 300 300)" stroke="rgba(226,242,255,0.14)" stroke-width="1"/>
       </svg>
 
       <div class="container xray-grid">
-        <div>
+        <div class="glass-panel">
+          <span class="ret tl"></span><span class="ret tr"></span>
+          <span class="ret bl"></span><span class="ret br"></span>
           <div class="band-eyebrow">02 &middot; De 14-daagse meting</div>
-          <h2 id="measurement-heading">Druk zijn is makkelijk. <em>Zien wat het u kost, is iets anders.</em></h2>
-          <p class="band-lead">Bijna elke ondernemer denkt dat hij het gewoon druk heeft. Intussen verdwijnt een groot deel van de week in dezelfde vragen, telefoontjes en losse klusjes — en glippen nieuwe aanvragen, offertes en oude klanten ongemerkt weg.</p>
-          <p class="band-lead" style="margin-top: 16px; color: var(--ivory-65);">Met een eenmalige, betaalde 14-daagse meting kijken wij rustig mee, zonder iets op uw werkvloer te veranderen. Wij rekenen zowel die verloren uren als de gemiste klanten direct om naar euro&rsquo;s — daarna beslist u zelf wat u ermee doet.</p>
+          <h2 id="measurement-heading">U kent uw bedrijf.<br><em>Wij voegen de cijfers toe.</em></h2>
+          <p class="band-lead">Donderdagavond. De dag zat vol, de telefoon bleef gaan, en de aanvraag van vanochtend krijgt pas morgen antwoord.</p>
+          <p class="band-lead" style="margin-top: 16px; color: var(--ivory-65);">Veertien dagen lang kijken wij rustig met u mee, zonder iets te veranderen aan hoe u en uw team werken. Daarna ziet u in euro's hoeveel uur per week naar u terug kan komen, hoeveel meer aanvragen klant kunnen worden, en wat één extra klant per maand voor uw bedrijf betekent.</p>
           <div class="benefit-box">
-            <div class="benefit-title">Uw directe voordeel</div>
+            <div class="benefit-title">Wat het u oplevert</div>
             <ul class="benefit-list">
-              <li><strong>Zwart-op-wit weten waar tijd en omzet weglekken</strong> voordat u kiest voor iets doorlopends.</li>
-              <li><strong>Precies zien hoeveel uur u en uw team elke week terugkrijgen</strong> voor klanten en groei.</li>
-              <li><strong>Volledig vrij</strong> om het zelf op te pakken of het overbodige werk door ons te laten regelen.</li>
+              <li><strong>Binnen 14 dagen een helder beeld</strong>, voordat u ergens aan vastzit.</li>
+              <li><strong>De uren die u en uw team elke week terugwinnen</strong>, voor klanten en groei.</li>
+              <li><strong>Vrij om het zelf op te pakken</strong>, of het door ons uit handen te laten nemen.</li>
             </ul>
           </div>
         </div>
@@ -752,43 +1106,43 @@
             <span class="ret tl"></span><span class="ret tr"></span>
             <span class="ret bl"></span><span class="ret br"></span>
             <div class="xray-head">
-              <span>Overzicht na 14 dagen</span>
-              <span>Zonder gedoe</span>
+              <span>Uw overzicht na 14 dagen</span>
+              <span>In één oogopslag</span>
             </div>
 
             <div class="signal-item">
               <div class="signal-top">
-                <span class="signal-label">Overbodig werk &amp; steeds dezelfde vragen</span>
-                <span class="signal-tag">Kost uren &amp; geld</span>
+                <span class="signal-label">Uren die u terugwint</span>
+                <span class="signal-tag">Per week</span>
               </div>
               <div class="signal-track"><div class="signal-fill" style="width: 78%;"></div></div>
-              <p class="signal-desc">Dezelfde klantvragen, planning nalopen en losse klusjes die elke dag uw team ophouden.</p>
+              <p class="signal-desc">Waar tijd naar u en uw team terug kan komen, berekend op uw eigen week.</p>
             </div>
 
             <div class="signal-item">
               <div class="signal-top">
-                <span class="signal-label">Klanten die u misloopt</span>
-                <span class="signal-tag">Gemiste omzet</span>
+                <span class="signal-label">Aanvragen die klant kunnen worden</span>
+                <span class="signal-tag">Extra omzet</span>
               </div>
               <div class="signal-track"><div class="signal-fill" style="width: 46%;"></div></div>
-              <p class="signal-desc">Gemiste oproepen en berichten, offertes zonder opvolging en eerdere klanten die nooit worden teruggevraagd.</p>
+              <p class="signal-desc">Telefoontjes, berichten en offertes die betaald werk kunnen worden.</p>
             </div>
 
             <div class="signal-item" style="margin-bottom: 0;">
               <div class="signal-top">
-                <span class="signal-label">Werk dat echt geld oplevert</span>
+                <span class="signal-label">Ruimte om te groeien</span>
                 <span class="signal-tag gold">Direct naar u</span>
               </div>
               <div class="signal-track"><div class="signal-fill gold" style="width: 28%;"></div></div>
-              <p class="signal-desc">Nieuwe klanten, lopende opdrachten en keuzes die uw bedrijf echt laten groeien.</p>
+              <p class="signal-desc">Meer tijd voor nieuwe klanten, uw beste werk en de beslissingen die uw bedrijf vooruit helpen.</p>
             </div>
 
             <div class="deliv-block">
               <div class="deliv-title">Wat u na 14 dagen ontvangt</div>
               <ul class="deliv-list">
-                <li><span class="deliv-num">01</span><span>E&eacute;n helder overzicht van welke vragen, telefoontjes en losse klusjes de meeste tijd opslokken &mdash; &eacute;n waar aanvragen en offertes weglekken.</span></li>
-                <li><span class="deliv-num">02</span><span>Zowel die verloren uren als de gemiste omzet direct omgerekend naar euro&rsquo;s per maand en per jaar op basis van uw eigen cijfers.</span></li>
-                <li><span class="deliv-num">03</span><span>Een concreet plan van welk overbodig werk direct bij uw team weggehaald kan worden.</span></li>
+                <li><span class="deliv-num">01</span><span>Eén helder overzicht van waar uren naar u terug kunnen komen, en welke aanvragen klant kunnen worden.</span></li>
+                <li><span class="deliv-num">02</span><span>Allebei in euro's per maand en per jaar, op basis van uw eigen cijfers.</span></li>
+                <li><span class="deliv-num">03</span><span>Een eenvoudig plan: wat er als eerste uit handen kan, en wat het u oplevert.</span></li>
               </ul>
             </div>
           </div>
@@ -798,44 +1152,49 @@
 
     <!-- BAND 3: THREE STEPS -->
     <section class="band band-alt" aria-labelledby="steps-heading">
+      <div class="band-bg bg-s3" aria-hidden="true"><picture><source media="(max-width: 960px)" srcset="../assets/real-space-mobile.jpg"><img src="../assets/real-space-desktop.jpg" alt=""></picture></div>
       <div class="container">
         <div class="steps-head">
-          <div class="band-eyebrow">03 &middot; Hoe het werkt</div>
-          <h2 id="steps-heading">Drie simpele stappen naar <em>rust en resultaat.</em></h2>
+          <span class="ret tl"></span><span class="ret tr"></span>
+          <span class="ret bl"></span><span class="ret br"></span>
+          <div class="band-eyebrow">03 &middot; Zo werkt het</div>
+          <h2 id="steps-heading">Drie simpele stappen naar <em>meer tijd en meer klanten.</em></h2>
+          <p class="band-lead" style="max-width: none;">De middag die u had vrijgehouden voor uw beste klant, gaat op aan telefoontjes, berichtjes en snelle vragen.</p>
         </div>
 
         <div class="steps-grid">
           <article class="step-card">
-            <span class="ret tl"></span><span class="ret br"></span>
-            <span class="step-num">01 &middot; 14 dagen meekijken</span>
-            <h3>Zien waar tijd weglekt en klanten wegvallen</h3>
-            <p>Wij laten u zwart-op-wit zien waar uren verdwijnen en waar oproepen, aanvragen en offertes blijven liggen — zonder gedoe voor uw team.</p>
+            <span class="ret tl"></span><span class="ret tr"></span><span class="ret bl"></span><span class="ret br"></span>
+            <span class="step-num">01 &middot; 14 dagen met u mee</span>
+            <h3>Zien waar uw uren en aanvragen meer kunnen opleveren</h3>
+            <p>Wij brengen een gewone week in kaart, zonder extra werk voor u of uw team.</p>
           </article>
           <article class="step-card">
-            <span class="ret tl"></span><span class="ret br"></span>
-            <span class="step-num">02 &middot; Overbodig werk weghalen</span>
-            <h3>Stil opgelost op de achtergrond</h3>
-            <p>Wat u en uw mensen niet zelf hoeven te doen, loopt netjes en stil op de achtergrond — zonder dat klanten iets missen.</p>
+            <span class="ret tl"></span><span class="ret tr"></span><span class="ret bl"></span><span class="ret br"></span>
+            <span class="step-num">02 &middot; U beslist</span>
+            <h3>Geregeld op de achtergrond</h3>
+            <p>Wat u kiest om uit handen te geven, loopt rustig op de achtergrond, en uw klanten krijgen dezelfde aandacht als altijd.</p>
           </article>
           <article class="step-card">
-            <span class="ret tl"></span><span class="ret br"></span>
+            <span class="ret tl"></span><span class="ret tr"></span><span class="ret bl"></span><span class="ret br"></span>
             <span class="step-num">03 &middot; Tijd en geld terug</span>
             <h3>Ruimte voor klanten en groei</h3>
-            <p>Meer rust op de werkvloer, minder onnodige uren en meer ruimte voor klanten en de groei van uw bedrijf.</p>
+            <p>Meer tijd in uw dag, meer aanvragen die klant worden, en ruimte voor het werk dat u wilt laten groeien.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- TEASER BAND: GRATIS 3-MINUTEN CHECK -->
+    <!-- TEASER BAND: FREE 3-MINUTE CHECK -->
     <section class="teaser-band" aria-label="Gratis 3-minuten check">
+      <div class="band-bg bg-s4" aria-hidden="true"><picture><source media="(max-width: 960px)" srcset="../assets/real-space-mobile.jpg"><img src="../assets/real-space-desktop.jpg" alt=""></picture></div>
       <div class="teaser-card">
         <span class="ret tl"></span><span class="ret tr"></span>
         <span class="ret bl"></span><span class="ret br"></span>
         <div class="teaser-copy">
           <div class="teaser-eyebrow">Gratis eerste stap</div>
           <h2 class="teaser-title">Nog niet klaar om te mailen?</h2>
-          <p class="teaser-sub">Twaalf korte vragen, berekend op uw eigen scherm met uw eigen cijfers. Niets van wat u invult wordt verstuurd.</p>
+          <p class="teaser-sub">Twaalf korte vragen, berekend op uw eigen scherm met uw eigen cijfers. In 3 minuten ziet u een eerste schatting, in uren en euro's, van wat uw week kan teruggeven. Niets van wat u invult wordt verstuurd.</p>
         </div>
         <a class="cta-secondary" href="check/">
           <span>Begin met de gratis 3-minuten check</span>
@@ -846,25 +1205,29 @@
 
     <!-- BAND 4: WEEKLY SUMMARY & CLOSING CTA -->
     <section class="band closing-band" aria-labelledby="closing-heading">
+      <div class="band-bg bg-s5" aria-hidden="true"><picture><source media="(max-width: 960px)" srcset="../assets/real-space-mobile.jpg"><img src="../assets/real-space-desktop.jpg" alt=""></picture></div>
       <svg class="orbital-bg" style="left:50%; top:50%; transform:translate(-50%,-50%); width:720px; height:720px;" viewBox="0 0 700 700" fill="none" aria-hidden="true">
         <circle cx="350" cy="350" r="290" stroke="rgba(247,227,183,0.14)" stroke-width="1" stroke-dasharray="3 11"/>
         <ellipse cx="350" cy="350" rx="320" ry="120" transform="rotate(14 350 350)" stroke="rgba(226,242,255,0.12)" stroke-width="1"/>
       </svg>
 
       <div class="closing-inner">
+        <span class="ret tl"></span><span class="ret tr"></span>
+        <span class="ret bl"></span><span class="ret br"></span>
         <div class="band-eyebrow">04 &middot; Elke vrijdag helder</div>
-        <p class="closing-promise">Elke vrijdag krijgt u &eacute;&eacute;n duidelijk overzicht: wat er speelde, wat vanzelf is opgelost en hoeveel tijd en geld u heeft teruggewonnen.</p>
+        <p class="closing-promise">Vrijdagmiddag. De week is omgevlogen, en de berichten van dinsdag wachten nog op antwoord. Elke vrijdag ontvangt u één kort overzicht: wat er binnenkwam, wat er geregeld is, en hoeveel tijd en geld er naar u terugkwam.</p>
         <h2 id="closing-heading">Zie eerst de cijfers. <em>Beslis daarna pas.</em></h2>
         <a class="cta" href="mailto:hello@aestco.com?subject=14-daagse%20meting%20%E2%80%94%20Margin%20Signal">
           <span>Start de 14-daagse meting</span>
           <span class="cta-arrow" aria-hidden="true">&rarr;</span>
         </a>
-        <p style="margin-top: 16px; font-size: 12px; letter-spacing: 0.08em; color: var(--ivory-55);">Eenmalige betaalde meting &middot; Zonder contract of verplichting daarna</p>
+        <p style="margin-top: 16px; font-size: 12px; letter-spacing: 0.08em; color: var(--ivory-55);">Eenmalige betaalde meting &middot; Geen contract of verplichting daarna</p>
       </div>
     </section>
   </main>
 
   <footer>
+    <div class="band-bg bg-ft" aria-hidden="true"><picture><source media="(max-width: 960px)" srcset="../assets/real-space-mobile.jpg"><img src="../assets/real-space-desktop.jpg" alt=""></picture></div>
     <div class="footer-inner">
       <span>Aesthetic Coherence | <a href="mailto:hello@aestco.com">hello@aestco.com</a> | KvK 82087040</span>
       <span><a href="../" hreflang="en" lang="en">English version &rarr;</a></span>
@@ -874,7 +1237,7 @@
       <p><strong>AVG / GDPR Privacyverklaring:</strong> Klant- en aanvraaggegevens worden uitsluitend gebruikt voor de uitvoering van bestelde B2B-diensten of gevraagde voorstellen en worden nooit verkocht of gedeeld met derden.</p>
       <p><strong>EU AI Act Art. 50 Melding:</strong> Waar ondersteunende tekst-, transcriptie- of analysetools worden ingezet binnen een opdracht, wordt dit vermeld en wordt elk resultaat voor levering door een mens gecontroleerd.</p>
     </div>
-  </footer>
+    </footer>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
   <script>
     (function () {

@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Margin Signal — Where Your Week Goes | Aesthetic Coherence</title>
-  <meta name="description" content="See in 14 days what repeat questions, small tasks, and missed enquiries cost your business in hours and euros — and take unnecessary work off your plate.">
+  <meta name="description" content="In 14 days, see in euros where hours can come back to you and which enquiries can still become your customers. Nothing changes until you decide.">
   <link rel="canonical" href="https://aestco.com/">
   <link rel="alternate" hreflang="nl-NL" href="https://aestco.com/nl/">
   <link rel="alternate" hreflang="en" href="https://aestco.com/">
@@ -14,12 +14,12 @@
   <meta property="og:locale:alternate" content="nl_NL">
   <meta property="og:site_name" content="Aesthetic Coherence">
   <meta property="og:title" content="Margin Signal — Where Your Week Goes | Aesthetic Coherence">
-  <meta property="og:description" content="See in 14 days what repeat questions, small tasks, and missed enquiries cost your business in hours and euros — and take unnecessary work off your plate.">
+  <meta property="og:description" content="In 14 days, see in euros where hours can come back to you and which enquiries can still become your customers. Nothing changes until you decide.">
   <meta property="og:url" content="https://aestco.com/">
   <meta property="og:image" content="https://aestco.com/assets/real-space-desktop.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Margin Signal — Where Your Week Goes | Aesthetic Coherence">
-  <meta name="twitter:description" content="See in 14 days what repeat questions, small tasks, and missed enquiries cost your business in hours and euros — and take unnecessary work off your plate.">
+  <meta name="twitter:description" content="In 14 days, see in euros where hours can come back to you and which enquiries can still become your customers. Nothing changes until you decide.">
   <meta name="twitter:image" content="https://aestco.com/assets/real-space-desktop.jpg">
   <script type="application/ld+json">
   {
@@ -46,7 +46,7 @@
         "name": "Margin Signal — 14-Day Measurement",
         "provider": { "@type": "Organization", "name": "Aesthetic Coherence" },
         "url": "https://aestco.com/",
-        "description": "A one-time, fixed-fee 14-day measurement that shows in hours and euros what repeat questions, small tasks, and missed enquiries cost your business."
+        "description": "A one-time, fixed-fee 14-day measurement that shows in hours and euros where time can come back to you and which enquiries can still become customers."
       },
       {
         "@type": "BreadcrumbList",
@@ -618,7 +618,358 @@
           rgba(5, 10, 22, 0) 100%);
       }
     }
-    </style>
+    
+    /* === V4: APPROVED HERO GLASS CONTINUATION ACROSS ALL SECTIONS === */
+    :root {
+      --ivory-65: rgba(247, 245, 239, 0.84);
+      --ivory-55: rgba(247, 245, 239, 0.74);
+    }
+
+    /* Section background photo layer (distinct crops/pans of the edited approved image) */
+    .band, .teaser-band, .closing-band, footer {
+      position: relative;
+      overflow: hidden;
+      isolation: isolate;
+      background: #060c1a !important;
+    }
+    .band > .container,
+    .teaser-band > .teaser-card,
+    .closing-band > .closing-inner,
+    footer > .footer-inner,
+    footer > .footer-legal {
+      position: relative;
+      z-index: 2;
+    }
+    .band-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+    .band-bg picture, .band-bg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      filter: saturate(1.04) contrast(1.03);
+    }
+    .band-bg::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(60% 62% at 68% 46%, rgba(216, 178, 110, 0.10) 0%, rgba(10, 19, 38, 0.34) 55%, rgba(5, 10, 22, 0.74) 100%),
+        linear-gradient(180deg, rgba(6, 12, 26, 0.68) 0%, rgba(8, 17, 34, 0.42) 32%, rgba(8, 17, 34, 0.46) 72%, rgba(6, 12, 26, 0.78) 100%);
+    }
+
+    /* Distinct crops/pans per section */
+    .bg-s2 img { object-position: 78% 44%; transform: scale(1.16); }
+    .bg-s3 img { object-position: 52% 76%; transform: scale(1.22); }
+    .bg-s4 img { object-position: 34% 28%; transform: scale(1.24); }
+    .bg-s5 img { object-position: 62% 50%; transform: scale(1.06); }
+    .bg-ft img { object-position: 50% 88%; transform: scale(1.18); }
+
+    /* Shared hero-grade holographic glass panels for lower sections */
+    .glass-panel {
+      position: relative;
+      padding: 36px 38px 34px;
+      background: linear-gradient(155deg, rgba(16, 30, 56, 0.60) 0%, rgba(9, 18, 36, 0.48) 58%, rgba(6, 12, 26, 0.64) 100%);
+      backdrop-filter: blur(14px) saturate(1.18);
+      -webkit-backdrop-filter: blur(14px) saturate(1.18);
+      border: 1px solid rgba(247, 227, 183, 0.34);
+      box-shadow: 0 26px 64px rgba(0, 0, 0, 0.46), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+    }
+    .xray-frame {
+      background: linear-gradient(148deg, rgba(18, 33, 62, 0.62) 0%, rgba(10, 20, 42, 0.50) 55%, rgba(6, 12, 26, 0.68) 100%);
+      backdrop-filter: blur(14px) saturate(1.18);
+      -webkit-backdrop-filter: blur(14px) saturate(1.18);
+      border: 1px solid rgba(247, 227, 183, 0.36);
+      box-shadow: 0 30px 72px rgba(0, 0, 0, 0.50), inset 0 1px 0 rgba(255, 255, 255, 0.24);
+    }
+    .benefit-box {
+      background: linear-gradient(155deg, rgba(247, 227, 183, 0.08) 0%, rgba(8, 17, 34, 0.44) 100%);
+      border: 1px solid rgba(247, 227, 183, 0.26);
+      padding: 20px 22px;
+      margin-top: 24px;
+    }
+    .benefit-list li, .deliv-list li {
+      font-size: 16px;
+      line-height: 1.58;
+      color: var(--ivory-80);
+    }
+    .signal-desc {
+      font-size: 16px;
+      line-height: 1.55;
+      color: var(--ivory-80);
+    }
+    .steps-head {
+      max-width: 680px;
+      margin-bottom: 44px;
+      padding: 28px 34px;
+      position: relative;
+      background: linear-gradient(155deg, rgba(16, 30, 56, 0.56) 0%, rgba(8, 17, 34, 0.44) 100%);
+      backdrop-filter: blur(12px) saturate(1.15);
+      -webkit-backdrop-filter: blur(12px) saturate(1.15);
+      border: 1px solid rgba(247, 227, 183, 0.30);
+      box-shadow: 0 20px 48px rgba(0, 0, 0, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+    }
+    .step-card {
+      background: linear-gradient(155deg, rgba(16, 30, 56, 0.60) 0%, rgba(8, 17, 34, 0.52) 100%);
+      backdrop-filter: blur(14px) saturate(1.18);
+      -webkit-backdrop-filter: blur(14px) saturate(1.18);
+      border: 1px solid rgba(247, 227, 183, 0.34);
+      box-shadow: 0 24px 56px rgba(0, 0, 0, 0.44), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+    }
+    .step-card p {
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--ivory-80);
+    }
+    .teaser-band {
+      padding: 96px 56px;
+      border-top: 1px solid rgba(247, 227, 183, 0.16);
+      border-bottom: 1px solid rgba(247, 227, 183, 0.16);
+    }
+    .teaser-card {
+      background: linear-gradient(155deg, rgba(16, 30, 56, 0.64) 0%, rgba(8, 17, 34, 0.54) 100%);
+      backdrop-filter: blur(16px) saturate(1.2);
+      -webkit-backdrop-filter: blur(16px) saturate(1.2);
+      border: 1px solid rgba(247, 227, 183, 0.38);
+      box-shadow: 0 26px 64px rgba(0, 0, 0, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+    }
+    .teaser-sub {
+      font-size: 16px;
+      line-height: 1.58;
+      color: var(--ivory-80);
+    }
+    .cta-secondary {
+      min-height: 46px;
+      background: rgba(10, 19, 38, 0.56);
+      border-color: rgba(247, 227, 183, 0.58);
+    }
+    .closing-band {
+      padding: 120px 56px 110px;
+    }
+    .closing-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 48px 46px 44px;
+      background: linear-gradient(155deg, rgba(16, 30, 56, 0.62) 0%, rgba(8, 17, 34, 0.52) 100%);
+      backdrop-filter: blur(16px) saturate(1.2);
+      -webkit-backdrop-filter: blur(16px) saturate(1.2);
+      border: 1px solid rgba(247, 227, 183, 0.38);
+      box-shadow: 0 30px 72px rgba(0, 0, 0, 0.50), inset 0 1px 0 rgba(255, 255, 255, 0.24);
+    }
+    .closing-promise {
+      font-size: 17px;
+      color: var(--ivory-80);
+    }
+    footer {
+      border-top: 1px solid rgba(247, 227, 183, 0.24);
+      padding: 36px 56px 40px;
+    }
+    .footer-inner, .footer-legal {
+      background: linear-gradient(155deg, rgba(12, 24, 46, 0.62) 0%, rgba(7, 14, 28, 0.58) 100%);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(247, 227, 183, 0.22);
+      padding: 18px 26px;
+    }
+    .footer-legal {
+      margin-top: 12px;
+      color: var(--ivory-80);
+    }
+    .footer-legal strong { color: var(--ivory); }
+    .footer-inner a { color: var(--gold-bright); }
+    .menu-toggle { min-height: 44px; min-width: 72px; align-items: center; justify-content: center; }
+    .cta { min-height: 48px; }
+
+    @media (max-width: 960px) {
+      .hero-copy .subhead { font-size: 16px !important; line-height: 1.56 !important; }
+      .band-lead { font-size: 16px !important; line-height: 1.6 !important; }
+      .glass-panel { padding: 26px 22px 24px; }
+      .steps-head { padding: 22px 20px; margin-bottom: 28px; }
+      .teaser-band { padding: 56px 20px; }
+      .closing-band { padding: 72px 20px 64px; }
+      .closing-inner { padding: 32px 22px 30px; }
+      footer { padding: 28px 20px 32px; }
+      .footer-inner, .footer-legal { padding: 16px 18px; }
+      .bg-s2 img { object-position: 62% 28%; transform: scale(1.08); }
+      .bg-s3 img { object-position: 48% 54%; transform: scale(1.12); }
+      .bg-s4 img { object-position: 38% 24%; transform: scale(1.14); }
+      .bg-s5 img { object-position: 50% 42%; transform: scale(1.06); }
+      .bg-ft img { object-position: 50% 72%; transform: scale(1.10); }
+    }
+
+
+    /* === V4B: WARM, LIT LOWER SECTIONS AND LIGHT GLASS === */
+    :is(.band, .teaser-band, footer) {
+      background: #b9976d !important;
+      border-color: rgba(247, 227, 183, 0.30);
+      color: #120e09;
+    }
+    .band-bg {
+      isolation: isolate;
+      background: #493927;
+      container-type: size;
+    }
+    .band-bg picture { position: absolute; inset: 0; }
+    .band-bg picture img {
+      filter: sepia(0.14) saturate(1.10) brightness(1.22) contrast(0.94);
+      mix-blend-mode: screen;
+      object-view-box: inset(2% 0% 8% 36%);
+    }
+    .band-bg::after { content: none; display: none; }
+    .orbital-bg { opacity: 0.65; }
+
+    .bg-s2 img { object-position: 30% 42%; transform: scale(1.04); }
+    .bg-s3 img { object-position: 0% 65%; transform: scale(1.08); }
+    .bg-s4 img { object-position: 100% 20%; transform: scale(1.04); }
+    .bg-s5 img { object-position: 55% 35%; transform: scale(1.00); }
+    .bg-ft img { object-position: 20% 70%; transform: scale(1.00); }
+
+    :is(.band, .teaser-band, footer) :is(.glass-panel, .xray-frame, .steps-head, .step-card, .teaser-card, .closing-inner, .footer-inner, .footer-legal) {
+      background: linear-gradient(145deg, rgba(255, 247, 229, 0.62) 0%, rgba(255, 238, 207, 0.54) 55%, rgba(255, 248, 232, 0.60) 100%);
+      -webkit-backdrop-filter: blur(3px) brightness(1.12) saturate(1.06);
+      backdrop-filter: blur(3px) brightness(1.12) saturate(1.06);
+      border: 1px solid rgba(255, 225, 160, 0.82);
+      box-shadow: 0 16px 42px rgba(75, 47, 20, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.48);
+    }
+    :is(.band, .teaser-band, footer) .ret {
+      border-color: #ffe9b8;
+      filter: drop-shadow(0 0 1px rgba(116, 78, 25, 0.75));
+    }
+    .band .benefit-box {
+      background: rgba(255, 245, 222, 0.10);
+      border: 1px solid rgba(255, 225, 160, 0.72);
+    }
+
+    body :is(.band, .teaser-band, footer) :is(h2, h3, p, li, div, span, strong, a):not(.ret) {
+      color: #100d09 !important;
+      text-shadow: none;
+    }
+    body :is(.band, .teaser-band, footer) :is(h2 em, .band-eyebrow, .teaser-eyebrow, .xray-head span, .signal-tag, .signal-tag.gold, .benefit-title, .deliv-title, .deliv-num, .step-num, footer a) {
+      color: #382404 !important;
+      font-weight: 600;
+    }
+    body :is(.band, .teaser-band, footer) h2 em { font-weight: 500; }
+    body :is(.band, .teaser-band) :is(p, li) { font-weight: 400; }
+    body :is(.band, .teaser-band) li strong { font-weight: 600; }
+
+    body :is(.band, .teaser-band, footer) :is(
+      h2, h3, p, li, .band-eyebrow, .teaser-eyebrow,
+      .xray-head span, .signal-label, .signal-tag,
+      .benefit-title, .deliv-title, .step-num, .footer-inner > span
+    ) {
+      text-shadow: 0 0 1px rgba(255, 246, 225, 0.65);
+    }
+
+    body :is(.band, .teaser-band) .band-eyebrow::before {
+      background: linear-gradient(90deg, #6d4c1b, #a47b3b);
+    }
+    :is(.band, .teaser-band) :is(.xray-head, .deliv-block) {
+      border-color: rgba(92, 64, 25, 0.32);
+    }
+    :is(.band, .teaser-band) .signal-track {
+      background: rgba(79, 55, 25, 0.18);
+    }
+    :is(.band, .teaser-band) .signal-fill {
+      background: linear-gradient(90deg, rgba(113, 79, 35, 0.55), rgba(89, 59, 23, 0.85));
+    }
+    :is(.band, .teaser-band) .signal-fill.gold {
+      background: linear-gradient(90deg, #d3a852, #9c6d23);
+      box-shadow: none;
+    }
+    body :is(.band, .teaser-band) :is(.cta, .cta-secondary) {
+      background: rgba(255, 246, 225, 0.66);
+      border: 1px solid #76551f;
+      color: #100d09 !important;
+      -webkit-backdrop-filter: blur(3px);
+      backdrop-filter: blur(3px);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.55), 0 4px 16px rgba(90,60,24,.12);
+    }
+    body :is(.band, .teaser-band) :is(.cta, .cta-secondary):hover {
+      background: rgba(255, 246, 225, 0.85);
+      color: #100d09 !important;
+    }
+
+    @media (max-width: 960px) {
+      .band-bg { background-color: #35291c; }
+      .band-bg picture, .band-bg picture img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        transform: none;
+        object-view-box: inset(1% 0% 40% 0%);
+        object-position: 35% 30%;
+      }
+      .band-bg picture img {
+        filter: sepia(0.10) saturate(1.08) brightness(1.12) contrast(0.96);
+      }
+      .bg-s4 picture img { object-position: 10% 15%; }
+      .bg-s5 picture img { object-position: 55% 35%; }
+      .bg-ft picture img { object-position: 85% 25%; }
+
+      :is(.bg-s2, .bg-s3) picture { top: 0; bottom: auto; height: 38%; position: absolute; }
+      :is(.bg-s2, .bg-s3)::before,
+      :is(.bg-s2, .bg-s3)::after {
+        content: "";
+        display: block;
+        position: absolute;
+        left: 0; right: 0;
+        background-image: url("assets/real-space-mobile.jpg");
+        background-repeat: no-repeat;
+        background-size: max(100cqw, calc(var(--f) * 100cqh * .5625 / .60)) auto;
+        background-position: var(--px, 50%) 0%;
+        filter: sepia(0.10) saturate(1.08) brightness(1.12) contrast(0.96);
+        mix-blend-mode: screen;
+        -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 18%, #000 100%);
+        mask-image: linear-gradient(to bottom, transparent 0, #000 18%, #000 100%);
+      }
+      .bg-s2 picture img { object-position: 15% 20%; }
+      .bg-s3 picture img { object-position: 70% 20%; }
+
+      :is(.bg-s2, .bg-s3)::before {
+        --f: .38; --px: 85%;
+        top: 31%; height: 38%; z-index: 1;
+      }
+      :is(.bg-s2, .bg-s3)::after {
+        --f: .38; --px: 40%;
+        top: 62%; height: 38%; z-index: 2;
+      }
+      .bg-s3::before { --px: 10%; }
+      .bg-s3::after { --px: 95%; }
+    }
+
+
+    /* Hero tag contrast: darker translucent glass, without changing layout */
+    .holo-layer .holo-node {
+      background:
+        linear-gradient(rgba(8, 16, 33, 0.68), rgba(8, 16, 33, 0.68)),
+        linear-gradient(135deg, rgba(226, 242, 255, 0.08) 0%, rgba(7, 14, 28, 0.28) 100%);
+    }
+    .holo-layer .holo-focal {
+      background:
+        linear-gradient(rgba(8, 16, 33, 0.40), rgba(8, 16, 33, 0.40)),
+        linear-gradient(135deg, rgba(247, 227, 183, 0.16) 0%, rgba(8, 16, 33, 0.42) 52%, rgba(8, 16, 33, 0.52) 100%);
+    }
+    .holo-layer .holo-header > span {
+      background: linear-gradient(rgba(8, 16, 33, 0.72), rgba(8, 16, 33, 0.72));
+      backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px);
+      box-shadow: 0 0 0 4px rgba(8, 16, 33, 0.72), 0 0 0 5px rgba(247, 227, 183, 0.22);
+    }
+
+    @media (max-width: 960px) {
+      .holo-layer .holo-focal {
+        background:
+          linear-gradient(rgba(8, 16, 33, 0.48), rgba(8, 16, 33, 0.48)),
+          linear-gradient(135deg, rgba(247, 227, 183, 0.16) 0%, rgba(8, 16, 33, 0.42) 52%, rgba(8, 16, 33, 0.52) 100%);
+      }
+    }
+
+  </style>
 </head>
 <body>
   <main>
@@ -627,7 +978,7 @@
       <div class="backdrop" aria-hidden="true">
         <picture>
           <source media="(max-width: 960px)" srcset="assets/real-space-mobile.jpg">
-          <img src="assets/real-space-desktop.jpg" alt="Team members working together in a warm, active operating business space with natural light">
+          <img src="assets/real-space-desktop.jpg" alt="Active studio workspace with warm oak tables, material samples, open notebooks, laptops, tropical greenery, and a floating holographic orbital glass screen">
         </picture>
       </div>
       <div class="vignette" aria-hidden="true"></div>
@@ -666,9 +1017,9 @@
       <div class="hero-copy">
         <h1>
           Your week is full.
-          <em>How much of it actually pays off?</em>
+          <em>Imagine what a few hours back could grow.</em>
         </h1>
-        <p class="subhead">Every day, hours disappear into the same repeat questions and small tasks, while enquiries slip away without a follow-up. In 14 days, we show you in black and white what that costs and what revenue you are missing — and then help you get that work off your plate.</p>
+        <p class="subhead">The phone rings while you're with a customer. The quote you meant to send last night is still waiting. In 14 days we show you where hours can come back to you and which enquiries can still become customers, and what that is worth to you in euros.</p>
         <a class="cta" href="mailto:hello@aestco.com?subject=14-Day%20Measurement%20%E2%80%94%20Margin%20Signal">
           <span>Start the 14-day measurement</span>
           <span class="cta-arrow" aria-hidden="true">&rarr;</span>
@@ -678,23 +1029,23 @@
       <aside class="holo-layer" aria-label="An ordinary week">
         <div class="holo-header">
           <span>An ordinary week</span>
-          <span>What really happens</span>
+          <span>At a glance</span>
         </div>
 
         <div class="holo-node node-1">
           <div class="node-meta">
             <span class="node-time">09:15</span>
-            <span class="node-state">Handled automatically</span>
+            <span class="node-state">In your summary</span>
           </div>
-          <div class="node-quote">&ldquo;Same customer question again&rdquo;</div>
+          <div class="node-quote">&ldquo;Three questions about opening times&rdquo;</div>
         </div>
 
         <div class="holo-node node-2">
           <div class="node-meta">
             <span class="node-time">14:10</span>
-            <span class="node-state">Spotted in 14 days</span>
+            <span class="node-state">In your summary</span>
           </div>
-          <div class="node-quote">&ldquo;Missed call from a new enquiry&rdquo;</div>
+          <div class="node-quote">&ldquo;New enquiry worth a call back&rdquo;</div>
         </div>
 
         <div class="holo-focal">
@@ -705,7 +1056,7 @@
             <span class="focal-live"><span class="pulse-dot"></span>Straight to you</span>
           </div>
           <div class="focal-row">
-            <span class="focal-title">New client ready to start today</span>
+            <span class="focal-title">&ldquo;New client ready to start today&rdquo;</span>
             <span class="focal-time">15:20</span>
           </div>
           <svg class="focal-wave" viewBox="0 0 360 22" fill="none" aria-hidden="true">
@@ -726,23 +1077,26 @@
 
     <!-- BAND 2: THE 14-DAY MEASUREMENT -->
     <section class="band" aria-labelledby="measurement-heading">
+      <div class="band-bg bg-s2" aria-hidden="true"><picture><source media="(max-width: 960px)" srcset="assets/real-space-mobile.jpg"><img src="assets/real-space-desktop.jpg" alt=""></picture></div>
       <svg class="orbital-bg" style="right:-180px; top:-140px; width:640px; height:640px;" viewBox="0 0 600 600" fill="none" aria-hidden="true">
         <circle cx="300" cy="300" r="250" stroke="rgba(247,227,183,0.16)" stroke-width="1" stroke-dasharray="4 10"/>
         <ellipse cx="300" cy="300" rx="280" ry="110" transform="rotate(-18 300 300)" stroke="rgba(226,242,255,0.14)" stroke-width="1"/>
       </svg>
 
       <div class="container xray-grid">
-        <div>
+        <div class="glass-panel">
+          <span class="ret tl"></span><span class="ret tr"></span>
+          <span class="ret bl"></span><span class="ret br"></span>
           <div class="band-eyebrow">02 &middot; The 14-day measurement</div>
-          <h2 id="measurement-heading">Being busy is easy. <em>Seeing what it costs you is another story.</em></h2>
-          <p class="band-lead">Almost every business owner thinks they are simply busy. Meanwhile, a huge part of the week disappears into repeat questions, calls, and small tasks — and new enquiries, quotes, and past customers quietly slip through.</p>
-          <p class="band-lead" style="margin-top: 16px; color: var(--ivory-65);">Through a one-time, fixed-fee 14-day measurement, we watch quietly without changing a thing about how your team works. We turn both those lost hours and missed customers straight into euros — after that, you decide what to do next.</p>
+          <h2 id="measurement-heading">You know your business.<br><em>We add the numbers.</em></h2>
+          <p class="band-lead">Thursday evening. The day was full, the phone kept going, and this morning's enquiry gets its answer tomorrow.</p>
+          <p class="band-lead" style="margin-top: 16px; color: var(--ivory-65);">For 14 days we keep track alongside you, without changing anything in how you and your team work. Then you see in euros how many hours a week can come back to you, how many more enquiries can become customers, and what one extra customer a month means for your business.</p>
           <div class="benefit-box">
-            <div class="benefit-title">Your direct benefits</div>
+            <div class="benefit-title">What you gain</div>
             <ul class="benefit-list">
-              <li><strong>Know in black and white where time and revenue are slipping away</strong> before committing to anything ongoing.</li>
-              <li><strong>See exactly how many hours you and your team win back each week</strong> for clients and growth.</li>
-              <li><strong>Completely free</strong> to handle it yourself or let us take the unnecessary work off your plate.</li>
+              <li><strong>A clear picture in 14 days</strong>, before you commit to anything.</li>
+              <li><strong>The hours you and your team can win back each week</strong>, for clients and growth.</li>
+              <li><strong>Free to act on it yourself</strong>, or have us take it off your hands.</li>
             </ul>
           </div>
         </div>
@@ -752,43 +1106,43 @@
             <span class="ret tl"></span><span class="ret tr"></span>
             <span class="ret bl"></span><span class="ret br"></span>
             <div class="xray-head">
-              <span>Summary after 14 days</span>
-              <span>Zero hassle</span>
+              <span>Your summary after 14 days</span>
+              <span>At a glance</span>
             </div>
 
             <div class="signal-item">
               <div class="signal-top">
-                <span class="signal-label">Unnecessary work &amp; repeat questions</span>
-                <span class="signal-tag">Costs hours &amp; money</span>
+                <span class="signal-label">Hours you can win back</span>
+                <span class="signal-tag">Per week</span>
               </div>
               <div class="signal-track"><div class="signal-fill" style="width: 78%;"></div></div>
-              <p class="signal-desc">The same customer questions, checking schedules, and small tasks that slow your team down every day.</p>
+              <p class="signal-desc">Where time can come back to you and your team, worked out on your own week.</p>
             </div>
 
             <div class="signal-item">
               <div class="signal-top">
-                <span class="signal-label">Customers slipping through</span>
-                <span class="signal-tag">Missed revenue</span>
+                <span class="signal-label">Enquiries that can become customers</span>
+                <span class="signal-tag">Extra revenue</span>
               </div>
               <div class="signal-track"><div class="signal-fill" style="width: 46%;"></div></div>
-              <p class="signal-desc">Missed calls and messages, quotes nobody follows up, and past customers never invited back.</p>
+              <p class="signal-desc">Calls, messages and quotes that can turn into paying work.</p>
             </div>
 
             <div class="signal-item" style="margin-bottom: 0;">
               <div class="signal-top">
-                <span class="signal-label">Work that actually pays off</span>
+                <span class="signal-label">Room to grow</span>
                 <span class="signal-tag gold">Straight to you</span>
               </div>
               <div class="signal-track"><div class="signal-fill gold" style="width: 28%;"></div></div>
-              <p class="signal-desc">New clients, real work for customers, and decisions that genuinely grow your business.</p>
+              <p class="signal-desc">More time for new clients, your best work and the decisions that move your business forward.</p>
             </div>
 
             <div class="deliv-block">
               <div class="deliv-title">What you receive after 14 days</div>
               <ul class="deliv-list">
-                <li><span class="deliv-num">01</span><span>One clear single-page breakdown of the repeat questions, calls, and small tasks draining time — plus where enquiries and quotes are slipping through.</span></li>
-                <li><span class="deliv-num">02</span><span>Both those lost hours and missed revenue translated into euros per month and per year on your own numbers.</span></li>
-                <li><span class="deliv-num">03</span><span>A clear plan of what unnecessary work can be taken off your team right away.</span></li>
+                <li><span class="deliv-num">01</span><span>One clear page showing where hours can come back to you, and which enquiries can turn into customers.</span></li>
+                <li><span class="deliv-num">02</span><span>Both in euros per month and per year, on your own numbers.</span></li>
+                <li><span class="deliv-num">03</span><span>A plain plan of what can be taken off your hands first, and what it brings you.</span></li>
               </ul>
             </div>
           </div>
@@ -798,30 +1152,34 @@
 
     <!-- BAND 3: THREE STEPS -->
     <section class="band band-alt" aria-labelledby="steps-heading">
+      <div class="band-bg bg-s3" aria-hidden="true"><picture><source media="(max-width: 960px)" srcset="assets/real-space-mobile.jpg"><img src="assets/real-space-desktop.jpg" alt=""></picture></div>
       <div class="container">
         <div class="steps-head">
+          <span class="ret tl"></span><span class="ret tr"></span>
+          <span class="ret bl"></span><span class="ret br"></span>
           <div class="band-eyebrow">03 &middot; How it works</div>
-          <h2 id="steps-heading">Three simple steps to <em>calm and real results.</em></h2>
+          <h2 id="steps-heading">Three simple steps to <em>more time and more customers.</em></h2>
+          <p class="band-lead" style="max-width: none;">The afternoon you set aside for your best customer goes to calls, messages and quick questions instead.</p>
         </div>
 
         <div class="steps-grid">
           <article class="step-card">
-            <span class="ret tl"></span><span class="ret br"></span>
-            <span class="step-num">01 &middot; 14 days of watching</span>
-            <h3>See where time leaks and customers slip away</h3>
-            <p>We show you in black and white where hours disappear and where calls, enquiries, and quotes go unanswered — with zero hassle for your team.</p>
+            <span class="ret tl"></span><span class="ret tr"></span><span class="ret bl"></span><span class="ret br"></span>
+            <span class="step-num">01 &middot; 14 days alongside you</span>
+            <h3>See where your hours and enquiries can do more</h3>
+            <p>We map an ordinary week, without adding any work for you or your team.</p>
           </article>
           <article class="step-card">
-            <span class="ret tl"></span><span class="ret br"></span>
-            <span class="step-num">02 &middot; Remove unnecessary work</span>
-            <h3>Handled quietly in the background</h3>
-            <p>Everything you and your people don&rsquo;t need to do yourselves runs smoothly in the background — without customers missing a thing.</p>
+            <span class="ret tl"></span><span class="ret tr"></span><span class="ret bl"></span><span class="ret br"></span>
+            <span class="step-num">02 &middot; You decide</span>
+            <h3>Taken care of in the background</h3>
+            <p>Whatever you choose to hand over runs smoothly in the background, and your customers get the same care as always.</p>
           </article>
           <article class="step-card">
-            <span class="ret tl"></span><span class="ret br"></span>
+            <span class="ret tl"></span><span class="ret tr"></span><span class="ret bl"></span><span class="ret br"></span>
             <span class="step-num">03 &middot; Time and money back</span>
             <h3>Room for clients and growth</h3>
-            <p>More calm on the floor, fewer wasted hours, and real room for customers and growing your business.</p>
+            <p>More time in your day, more enquiries turned into customers, and room for the work you want to grow.</p>
           </article>
         </div>
       </div>
@@ -829,13 +1187,14 @@
 
     <!-- TEASER BAND: FREE 3-MINUTE CHECK -->
     <section class="teaser-band" aria-label="Free 3-minute check">
+      <div class="band-bg bg-s4" aria-hidden="true"><picture><source media="(max-width: 960px)" srcset="assets/real-space-mobile.jpg"><img src="assets/real-space-desktop.jpg" alt=""></picture></div>
       <div class="teaser-card">
         <span class="ret tl"></span><span class="ret tr"></span>
         <span class="ret bl"></span><span class="ret br"></span>
         <div class="teaser-copy">
           <div class="teaser-eyebrow">Free first step</div>
           <h2 class="teaser-title">Not ready to email yet?</h2>
-          <p class="teaser-sub">Twelve short questions, calculated on your own screen from your own numbers. Nothing you type is sent anywhere.</p>
+          <p class="teaser-sub">Twelve short questions, worked out on your own screen from your own numbers. In 3 minutes you see a first estimate, in hours and euros, of what your week could give back. Nothing you type is sent anywhere.</p>
         </div>
         <a class="cta-secondary" href="scorecard/">
           <span>Start with the free 3-minute check</span>
@@ -846,14 +1205,17 @@
 
     <!-- BAND 4: WEEKLY SUMMARY & CLOSING CTA -->
     <section class="band closing-band" aria-labelledby="closing-heading">
+      <div class="band-bg bg-s5" aria-hidden="true"><picture><source media="(max-width: 960px)" srcset="assets/real-space-mobile.jpg"><img src="assets/real-space-desktop.jpg" alt=""></picture></div>
       <svg class="orbital-bg" style="left:50%; top:50%; transform:translate(-50%,-50%); width:720px; height:720px;" viewBox="0 0 700 700" fill="none" aria-hidden="true">
         <circle cx="350" cy="350" r="290" stroke="rgba(247,227,183,0.14)" stroke-width="1" stroke-dasharray="3 11"/>
         <ellipse cx="350" cy="350" rx="320" ry="120" transform="rotate(14 350 350)" stroke="rgba(226,242,255,0.12)" stroke-width="1"/>
       </svg>
 
       <div class="closing-inner">
+        <span class="ret tl"></span><span class="ret tr"></span>
+        <span class="ret bl"></span><span class="ret br"></span>
         <div class="band-eyebrow">04 &middot; Clear every Friday</div>
-        <p class="closing-promise">Every Friday you receive one clear summary: what came up, what was handled automatically, and how much time and money you won back.</p>
+        <p class="closing-promise">Friday afternoon. The week flew by, and Tuesday's messages are still waiting for an answer. Every Friday you get one short summary: what came in, what was taken care of, and how much time and money came back to you.</p>
         <h2 id="closing-heading">See the numbers first. <em>Decide after.</em></h2>
         <a class="cta" href="mailto:hello@aestco.com?subject=14-Day%20Measurement%20%E2%80%94%20Margin%20Signal">
           <span>Start the 14-day measurement</span>
@@ -865,6 +1227,7 @@
   </main>
 
   <footer>
+    <div class="band-bg bg-ft" aria-hidden="true"><picture><source media="(max-width: 960px)" srcset="assets/real-space-mobile.jpg"><img src="assets/real-space-desktop.jpg" alt=""></picture></div>
     <div class="footer-inner">
       <span>Aesthetic Coherence | <a href="mailto:hello@aestco.com">hello@aestco.com</a> | KvK 82087040</span>
       <span><a href="nl/" hreflang="nl-NL" lang="nl">Nederlandse versie &rarr;</a></span>

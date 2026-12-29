@@ -1,23 +1,21 @@
 # Aesthetic Coherence
 
-> Aesthetic Coherence is a B2B operational improvement and fixed-scope services firm based in Moordrecht, Netherlands (KvK 82087040, VAT NL003639351B98). Its flagship service, Margin Signal, measures where operating companies lose hours and money to repeat questions, calls, and daily interruptions over 14 days — and removes that work permanently. Contact: hello@aestco.com (direct email desk, reply within 2 business days).
+> Aesthetic Coherence is an Eenmanszaak (Dutch sole proprietorship) based in Moordrecht, Netherlands. KvK 82087040 · VAT / BTW-id NL003639351B98. Contact: hello@aestco.com. We help businesses find the time and money they lose on unnecessary work, and the revenue they are missing.
 
-## Flagship Service — Margin Signal
+## Margin Signal
 
-- [Margin Signal (English)](https://aestco.com/): A one-time, fixed-fee 14-day operational measurement for operating businesses. Measures repeat calls, questions, and daily interruptions without disrupting daily work, delivers a black-and-white report of hours lost and monthly cost plus a prioritized action plan, with no contract or obligation afterward.
-- [Margin Signal (Nederlands)](https://aestco.com/nl/): Een eenmalige, betaalde 14-daagse meting voor Nederlandse bedrijven en B.V.'s. Brengt zonder verstoring van de dagelijkse gang van zaken zwart-op-wit in kaart hoeveel uur en euro's terugkerende vragen, telefoontjes en losse klusjes kosten, met een concreet actieplan — zonder contract of verplichting daarna.
+- [Margin Signal (English)](https://aestco.com/): In 14 days, we show a business where time is lost to repeat questions, rescheduling and work done twice, and where customers slip away through missed calls and messages, quotes nobody follows up, and customers never invited back. We put both in euros. Afterwards, we can help take unnecessary work off the team's plate.
+- [Margin Signal (Nederlands)](https://aestco.com/nl/): In 14 dagen laten we een bedrijf zien waar tijd verloren gaat aan dezelfde vragen, het verzetten van afspraken en dubbel werk, en waar klanten wegglippen door gemiste oproepen en berichten, offertes zonder opvolging en klanten die nooit worden teruggevraagd. We drukken beide uit in euro's. Daarna kunnen we helpen om overbodig werk van uw team over te nemen.
+- [Free 3-minute check (English)](https://aestco.com/scorecard/): A free check with twelve short questions that gives a printable one-page overview of the hours and revenue a business could win back, worked out from its own numbers. It runs in the visitor's browser and sends nothing.
+- [Gratis 3-minuten check (Nederlands)](https://aestco.com/nl/check/): Een gratis check met twaalf korte vragen die één printbaar overzicht geeft van de uren en de omzet die een bedrijf kan terugwinnen, berekend met de eigen cijfers. De check werkt in de browser van de bezoeker en verstuurt niets.
 
-## Separate Specialist Practices
+## Other services
 
-- [US ADA Title II Accessibility Remediation](https://aestco.com/accessibility/): WCAG 2.1 AA audit of key web templates and PDFs, prioritized remediation roadmap, draft VPAT/ACR pack and executive summary for US GovTech and SaaS vendors serving state and local agencies. Fixed fee $1,290 USD, delivered in 5 business days.
-- [International Tender & RFP Bid Packs](https://aestco.com/tenders/): Compliance matrices, capability statements and submission-ready bid packs for public-sector and enterprise tenders in the EU, UK, US, GCC (UAE and Saudi Arabia), Australia and New Zealand. Fixed fees: €690 EUR (EU), $750 USD (US and GCC), A$1,150 AUD (Australia), NZ$1,300 NZD (New Zealand). Delivered in 5 business days.
-- [Cross-Industry Partner Matchmaking](https://aestco.com/matchmaking/): Discreet, curated B2B partner introductions between non-competing businesses serving the same customers. Written consent from both parties required; client lists are never shared.
+- [Tender bid packs](https://aestco.com/tenders/): We prepare the documents for public and business tenders, including a list of the tender requirements, ready for the customer to add pricing, sign and submit. First draft of the compliance section within 48 hours; full pack within 5 business days, subject to the conditions on the page. Fixed price per tender: €690, $750, A$1,150 or NZ$1,300.
+- [US ADA website accessibility](https://aestco.com/accessibility/): An audit of how accessible a city's website and PDFs are under WCAG 2.1 AA, with a list of fixes in order of importance and a draft accessibility report. $1,290, delivered in 5 business days.
+- [Partner introductions](https://aestco.com/matchmaking/): Discreet introductions to businesses that serve the same customers but do not compete with each other. Both businesses agree before any introduction, and customer lists are never shared.
 
 ## Company
 
-- Website (EN): https://aestco.com/
-- Website (NL): https://aestco.com/nl/
-- Email: hello@aestco.com
-- Location: Moordrecht, Netherlands
-- Registration: KvK 82087040 · VAT NL003639351B98
-- Sitemap: https://aestco.com/sitemap.xml
+- Aesthetic Coherence · Eenmanszaak · KvK 82087040 · VAT / BTW-id NL003639351B98 · Moordrecht, Netherlands
+- Contact: hello@aestco.com

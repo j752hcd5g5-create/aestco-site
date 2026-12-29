@@ -1,630 +1,795 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ADA Title II Audit & Draft VPAT Pack | Aesthetic Coherence</title>
-<meta name="description" content="Protect municipal and state renewals with a WCAG 2.1 AA audit, prioritised roadmap and draft VPAT/ACR pack. Fixed $1,290 USD, 5 business days.">
-<link rel="canonical" href="https://aestco.com/accessibility/">
-<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
-<meta property="og:title" content="ADA Title II Audit & Draft VPAT Pack | Aesthetic Coherence">
-<meta property="og:description" content="Protect municipal and state renewals with a WCAG 2.1 AA audit, prioritised roadmap and draft VPAT/ACR pack. Fixed $1,290 USD, 5 business days.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://aestco.com/accessibility/">
-<meta property="og:site_name" content="Aesthetic Coherence">
-<meta property="og:locale" content="en_GB">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="ADA Title II Audit & Draft VPAT Pack | Aesthetic Coherence">
-<meta name="twitter:description" content="Protect municipal and state renewals with a WCAG 2.1 AA audit, prioritised roadmap and draft VPAT/ACR pack. Fixed $1,290 USD, 5 business days.">
-<style>
-:root{
-  --navy:#14213d;
-  --navy-deep:#0f192f;
-  --slate:#2b3a55;
-  --paper:#faf7f2;
-  --surface:#ffffff;
-  --surface-alt:#f3eee5;
-  --ink:#1c1c1c;
-  --muted:#5b6170;
-  --line:#e4ddd2;
-  --accent:#b8894a;
-  --accent-dark:#9a7038;
-  --accent-soft:#f6efe3;
-  --radius:10px;
-  --shadow:0 2px 16px rgba(20,33,61,.05);
-  --maxw:1080px;
-}
-*,*::before,*::after{box-sizing:border-box}
-html{font-size:16px;-webkit-text-size-adjust:100%}
-body{
-  margin:0;
-  background:var(--paper);
-  color:var(--ink);
-  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
-  font-size:16.5px;
-  line-height:1.65;
-  overflow-x:hidden;
-}
-a{color:var(--navy);text-decoration-thickness:1px;text-underline-offset:3px}
-a:hover{color:var(--accent-dark)}
-h1,h2,.serif,.brand-name,.step-num{font-family:Georgia,"Iowan Old Style","Times New Roman",serif}
-h1,h2,h3,h4{color:var(--navy);margin:0 0 12px}
-h2{font-size:clamp(24px,3.2vw,32px);font-weight:400;line-height:1.2;letter-spacing:-.01em;margin-bottom:20px}
-h3{font-size:19px;font-weight:600;line-height:1.3}
-p{margin:0 0 16px}
-p:last-child{margin-bottom:0}
-ul{margin:0 0 16px;padding-left:20px}
-li{margin-bottom:6px}
-.muted{color:var(--muted)}
-.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
-
-/* Sticky Editorial Header */
-.site-header{
-  background:#faf7f2;
-  background-color:#faf7f2;
-  opacity:1;
-  border-bottom:1px solid var(--line);
-  position:sticky;
-  top:0;
-  z-index:30;
-}
-.header-inner{
-  max-width:var(--maxw);
-  margin:0 auto;
-  padding:16px 24px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:16px;
-  flex-wrap:wrap;
-}
-.brand{
-  text-decoration:none;
-  display:inline-flex;
-  flex-direction:column;
-  gap:2px;
-}
-.brand-name{
-  font-size:17px;
-  letter-spacing:.12em;
-  text-transform:uppercase;
-  color:var(--navy);
-  font-weight:600;
-}
-.brand-sub{
-  font-size:11.5px;
-  letter-spacing:.04em;
-  color:var(--muted);
-}
-.site-nav{
-  display:flex;
-  align-items:center;
-  gap:20px;
-  flex-wrap:wrap;
-}
-.site-nav a{
-  text-decoration:none;
-  font-size:14px;
-  font-weight:500;
-  color:var(--slate);
-  padding:4px 0;
-  border-bottom:2px solid transparent;
-  transition:color .15s,border-color .15s;
-}
-.site-nav a:hover{color:var(--navy);border-bottom-color:var(--line)}
-.site-nav a[aria-current="page"]{color:var(--navy);font-weight:600;border-bottom-color:var(--accent)}
-
-/* Main Container & Breadcrumb */
-.page-main{padding:28px 0 64px}
-.breadcrumb{
-  font-size:13px;
-  color:var(--muted);
-  margin:0 0 18px;
-  display:flex;
-  align-items:center;
-  gap:8px;
-  flex-wrap:wrap;
-}
-.breadcrumb a{color:var(--muted);text-decoration:none}
-.breadcrumb a:hover{color:var(--navy);text-decoration:underline}
-
-/* Hero Card */
-.hero{
-  background:linear-gradient(135deg,var(--navy) 0%,#1d2e4f 100%);
-  color:#f4f1ea;
-  border-radius:14px;
-  padding:clamp(32px,5vw,58px) clamp(24px,4.5vw,52px);
-  margin-bottom:36px;
-  box-shadow:var(--shadow);
-}
-.kicker{
-  display:inline-block;
-  font-size:11.5px;
-  font-weight:600;
-  letter-spacing:.12em;
-  text-transform:uppercase;
-  color:#e4c590;
-  margin-bottom:14px;
-}
-.hero h1{
-  color:#ffffff;
-  font-size:clamp(30px,4.4vw,46px);
-  font-weight:400;
-  line-height:1.12;
-  letter-spacing:-.015em;
-  max-width:22ch;
-  margin:0 0 18px;
-}
-.hero p.lead{
-  color:#d7dfec;
-  font-size:clamp(16px,1.8vw,18.5px);
-  line-height:1.6;
-  max-width:64ch;
-  margin:0 0 26px;
-}
-.hero-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-
-/* Buttons */
-.btn{
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  gap:8px;
-  background:var(--accent);
-  color:#ffffff;
-  padding:12px 22px;
-  border-radius:6px;
-  text-decoration:none;
-  font-size:14.5px;
-  font-weight:600;
-  border:1.5px solid var(--accent);
-  cursor:pointer;
-  transition:background .15s,border-color .15s;
-}
-.btn:hover{background:var(--accent-dark);border-color:var(--accent-dark);color:#ffffff}
-.btn-outline-light{
-  background:transparent;
-  color:#ffffff;
-  border-color:rgba(255,255,255,.35);
-}
-.btn-outline-light:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.65);color:#ffffff}
-.btn-navy{background:var(--navy);border-color:var(--navy);color:#ffffff}
-.btn-navy:hover{background:var(--slate);border-color:var(--slate);color:#ffffff}
-
-/* Metric Strip */
-.metric-strip{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:16px;
-  margin-bottom:44px;
-}
-.metric-card{
-  background:var(--surface);
-  border:1px solid var(--line);
-  border-radius:var(--radius);
-  padding:20px 22px;
-  box-shadow:var(--shadow);
-}
-.metric-label{
-  font-size:12px;
-  font-weight:600;
-  text-transform:uppercase;
-  letter-spacing:.08em;
-  color:var(--muted);
-  margin-bottom:6px;
-}
-.metric-value{
-  font-family:Georgia,"Iowan Old Style","Times New Roman",serif;
-  font-size:23px;
-  color:var(--navy);
-  line-height:1.25;
-  margin-bottom:4px;
-}
-.metric-note{font-size:13.5px;color:var(--muted);margin:0}
-
-/* Sections & Cards */
-.section{padding:44px 0;border-top:1px solid var(--line)}
-.section:first-of-type{border-top:none;padding-top:8px}
-.section-head{max-width:66ch;margin-bottom:28px}
-.section-eyebrow{
-  font-size:11.5px;
-  font-weight:600;
-  letter-spacing:.12em;
-  text-transform:uppercase;
-  color:var(--accent-dark);
-  margin-bottom:8px;
-}
-.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
-.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
-.card{
-  background:var(--surface);
-  border:1px solid var(--line);
-  border-radius:var(--radius);
-  padding:28px;
-  box-shadow:var(--shadow);
-  display:flex;
-  flex-direction:column;
-}
-.card-accent{border-top:3px solid var(--navy)}
-.card-gold{border-top:3px solid var(--accent)}
-.step-num{
-  font-size:14px;
-  letter-spacing:.1em;
-  color:var(--accent-dark);
-  margin-bottom:10px;
-}
-.card-fee{
-  font-size:14.5px;
-  font-weight:600;
-  color:var(--slate);
-  margin:8px 0 14px;
-  padding-bottom:12px;
-  border-bottom:1px solid var(--line);
-}
-.card-foot{
-  margin-top:auto;
-  padding-top:16px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:12px;
-  font-size:14px;
-  font-weight:600;
-}
-.card-link{
-  color:var(--navy);
-  text-decoration:none;
-  display:inline-flex;
-  align-items:center;
-  gap:6px;
-}
-.card-link:hover{color:var(--accent-dark)}
-
-/* Callout & Notice */
-.callout{
-  background:var(--surface-alt);
-  border:1px solid var(--line);
-  border-left:3px solid var(--accent);
-  border-radius:var(--radius);
-  padding:20px 24px;
-  margin:20px 0;
-  font-size:15px;
-}
-.callout strong{color:var(--navy)}
-
-/* Details / FAQ */
-details{
-  border-bottom:1px solid var(--line);
-  padding:16px 0;
-}
-details:first-of-type{border-top:1px solid var(--line)}
-summary{
-  cursor:pointer;
-  font-weight:600;
-  color:var(--navy);
-  list-style:none;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:16px;
-}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--accent-dark);font-size:20px;font-weight:400;line-height:1}
-details[open] summary::after{content:"−"}
-details p{margin-top:10px;color:var(--muted);max-width:74ch;font-size:15px}
-
-/* Pricing Table / Comparison */
-.pricing-list{list-style:none;padding:0;margin:0}
-.pricing-list li{
-  padding:10px 0;
-  border-bottom:1px solid var(--line);
-  display:flex;
-  justify-content:space-between;
-  gap:16px;
-  font-size:15px;
-}
-.pricing-list li:last-child{border-bottom:none}
-
-/* Footer */
-.site-footer{
-  background:var(--navy);
-  color:#c9d2e2;
-  padding:48px 0 36px;
-  font-size:13.5px;
-  line-height:1.65;
-}
-.site-footer a{color:#f4f1ea;text-decoration-color:rgba(244,241,234,.4)}
-.site-footer a:hover{color:#e4c590}
-.footer-grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
-  gap:32px;
-  padding-bottom:28px;
-  border-bottom:1px solid rgba(255,255,255,.12);
-}
-.footer-title{
-  font-family:Georgia,"Iowan Old Style","Times New Roman",serif;
-  color:#ffffff;
-  font-size:15px;
-  letter-spacing:.04em;
-  margin:0 0 10px;
-}
-.footer-links{list-style:none;padding:0;margin:0}
-.footer-links li{margin-bottom:6px}
-.footer-bottom{
-  padding-top:20px;
-  font-size:12.5px;
-  color:#9eaac0;
-  display:flex;
-  flex-wrap:wrap;
-  justify-content:space-between;
-  gap:12px;
-}
-
-@media(max-width:680px){
-  .header-inner{padding:14px 20px 12px;gap:10px}
-  .wrap{padding:0 20px}
-  .site-nav{width:100%;gap:4px 18px;padding:2px 0 2px}
-  .site-nav a{font-size:14px;padding:6px 0;line-height:1.35;white-space:nowrap}
-  .card{padding:22px}
-}
-</style>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
-      "@id": "https://aestco.com/#organization",
-      "name": "Aesthetic Coherence",
-      "url": "https://aestco.com/",
-      "email": "hello@aestco.com",
-      "vatID": "NL003639351B98",
-      "identifier": {
-        "@type": "PropertyValue",
-        "propertyID": "KvK",
-        "value": "82087040"
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ADA Title II Audit &amp; Draft VPAT Pack | Aesthetic Coherence</title>
+  <meta name="description" content="Know where your city's website and PDFs stand on WCAG 2.1 AA. You get an audit, a prioritised fix list and a draft VPAT/ACR pack in 5 business days, for $1,290.">
+  <link rel="canonical" href="https://aestco.com/accessibility/">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Aesthetic Coherence">
+  <meta property="og:title" content="ADA Title II Audit &amp; Draft VPAT Pack | Aesthetic Coherence">
+  <meta property="og:description" content="Know where your city's website and PDFs stand on WCAG 2.1 AA. You get an audit, a prioritised fix list and a draft VPAT/ACR pack in 5 business days, for $1,290.">
+  <meta property="og:url" content="https://aestco.com/accessibility/">
+  <meta property="og:image" content="https://aestco.com/accessibility/assets/city-office-desktop.jpg">
+  <meta property="og:image:alt" content="A city office team reviewing their website and printed public notices together at a sunlit table.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ADA Title II Audit &amp; Draft VPAT Pack | Aesthetic Coherence">
+  <meta name="twitter:description" content="Know where your city's website and PDFs stand on WCAG 2.1 AA. You get an audit, a prioritised fix list and a draft VPAT/ACR pack in 5 business days, for $1,290.">
+  <meta name="twitter:image" content="https://aestco.com/accessibility/assets/city-office-desktop.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://aestco.com/#organization",
+        "name": "Aesthetic Coherence",
+        "legalName": "Aesthetic Coherence",
+        "url": "https://aestco.com/",
+        "email": "hello@aestco.com",
+        "identifier": "KvK 82087040",
+        "vatID": "NL003639351B98",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Westbaan 350 d 61",
+          "postalCode": "2841MR",
+          "addressLocality": "Moordrecht",
+          "addressCountry": "NL"
+        }
       },
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Moordrecht",
-        "addressCountry": "NL"
-      }
-    },
-    {
-      "@type": "Service",
-      "@id": "https://aestco.com/accessibility/#service",
-      "name": "US ADA Title II Accessibility Remediation",
-      "serviceType": "Web accessibility audit and VPAT/ACR preparation",
-      "description": "Protect municipal and state renewals with a WCAG 2.1 AA audit, prioritised roadmap and draft VPAT/ACR pack. Fixed $1,290 USD, 5 business days.",
-      "url": "https://aestco.com/accessibility/",
-      "provider": {
-        "@id": "https://aestco.com/#organization"
+      {
+        "@type": "Service",
+        "@id": "https://aestco.com/accessibility/#service",
+        "name": "US ADA Title II Accessibility Audit and Draft VPAT/ACR Pack",
+        "serviceType": "Web accessibility audit and VPAT/ACR preparation",
+        "description": "A WCAG 2.1 AA audit of key web pages and core PDFs, a prioritised fix list, a draft VPAT/ACR pack and a short summary for procurement officers. Fixed $1,290 USD, 5 business days.",
+        "url": "https://aestco.com/accessibility/",
+        "provider": { "@id": "https://aestco.com/#organization" },
+        "areaServed": { "@type": "Country", "name": "United States" },
+        "offers": {
+          "@type": "Offer",
+          "name": "ADA Title II accessibility audit pack",
+          "price": "1290",
+          "priceCurrency": "USD",
+          "url": "https://buy.stripe.com/dRm14n2j5dHQ0mX6B9co000",
+          "availability": "https://schema.org/InStock"
+        }
       },
-      "areaServed": [
-        {
-          "@type": "Country",
-          "name": "United States"
-        }
-      ],
-      "offers": {
-        "@type": "Offer",
-        "price": "1290",
-        "priceCurrency": "USD",
-        "url": "https://buy.stripe.com/dRm14n2j5dHQ0mX6B9co000",
-        "availability": "https://schema.org/InStock"
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Aesthetic Coherence", "item": "https://aestco.com/" },
+          { "@type": "ListItem", "position": 2, "name": "US ADA Title II Accessibility", "item": "https://aestco.com/accessibility/" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is included in the ADA Title II accessibility audit pack?",
+            "acceptedAnswer": { "@type": "Answer", "text": "You receive an automated and manual WCAG 2.1 AA audit of your key web pages and core PDFs, a prioritised list of what to fix, a draft VPAT/ACR pack, and a short summary written for procurement officers. The fixed fee is $1,290 USD and delivery takes 5 business days." }
+          },
+          {
+            "@type": "Question",
+            "name": "When do the ADA Title II web accessibility deadlines apply?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Under the US Department of Justice rule, public entities serving 50,000 or more people must meet WCAG 2.1 AA from April 24, 2026. Public entities serving under 50,000 people and special district governments must comply from April 26, 2027. Vendors are often asked for VPAT/ACR evidence before renewals." }
+          },
+          {
+            "@type": "Question",
+            "name": "How does this help when a renewal or RFP asks for accessibility evidence?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Agencies routinely ask for accessibility evidence ahead of contract renewal and RFP submission. A current audit, a prioritised fix list and a draft VPAT/ACR pack let your team answer promptly, with the findings written down." }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I order or request a sample?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Order securely online for $1,290 USD, or email hello@aestco.com with the word SNAPSHOT to request a short sample overview. We reply within 2 business days." }
+          }
+        ]
       }
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What is included in the ADA Title II accessibility audit pack?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The pack includes an automated and manual WCAG 2.1 AA audit of key web templates and core PDFs, a prioritised remediation roadmap, a draft VPAT/ACR pack, and an executive summary brief for procurement officers. The fixed fee is $1,290 USD and delivery takes 5 business days."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "When do the ADA Title II web accessibility deadlines apply?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Under the US Department of Justice rule, public entities serving 50,000 or more people must meet WCAG 2.1 AA from April 24, 2026. Public entities serving under 50,000 people and special district governments must comply from April 26, 2027. Vendors are often asked for VPAT/ACR evidence before renewals."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How does this help protect municipal renewals?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Agencies routinely ask vendors for accessibility evidence ahead of contract renewal and RFP submission. A current audit, roadmap and draft VPAT/ACR pack let your team respond promptly and with documented evidence."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do I order or request a sample?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Order securely online for $1,290 USD, or email accessibility@aestco.com with the word SNAPSHOT to request a short sample overview. We reply within 2 business days."
-          }
-        }
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Aesthetic Coherence",
-          "item": "https://aestco.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "US ADA Title II Accessibility Remediation",
-          "item": "https://aestco.com/accessibility/"
-        }
-      ]
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --navy: #050a16;
+      --navy-mid: #091327;
+      --ivory: #faf7f2;
+      --ivory-85: rgba(250, 247, 242, 0.86);
+      --ivory-65: rgba(250, 247, 242, 0.66);
+      --ivory-55: rgba(250, 247, 242, 0.56);
+      --gold: #d8b26e;
+      --gold-bright: #f7e3b7;
+      --ice: rgba(226, 242, 255, 0.72);
+      --ice-line: rgba(226, 242, 255, 0.16);
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
     }
-  ]
-}
-</script>
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    html, body {
+      background: var(--navy);
+      color: var(--ivory);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+    }
+    :focus-visible { outline: 2px solid var(--gold-bright); outline-offset: 3px; }
+
+    /* HERO — REAL SPACE */
+    .stage { position: relative; width: 100%; height: 100vh; min-height: 760px; max-height: 1040px; overflow: hidden; }
+    .backdrop { position: absolute; inset: -1.5%; z-index: 0; will-change: transform; }
+    .backdrop picture, .backdrop img { width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; }
+    .vignette {
+      position: absolute; inset: 0; z-index: 1; pointer-events: none;
+      background:
+        radial-gradient(60% 70% at 66% 42%, transparent 45%, rgba(5, 10, 22, 0.48) 100%),
+        linear-gradient(90deg, rgba(5, 10, 22, 0.50) 0%, rgba(5, 10, 22, 0.22) 34%, transparent 56%),
+        linear-gradient(180deg, transparent 84%, var(--navy) 100%);
+    }
+    #particles { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
+
+    /* TOP BAR + NAV */
+    .topbar {
+      position: absolute; top: 30px; left: 56px; right: 56px; z-index: 8;
+      display: flex; align-items: center; justify-content: space-between; gap: 24px;
+    }
+    .brand-lockup { display: flex; align-items: center; gap: 16px; text-decoration: none; flex: none; }
+    .wordmark { font-family: var(--serif); font-size: 13px; letter-spacing: 0.28em; text-transform: uppercase; color: var(--ivory); text-shadow: 0 2px 16px rgba(0,0,0,0.6); }
+    .site-nav { display: flex; align-items: center; gap: 26px; }
+    .site-nav a {
+      font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.2em; text-transform: uppercase;
+      color: var(--ivory-85); text-decoration: none; padding: 6px 0; border-bottom: 1px solid transparent;
+      text-shadow: 0 2px 12px rgba(0,0,0,0.6); transition: color .25s ease, border-color .25s ease; white-space: nowrap;
+    }
+    .site-nav a:hover { color: var(--gold-bright); }
+    .site-nav a[aria-current="page"] { color: var(--gold-bright); border-bottom-color: rgba(247,227,183,0.6); }
+    .menu-toggle { display: none; }
+
+    .hero-copy { position: absolute; left: 56px; top: 50%; transform: translateY(-50%); z-index: 6; max-width: 520px; }
+    .kicker {
+      display: inline-flex; align-items: center; gap: 12px; margin-bottom: 22px;
+      font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.24em; text-transform: uppercase; color: var(--gold-bright);
+    }
+    .kicker::before { content: ""; width: 24px; height: 1px; background: linear-gradient(90deg, var(--gold-bright), var(--ice)); }
+    h1 {
+      font-family: var(--serif); font-weight: 400; font-size: 58px; line-height: 1.07;
+      letter-spacing: -0.015em; color: var(--ivory); margin-bottom: 22px; text-shadow: 0 6px 38px rgba(3, 7, 18, 0.72);
+    }
+    h1 em { display: block; margin-top: 4px; font-style: italic; color: #f3e2be; }
+    .subhead { font-size: 18px; line-height: 1.55; font-weight: 300; color: var(--ivory-85); margin-bottom: 34px; text-shadow: 0 2px 18px rgba(3, 7, 18, 0.7); }
+    .cta {
+      display: inline-flex; align-items: center; gap: 14px; padding: 15px 28px;
+      border: 1px solid rgba(247, 227, 183, 0.58); background: rgba(10, 19, 38, 0.34);
+      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+      color: var(--ivory); text-decoration: none;
+      font-size: 12px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase;
+      box-shadow: 0 0 34px rgba(216, 178, 110, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+      transition: background 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+    }
+    .cta:hover { background: var(--ivory); border-color: var(--ivory); color: var(--navy); }
+    .cta-arrow { color: var(--gold-bright); font-size: 15px; line-height: 1; }
+    .cta:hover .cta-arrow { color: var(--navy); }
+
+    /* HOLOGRAPHIC OVERLAY */
+    .holo-layer { position: absolute; inset: 0; z-index: 4; pointer-events: none; perspective: 1400px; }
+    .holo-header {
+      position: absolute; top: 13%; left: 52%; width: 40%;
+      display: flex; align-items: center; justify-content: space-between;
+      transform: rotateY(-14deg) rotateZ(-6deg);
+      font-family: var(--mono); font-size: 10px; letter-spacing: 0.24em; text-transform: uppercase;
+      color: var(--gold-bright); text-shadow: 0 0 14px rgba(247, 227, 183, 0.65);
+    }
+    .holo-header span:last-child { color: var(--ice); }
+    .holo-node {
+      position: absolute; transform-style: preserve-3d; padding: 10px 15px;
+      background: linear-gradient(135deg, rgba(226, 242, 255, 0.08) 0%, rgba(7, 14, 28, 0.34) 100%);
+      backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px);
+      border-left: 1.5px solid rgba(226, 242, 255, 0.55);
+      border-top: 1px solid rgba(247, 227, 183, 0.22);
+      border-bottom: 1px solid rgba(226, 242, 255, 0.14);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.25);
+    }
+    .node-meta {
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      font-family: var(--mono); font-size: 9px; letter-spacing: 0.18em; text-transform: uppercase; margin-bottom: 3px;
+    }
+    .node-time { color: var(--gold-bright); }
+    .node-state { color: var(--ice); }
+    .node-quote { font-family: var(--serif); font-size: 13.5px; color: rgba(250, 247, 242, 0.92); text-shadow: 0 1px 10px rgba(0,0,0,0.72); white-space: nowrap; }
+    .node-1 { top: 20%; left: 44%; transform: rotateY(-12deg) rotateX(2deg); }
+    .node-2 { top: 19%; right: 3.5%; transform: rotateY(-15deg) rotateX(2deg); }
+    .holo-focal {
+      position: absolute; bottom: 9%; right: 4%; width: 372px; padding: 15px 20px 13px;
+      transform: rotateY(-13deg) rotateX(3deg) translateZ(26px);
+      background: linear-gradient(135deg, rgba(247, 227, 183, 0.16) 0%, rgba(8, 16, 33, 0.46) 52%, rgba(8, 16, 33, 0.56) 100%);
+      backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(247, 227, 183, 0.65);
+      box-shadow: 0 20px 54px rgba(0, 0, 0, 0.44), 0 0 38px rgba(216, 178, 110, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.46);
+    }
+    .ret { position: absolute; width: 11px; height: 11px; border-color: var(--gold-bright); border-style: solid; pointer-events: none; }
+    .ret.tl { top: -5px; left: -5px; border-width: 1.5px 0 0 1.5px; }
+    .ret.tr { top: -5px; right: -5px; border-width: 1.5px 1.5px 0 0; }
+    .ret.bl { bottom: -5px; left: -5px; border-width: 0 0 1.5px 1.5px; }
+    .ret.br { bottom: -5px; right: -5px; border-width: 0 1.5px 1.5px 0; }
+    .focal-head {
+      display: flex; align-items: center; justify-content: space-between;
+      font-family: var(--mono); font-size: 9.5px; letter-spacing: 0.2em; text-transform: uppercase;
+      color: var(--gold-bright); padding-bottom: 8px; margin-bottom: 9px;
+      border-bottom: 1px solid rgba(247, 227, 183, 0.30);
+    }
+    .focal-live { display: inline-flex; align-items: center; gap: 7px; }
+    .pulse-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--gold-bright); box-shadow: 0 0 10px var(--gold), 0 0 20px var(--gold-bright); }
+    .focal-row { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+    .focal-title { font-family: var(--serif); font-size: 19px; color: var(--ivory); text-shadow: 0 2px 14px rgba(0, 0, 0, 0.65); }
+    .focal-time { font-family: var(--mono); font-size: 11px; color: var(--gold-bright); letter-spacing: 0.14em; white-space: nowrap; }
+    .focal-wave { width: 100%; height: 22px; margin-top: 8px; display: block; }
+
+    /* BANDS */
+    .band { position: relative; padding: 120px 56px; background: var(--navy); overflow: hidden; }
+    .band-alt {
+      background: radial-gradient(65% 80% at 50% 0%, rgba(216, 178, 110, 0.06) 0%, transparent 65%), var(--navy-mid);
+      border-top: 1px solid rgba(226, 242, 255, 0.08); border-bottom: 1px solid rgba(226, 242, 255, 0.08);
+    }
+    .container { position: relative; z-index: 2; max-width: 1260px; margin: 0 auto; }
+    .band-eyebrow {
+      display: inline-flex; align-items: center; gap: 12px;
+      font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.24em; text-transform: uppercase; color: var(--gold-bright); margin-bottom: 20px;
+    }
+    .band-eyebrow::before { content: ""; width: 24px; height: 1px; background: linear-gradient(90deg, var(--gold-bright), var(--ice)); }
+    h2 { font-family: var(--serif); font-weight: 400; font-size: 46px; line-height: 1.12; letter-spacing: -0.015em; color: var(--ivory); margin-bottom: 20px; }
+    h2 em { font-style: italic; color: #f3e2be; }
+    .band-lead { font-size: 17px; line-height: 1.65; font-weight: 300; color: var(--ivory-85); max-width: 540px; }
+    .band-lead + .band-lead { margin-top: 16px; color: var(--ivory-65); }
+    .orbital-bg { position: absolute; pointer-events: none; z-index: 0; opacity: 0.48; }
+    .section-head { max-width: 760px; margin-bottom: 56px; }
+    .section-head .band-lead { max-width: 640px; }
+
+    .glass {
+      position: relative;
+      background: linear-gradient(155deg, rgba(226, 242, 255, 0.05) 0%, rgba(7, 14, 28, 0.46) 100%);
+      backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(247, 227, 183, 0.22);
+      box-shadow: 0 18px 46px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+    }
+
+    /* THE REAL MOMENT */
+    .moment-grid { display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); gap: 72px; align-items: center; }
+    .check-perspective { perspective: 1300px; }
+    .check-frame {
+      position: relative; padding: 32px 36px 28px; transform: rotateY(-7deg) rotateX(2deg);
+      background: linear-gradient(145deg, rgba(226, 242, 255, 0.06) 0%, rgba(10, 20, 42, 0.44) 55%, rgba(5, 10, 22, 0.62) 100%);
+      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(226, 242, 255, 0.18);
+      box-shadow: 0 30px 72px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+    }
+    .panel-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      padding-bottom: 16px; margin-bottom: 8px; border-bottom: 1px solid var(--ice-line);
+      font-family: var(--mono); font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase;
+    }
+    .panel-head span:first-child { color: var(--gold-bright); }
+    .panel-head span:last-child { color: var(--ice); }
+    .check-row { display: flex; align-items: baseline; justify-content: space-between; gap: 20px; padding: 20px 0; border-bottom: 1px solid rgba(226, 242, 255, 0.08); }
+    .check-row:last-of-type { border-bottom: 0; }
+    .check-name { font-family: var(--serif); font-size: 18px; line-height: 1.35; color: var(--ivory); }
+    .check-state { font-family: var(--mono); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-bright); white-space: nowrap; }
+    .panel-foot { margin-top: 10px; padding-top: 16px; border-top: 1px solid rgba(247, 227, 183, 0.22); font-size: 13.5px; line-height: 1.55; color: var(--ivory-65); }
+
+    /* CARDS */
+    .cards-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+    .card { padding: 34px 30px 32px; }
+    .card-num { font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.24em; color: var(--gold-bright); margin-bottom: 18px; display: block; }
+    .card h3 { font-family: var(--serif); font-weight: 400; font-size: 25px; line-height: 1.22; color: var(--ivory); margin-bottom: 12px; }
+    .card p { font-size: 15px; line-height: 1.62; font-weight: 300; color: var(--ivory-65); }
+    .card p + p { margin-top: 12px; }
+    .quiet-note { margin-top: 34px; font-size: 13.5px; line-height: 1.6; color: var(--ivory-55); max-width: 820px; }
+
+    /* PRICING */
+    .price-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 32px; align-items: stretch; }
+    .price-card { padding: 38px 38px 34px; }
+    .price-top { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 18px; }
+    .price-card h3 { font-family: var(--serif); font-weight: 400; font-size: 26px; color: var(--ivory); }
+    .price-amount { font-family: var(--serif); font-size: 40px; line-height: 1; color: var(--gold-bright); }
+    .price-amount small { font-family: var(--mono); font-size: 11px; letter-spacing: 0.18em; color: var(--ivory-65); margin-left: 6px; }
+    .price-list { list-style: none; }
+    .price-list li { position: relative; padding: 12px 0 12px 20px; border-bottom: 1px solid rgba(226, 242, 255, 0.10); font-size: 15.5px; line-height: 1.5; color: var(--ivory-85); }
+    .price-list li::before { content: ""; position: absolute; left: 0; top: 21px; width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
+    .order-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .order-btn {
+      display: inline-flex; align-items: center; justify-content: center; padding: 15px 26px;
+      border: 1px solid rgba(247, 227, 183, 0.58); background: rgba(10, 19, 38, 0.34);
+      color: var(--ivory); text-decoration: none; font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase;
+      box-shadow: 0 0 34px rgba(216, 178, 110, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.22); transition: background .3s ease, color .3s ease;
+    }
+    .order-btn:hover { background: var(--ivory); color: var(--navy); }
+    .sample-line { margin-top: 18px; font-size: 14px; line-height: 1.6; color: var(--ivory-65); }
+    .sample-line a { color: var(--gold-bright); text-underline-offset: 3px; }
+    .turn-label { font-family: var(--mono); font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold-bright); margin-bottom: 12px; }
+    .turn-text { font-family: var(--serif); font-size: 22px; line-height: 1.4; color: var(--ivory); margin-bottom: 12px; }
+    .side-block p { font-size: 15px; line-height: 1.62; font-weight: 300; color: var(--ivory-85); }
+    .side-block + .side-block { margin-top: 26px; padding-top: 22px; border-top: 1px solid rgba(226, 242, 255, 0.10); }
+    .side-block a { color: var(--gold-bright); text-underline-offset: 3px; }
+
+    /* FAQ */
+    .faq-list { max-width: 900px; }
+    details { border-top: 1px solid rgba(226, 242, 255, 0.12); }
+    details:last-child { border-bottom: 1px solid rgba(226, 242, 255, 0.12); }
+    summary { cursor: pointer; list-style: none; padding: 22px 40px 22px 0; position: relative; font-family: var(--serif); font-size: 21px; color: var(--ivory); }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; position: absolute; right: 6px; top: 20px; color: var(--gold-bright); font-family: var(--sans); font-size: 22px; }
+    details[open] summary::after { content: "\2212"; }
+    .faq-a { padding: 0 0 24px; max-width: 780px; }
+    .faq-a p { font-size: 15.5px; line-height: 1.65; font-weight: 300; color: var(--ivory-85); }
+
+    /* FOOTER */
+    footer { border-top: 1px solid rgba(226, 242, 255, 0.10); background: #040812; padding: 48px 56px 36px; }
+    .footer-grid { max-width: 1260px; margin: 0 auto; display: grid; grid-template-columns: 1.2fr 0.8fr 1.4fr; gap: 40px; }
+    .footer-title { font-family: var(--serif); font-size: 15px; letter-spacing: 0.08em; color: var(--ivory); margin-bottom: 12px; }
+    footer p { font-size: 13px; line-height: 1.65; color: var(--ivory-65); margin-bottom: 8px; }
+    footer a { color: var(--ivory-85); text-decoration: none; }
+    footer a:hover { color: var(--gold-bright); }
+    .footer-links { list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 13px; }
+    .legal-small p { font-size: 11.5px; line-height: 1.6; color: var(--ivory-55); }
+    .legal-small strong { color: var(--ivory-65); font-weight: 500; }
+    .footer-bottom { max-width: 1260px; margin: 32px auto 0; padding-top: 20px; border-top: 1px solid rgba(226, 242, 255, 0.08); font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.12em; color: var(--ivory-55); }
+
+    /* Static / reduced motion */
+    html.static *, html.static *::before, html.static *::after { animation: none !important; transition: none !important; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      html { scroll-behavior: auto; }
+    }
+
+    /* TABLET NAV */
+    @media (max-width: 1180px) and (min-width: 961px) {
+      .site-nav { gap: 18px; }
+      .site-nav a { font-size: 10px; letter-spacing: 0.16em; }
+    }
+
+    /* MOBILE */
+    @media (max-width: 960px) {
+      .stage { height: auto; min-height: 0; max-height: none; display: flex; flex-direction: column; }
+      .backdrop { inset: 0 0 auto 0; height: 640px; }
+      .backdrop picture img { object-position: 78% top; }
+      .vignette {
+        bottom: auto; height: 640px;
+        background: linear-gradient(180deg, rgba(5, 10, 22, 0.62) 0%, rgba(5,10,22,0.18) 12%, rgba(5,10,22,0.05) 40%, rgba(5, 10, 22, 0.45) 78%, var(--navy) 100%);
+      }
+      #particles { bottom: auto; height: 640px; }
+      .hero-copy { order: 2; }
+      .holo-layer { order: 1; }
+      .topbar { top: 16px; left: 18px; right: 18px; gap: 10px; }
+      .wordmark { font-size: 10.5px; letter-spacing: 0.2em; }
+      .menu-toggle {
+        display: inline-flex; align-items: center; gap: 8px; padding: 7px 13px; cursor: pointer;
+        border: 1px solid rgba(247, 227, 183, 0.34); background: rgba(5, 10, 22, 0.42);
+        backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+        font-family: var(--mono); font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ivory);
+      }
+      .site-nav {
+        display: none; position: absolute; top: calc(100% + 10px); right: 0; min-width: 220px;
+        flex-direction: column; align-items: stretch; gap: 0; padding: 8px 0;
+        background: linear-gradient(155deg, rgba(12, 22, 44, 0.92) 0%, rgba(5, 10, 22, 0.96) 100%);
+        backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+        border: 1px solid rgba(247, 227, 183, 0.28);
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+      }
+      .site-nav.open { display: flex; }
+      .site-nav a { padding: 13px 20px; font-size: 11px; border-bottom: 0; }
+      .site-nav a[aria-current="page"] { border-bottom: 0; }
+
+      .holo-layer { position: relative; inset: auto; height: 470px; flex: none; }
+      .holo-header, .node-2 { display: none; }
+      .node-1 { top: 84px; left: auto; right: 14px; padding: 7px 11px; transform: rotateY(-8deg); }
+      .node-meta { font-size: 8px; gap: 10px; }
+      .node-quote { font-size: 11px; }
+      .holo-focal { right: auto; left: 18px; width: auto; max-width: calc(100% - 36px); bottom: auto; top: 330px; padding: 12px 15px 10px; transform: rotateY(-5deg); }
+      .focal-head { font-size: 8.5px; padding-bottom: 6px; margin-bottom: 7px; }
+      .focal-title { font-size: 16px; }
+      .focal-time { font-size: 10px; }
+      .focal-wave { height: 16px; margin-top: 5px; }
+
+      .hero-copy { position: relative; left: auto; top: auto; transform: none; max-width: 100%; padding: 6px 20px 34px; text-align: left; z-index: 6; }
+      .kicker { font-size: 9.5px; margin-bottom: 14px; }
+      h1 { font-size: 36px; line-height: 1.08; margin-bottom: 14px; }
+      .subhead { font-size: 15px; margin-bottom: 22px; }
+      .cta { width: 100%; justify-content: center; padding: 14px 18px; font-size: 11px; }
+
+      .band { padding: 76px 20px; }
+      h2 { font-size: 31px; }
+      .band-lead { font-size: 15px; }
+      .section-head { margin-bottom: 34px; }
+      .moment-grid { grid-template-columns: 1fr; gap: 36px; }
+      .check-frame { transform: none; padding: 24px 20px 22px; }
+      .check-row { flex-direction: column; gap: 6px; }
+      .check-name { font-size: 17px; }
+      .cards-3 { grid-template-columns: 1fr; gap: 20px; }
+      .card { padding: 26px 22px; }
+      .price-grid { grid-template-columns: 1fr; gap: 20px; }
+      .price-card { padding: 28px 22px 26px; }
+      .price-amount { font-size: 34px; }
+      .order-btn { width: 100%; }
+      .turn-text { font-size: 20px; }
+      summary { font-size: 18px; padding-right: 32px; }
+      .footer-grid { grid-template-columns: 1fr; gap: 28px; }
+      footer { padding: 36px 20px 28px; }
+    }
+    @media (max-width: 400px) {
+      h1 { font-size: 33px; }
+      .holo-layer { height: 460px; }
+    }
+  </style>
 </head>
 <body>
-<header class="site-header no-print">
-  <div class="header-inner">
-    <a class="brand" href="/">
-      <span class="brand-name">Aesthetic Coherence</span>
-      <span class="brand-sub">Operational Diagnostics, Compliance &amp; Commercial Automation</span>
+  <header class="topbar">
+    <a class="brand-lockup" href="../" aria-label="Aesthetic Coherence, home">
+      <span class="wordmark">Aesthetic Coherence</span>
     </a>
-    <nav class="site-nav" aria-label="Primary navigation"><a href="/">Overview</a><a href="/accessibility/" aria-current="page">Accessibility</a><a href="/tenders/">Tenders</a><a href="/diagnostics/">Diagnostics</a><a href="/matchmaking/">Matchmaking</a><a href="/call-xray/">Call X-Ray</a></nav>
-  </div>
-</header>
-<main class="page-main">
-  <div class="wrap">
-    <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a href="/">Aesthetic Coherence</a> <span>/</span> <span>US ADA Title II Accessibility Remediation</span>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+      <a href="../">Margin Signal</a>
+      <a href="../scorecard/">Free check</a>
+      <a href="../tenders/">Tenders</a>
+      <a href="./" aria-current="page">Accessibility</a>
+      <a href="../matchmaking/">Matchmaking</a>
     </nav>
+  </header>
 
-    <section class="hero">
-      <span class="kicker">US ADA Title II · WCAG 2.1 AA</span>
-      <h1>Keep your municipal and state renewals moving.</h1>
-      <p class="lead">When a state or local agency asks for accessibility evidence, you want it ready. We audit your website and PDFs against WCAG 2.1 AA and prepare a prioritised roadmap and draft VPAT/ACR pack, so your team can answer procurement questions with documented confidence — in 5 business days, for a fixed $1,290 USD.</p>
-      <div class="hero-actions">
-        <a class="btn" href="https://buy.stripe.com/dRm14n2j5dHQ0mX6B9co000">Order the Audit Pack · $1,290</a>
-        <a class="btn btn-outline-light" href="mailto:accessibility@aestco.com?subject=SNAPSHOT">Request a SNAPSHOT</a>
+  <main>
+    <!-- HERO -->
+    <section class="stage" aria-labelledby="hero-title">
+      <div class="backdrop">
+        <picture>
+          <source media="(max-width: 960px)" srcset="assets/city-office-mobile.jpg">
+          <img src="assets/city-office-desktop.jpg" alt="A city office team of four colleagues smiling around a sunlit table, looking together at a website layout on a laptop and printed public notices and forms, with coffee cups and stacks of documents, and a town street outside the windows." width="1280" height="720" fetchpriority="high">
+        </picture>
       </div>
+      <div class="vignette" aria-hidden="true"></div>
+      <canvas id="particles" aria-hidden="true"></canvas>
+
+      <div class="hero-copy">
+        <div class="kicker">US ADA Title II &middot; WCAG 2.1 AA</div>
+        <h1 id="hero-title">
+          When someone asks if your website is accessible,
+          <em>have the answer ready.</em>
+        </h1>
+        <p class="subhead">We check your key web pages and core PDFs against WCAG 2.1 AA, then give you a clear list of what to fix first and a draft accessibility report. In 5 business days, for a fixed $1,290 USD.</p>
+        <a class="cta" href="#pricing">
+          <span>See the price and what you get</span>
+          <span class="cta-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+
+      <aside class="holo-layer" aria-hidden="true">
+        <div class="holo-header">
+          <span>Your website and PDFs</span>
+          <span>Checked by hand</span>
+        </div>
+        <div class="holo-node node-1">
+          <div class="node-meta"><span class="node-time">Web pages</span><span class="node-state">Key templates</span></div>
+          <div class="node-quote">Forms, notices and menus</div>
+        </div>
+        <div class="holo-node node-2">
+          <div class="node-meta"><span class="node-time">Documents</span><span class="node-state">Core PDFs</span></div>
+          <div class="node-quote">Public notices and forms</div>
+        </div>
+        <div class="holo-focal">
+          <span class="ret tl"></span><span class="ret tr"></span>
+          <span class="ret bl"></span><span class="ret br"></span>
+          <div class="focal-head">
+            <span>What you receive</span>
+            <span class="focal-live"><span class="pulse-dot"></span>5 business days</span>
+          </div>
+          <div class="focal-row">
+            <span class="focal-title">Audit, fix list and draft VPAT/ACR</span>
+            <span class="focal-time">$1,290</span>
+          </div>
+          <svg class="focal-wave" viewBox="0 0 360 22" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="sigGlow" x1="0" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#e2f2ff" stop-opacity="0.22"/>
+                <stop offset="50%" stop-color="#f7e3b7" stop-opacity="1"/>
+                <stop offset="100%" stop-color="#e2f2ff" stop-opacity="0.22"/>
+              </linearGradient>
+            </defs>
+            <path d="M0 15 C42 15, 68 12, 102 13 C136 14, 154 4, 184 5 C214 6, 232 14, 268 12 C304 10, 330 14, 360 14" stroke="url(#sigGlow)" stroke-width="1.4"/>
+            <circle cx="184" cy="5" r="2.8" fill="#f7e3b7"/>
+            <circle cx="184" cy="5" r="6.5" stroke="#f7e3b7" stroke-opacity="0.45" stroke-width="0.9"/>
+          </svg>
+        </div>
+      </aside>
     </section>
 
-    <div class="metric-strip">
-      <div class="metric-card">
-        <div class="metric-label">Fixed Scope Fee</div>
-        <div class="metric-value">$1,290 USD</div>
-        <p class="metric-note">One fixed price · secure online checkout</p>
-      </div>
-      <div class="metric-card">
-        <div class="metric-label">Turnaround</div>
-        <div class="metric-value">5 Business Days</div>
-        <p class="metric-note">Digital delivery by email once intake is confirmed</p>
-      </div>
-      <div class="metric-card">
-        <div class="metric-label">Your Contact</div>
-        <div class="metric-value">Direct Email Desk</div>
-        <p class="metric-note"><a href="mailto:accessibility@aestco.com">accessibility@aestco.com</a> · reply within 2 business days</p>
-      </div>
-    </div>
-
-    <section id="deliverables" class="section">
-      <div class="section-head">
-        <div class="section-eyebrow">What You Receive</div>
-        <h2>Procurement-ready WCAG 2.1 AA documentation</h2>
-        <p class="muted">Prepared so your engineering and bid teams can answer public-sector accessibility questionnaires with documented evidence, calmly and on time.</p>
-      </div>
-      <div class="grid-2">
-        <div class="card card-accent">
-          <h3>Core Audit &amp; Roadmap Deliverables</h3>
-          <ul>
-            <li><strong>Automated + Manual WCAG 2.1 AA Audit:</strong> Evaluation of key web templates and core PDF documents against WCAG 2.1 Level A &amp; AA success criteria.</li>
-            <li><strong>Prioritised Remediation Roadmap:</strong> Severity-ranked engineering ticket list separating procurement blockers from low-effort quick fixes.</li>
-            <li><strong>Draft VPAT / ACR Pack:</strong> Structured Voluntary Product Accessibility Template / Accessibility Conformance Report draft prepared from verified audit findings.</li>
-            <li><strong>Executive Summary Brief:</strong> Concise compliance status note formatted for state and municipal procurement officers.</li>
-          </ul>
-          <p style="margin-top:18px"><a class="btn btn-navy" href="https://buy.stripe.com/dRm14n2j5dHQ0mX6B9co000">Order securely · $1,290 USD</a></p>
+    <!-- THE REAL MOMENT -->
+    <section class="band" aria-labelledby="moment-heading">
+      <svg class="orbital-bg" style="right:-180px; top:-140px; width:640px; height:640px;" viewBox="0 0 600 600" fill="none" aria-hidden="true">
+        <circle cx="300" cy="300" r="250" stroke="rgba(247,227,183,0.16)" stroke-width="1" stroke-dasharray="4 10"/>
+        <ellipse cx="300" cy="300" rx="280" ry="110" transform="rotate(-18 300 300)" stroke="rgba(226,242,255,0.14)" stroke-width="1"/>
+      </svg>
+      <div class="container moment-grid">
+        <div>
+          <div class="band-eyebrow">The real moment</div>
+          <h2 id="moment-heading">The question arrives. <em>You want proof, not a guess.</em></h2>
+          <p class="band-lead">It can come from a state agency ahead of a renewal or an RFP, or from a resident who could not use a form or open a PDF on your site. Either way, you want to know exactly where your website and documents stand, and what to fix first.</p>
+          <p class="band-lead">The US Department of Justice rule under ADA Title II makes WCAG 2.1 Level AA the standard for state and local government web content and mobile apps. The dates depend on the size of the community you serve.</p>
         </div>
-        <div class="card card-gold">
-          <h3>DOJ ADA Title II Compliance Deadlines</h3>
-          <p>The US Department of Justice final rule under ADA Title II establishes WCAG 2.1 Level AA as the technical standard for state and local government web content and mobile applications:</p>
-          <ul>
-            <li><strong>April 24, 2026:</strong> Public entities serving populations of <strong>50,000 or more</strong>.</li>
-            <li><strong>April 26, 2027:</strong> Public entities serving populations <strong>under 50,000</strong> and <strong>special district governments</strong>.</li>
-          </ul>
-          <div class="callout">
-            <strong>Renewal readiness:</strong> Agencies routinely ask vendors for VPAT/ACR evidence ahead of contract renewal and RFP submission windows.
+        <div class="check-perspective">
+          <div class="check-frame">
+            <span class="ret tl"></span><span class="ret tr"></span>
+            <span class="ret bl"></span><span class="ret br"></span>
+            <div class="panel-head">
+              <span>ADA Title II &middot; DOJ rule</span>
+              <span>WCAG 2.1 AA</span>
+            </div>
+            <div class="check-row">
+              <span class="check-name">Public entities serving 50,000 or more people</span>
+              <span class="check-state">From April 24, 2026</span>
+            </div>
+            <div class="check-row">
+              <span class="check-name">Public entities serving under 50,000 people, and special district governments</span>
+              <span class="check-state">From April 26, 2027</span>
+            </div>
+            <p class="panel-foot">Agencies routinely ask for VPAT/ACR evidence ahead of contract renewal and RFP submission windows.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="faq">
-      <div class="section-head">
-        <div class="section-eyebrow">Questions &amp; Answers</div>
-        <h2>ADA Title II accessibility: frequently asked questions</h2>
+    <!-- WHAT YOU RECEIVE -->
+    <section class="band band-alt" id="deliverables" aria-labelledby="receive-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="band-eyebrow">What you receive</div>
+          <h2 id="receive-heading">Clear answers you can <em>hand to anyone who asks.</em></h2>
+          <p class="band-lead">Written so your team can answer accessibility questions from agencies and residents calmly, on time, and with the findings written down.</p>
+        </div>
+        <div class="cards-3">
+          <article class="card glass">
+            <span class="ret tl"></span><span class="ret br"></span>
+            <span class="card-num">01</span>
+            <h3>A full check of your pages and PDFs</h3>
+            <p>An automated and manual WCAG 2.1 AA audit of your key web pages and core PDF documents, checked against the Level A and AA criteria.</p>
+          </article>
+          <article class="card glass">
+            <span class="ret tl"></span><span class="ret br"></span>
+            <span class="card-num">02</span>
+            <h3>A fix list in the right order</h3>
+            <p>A prioritised roadmap, ranked by severity, that separates the issues that block procurement from the quick fixes that take little effort.</p>
+          </article>
+          <article class="card glass">
+            <span class="ret tl"></span><span class="ret br"></span>
+            <span class="card-num">03</span>
+            <h3>A draft report and a short summary</h3>
+            <p>A draft VPAT/ACR pack (the accessibility conformance report agencies often ask for), prepared from the verified audit findings.</p>
+            <p>Plus a short executive summary of where you stand, laid out for state and municipal procurement officers.</p>
+          </article>
+        </div>
+        <p class="quiet-note">Everything arrives digitally by email as PDF, DOCX and a CSV list of issues.</p>
       </div>
-      <details>
-        <summary>What is included in the ADA Title II accessibility audit pack?</summary>
-        <p>The pack includes an automated and manual WCAG 2.1 AA audit of key web templates and core PDFs, a prioritised remediation roadmap, a draft VPAT/ACR pack, and an executive summary brief for procurement officers. The fixed fee is $1,290 USD and delivery takes 5 business days.</p>
-      </details>
-      <details>
-        <summary>When do the ADA Title II web accessibility deadlines apply?</summary>
-        <p>Under the US Department of Justice rule, public entities serving 50,000 or more people must meet WCAG 2.1 AA from April 24, 2026. Public entities serving under 50,000 people and special district governments must comply from April 26, 2027. Vendors are often asked for VPAT/ACR evidence before renewals.</p>
-      </details>
-      <details>
-        <summary>How does this help protect municipal renewals?</summary>
-        <p>Agencies routinely ask vendors for accessibility evidence ahead of contract renewal and RFP submission. A current audit, roadmap and draft VPAT/ACR pack let your team respond promptly and with documented evidence.</p>
-      </details>
-      <details>
-        <summary>How do I order or request a sample?</summary>
-        <p>Order securely online for $1,290 USD, or email accessibility@aestco.com with the word SNAPSHOT to request a short sample overview. We reply within 2 business days.</p>
-      </details>
     </section>
 
-    <section class="section">
-      <div class="section-head">
-        <div class="section-eyebrow">Policies &amp; Governance</div>
-        <h2>Delivery, refund &amp; privacy terms</h2>
-      </div>
-      <div class="grid-3">
-        <div class="card">
-          <h3>Digital Delivery</h3>
-          <p class="muted">All deliverables (PDF, DOCX, and CSV issue register) are delivered digitally via email within 5 business days of order confirmation and receipt of intake URLs/documents.</p>
+    <!-- HOW IT WORKS -->
+    <section class="band" aria-labelledby="steps-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="band-eyebrow">How it works</div>
+          <h2 id="steps-heading">Three simple steps, <em>and your team keeps working.</em></h2>
         </div>
-        <div class="card">
-          <h3>Refunds &amp; Revisions</h3>
-          <p class="muted">Full refund if cancelled before audit work has commenced. Includes one round of scoped factual revisions. Billing inquiries are answered within 2 business days via <a href="mailto:accessibility@aestco.com">accessibility@aestco.com</a>.</p>
-        </div>
-        <div class="card">
-          <h3>Privacy &amp; Human Review</h3>
-          <p class="muted">Client intake materials are processed strictly to perform the accessibility audit under GDPR (AVG) and are never shared with third parties. Automated scan findings are manually verified and human-reviewed prior to delivery.</p>
+        <div class="cards-3">
+          <article class="card glass">
+            <span class="ret tl"></span><span class="ret br"></span>
+            <span class="card-num">01 &middot; Order</span>
+            <h3>Send us your pages and documents</h3>
+            <p>Order securely online, then send the web addresses and PDF documents you want checked.</p>
+          </article>
+          <article class="card glass">
+            <span class="ret tl"></span><span class="ret br"></span>
+            <span class="card-num">02 &middot; We check</span>
+            <h3>Scanned, then checked by a person</h3>
+            <p>We test your key pages and core PDFs against WCAG 2.1 AA. Every automated finding is checked by hand before anything is written up.</p>
+          </article>
+          <article class="card glass">
+            <span class="ret tl"></span><span class="ret br"></span>
+            <span class="card-num">03 &middot; You receive</span>
+            <h3>Your pack, within 5 business days</h3>
+            <p>Within 5 business days of order confirmation and receipt of your pages and documents, the full pack arrives by email. One round of factual corrections is included.</p>
+          </article>
         </div>
       </div>
     </section>
-  </div>
-</main>
-<footer class="site-footer no-print">
-  <div class="wrap">
+
+    <!-- PRICING -->
+    <section class="band band-alt" id="pricing" aria-labelledby="pricing-heading">
+      <svg class="orbital-bg" style="left:-200px; bottom:-220px; width:620px; height:620px;" viewBox="0 0 600 600" fill="none" aria-hidden="true">
+        <circle cx="300" cy="300" r="250" stroke="rgba(247,227,183,0.14)" stroke-width="1" stroke-dasharray="3 11"/>
+        <ellipse cx="300" cy="300" rx="290" ry="110" transform="rotate(16 300 300)" stroke="rgba(226,242,255,0.12)" stroke-width="1"/>
+      </svg>
+      <div class="container">
+        <div class="section-head">
+          <div class="band-eyebrow">Price and order</div>
+          <h2 id="pricing-heading">One fixed price. <em>No surprises.</em></h2>
+        </div>
+        <div class="price-grid">
+          <div class="price-card glass">
+            <span class="ret tl"></span><span class="ret tr"></span><span class="ret bl"></span><span class="ret br"></span>
+            <div class="price-top">
+              <h3>ADA Title II accessibility audit pack</h3>
+              <div class="price-amount">$1,290<small>USD</small></div>
+            </div>
+            <ul class="price-list">
+              <li>Automated and manual WCAG 2.1 AA audit of key web pages and core PDFs</li>
+              <li>Prioritised fix list, ranked by severity</li>
+              <li>Draft VPAT/ACR pack</li>
+              <li>Short executive summary for procurement officers</li>
+              <li>Delivered by email within 5 business days</li>
+            </ul>
+            <div class="order-row">
+              <a class="order-btn" href="https://buy.stripe.com/dRm14n2j5dHQ0mX6B9co000">Order securely &middot; $1,290 USD</a>
+            </div>
+            <p class="sample-line">Would you like to see a sample first? Email <a href="mailto:hello@aestco.com?subject=SNAPSHOT">hello@aestco.com</a> with the word SNAPSHOT and we will send a short sample overview. We reply within 2 business days.</p>
+          </div>
+          <div class="price-card glass">
+            <span class="ret tl"></span><span class="ret br"></span>
+            <div class="side-block" style="margin-top:0">
+              <div class="turn-label">Delivery</div>
+              <p class="turn-text">Within 5 business days</p>
+              <p>All files (PDF, DOCX and a CSV list of issues) arrive by email within 5 business days of order confirmation and receipt of your web addresses and documents.</p>
+            </div>
+            <div class="side-block">
+              <div class="turn-label">Refunds and corrections</div>
+              <p>Full refund if you cancel before the audit work has started. One round of factual corrections is included. Billing questions are answered within 2 business days at <a href="mailto:hello@aestco.com">hello@aestco.com</a>.</p>
+            </div>
+            <div class="side-block">
+              <div class="turn-label">Privacy and human review</div>
+              <p>The materials you send are used only to carry out the accessibility audit, under GDPR (AVG), and are never shared with third parties. Automated scan findings are checked by hand and reviewed by a person before delivery.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="band" id="faq" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-head">
+          <div class="band-eyebrow">Questions and answers</div>
+          <h2 id="faq-heading">ADA Title II accessibility, <em>answered plainly.</em></h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>What is included in the ADA Title II accessibility audit pack?</summary>
+            <div class="faq-a"><p>You receive an automated and manual WCAG 2.1 AA audit of your key web pages and core PDFs, a prioritised list of what to fix, a draft VPAT/ACR pack, and a short summary written for procurement officers. The fixed fee is $1,290 USD and delivery takes 5 business days.</p></div>
+          </details>
+          <details>
+            <summary>When do the ADA Title II web accessibility deadlines apply?</summary>
+            <div class="faq-a"><p>Under the US Department of Justice rule, public entities serving 50,000 or more people must meet WCAG 2.1 AA from April 24, 2026. Public entities serving under 50,000 people and special district governments must comply from April 26, 2027. Vendors are often asked for VPAT/ACR evidence before renewals.</p></div>
+          </details>
+          <details>
+            <summary>How does this help when a renewal or RFP asks for accessibility evidence?</summary>
+            <div class="faq-a"><p>Agencies routinely ask for accessibility evidence ahead of contract renewal and RFP submission. A current audit, a prioritised fix list and a draft VPAT/ACR pack let your team answer promptly, with the findings written down.</p></div>
+          </details>
+          <details>
+            <summary>How do I order or request a sample?</summary>
+            <div class="faq-a"><p>Order securely online for $1,290 USD, or email hello@aestco.com with the word SNAPSHOT to request a short sample overview. We reply within 2 business days.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
     <div class="footer-grid">
       <div>
         <div class="footer-title">Aesthetic Coherence</div>
-        <p>Eenmanszaak · KvK 82087040 · VAT / BTW-id NL003639351B98 · Moordrecht, Netherlands.</p>
-        <p>Fixed-scope B2B services for established businesses.</p>
-        <p>Direct email desk — no lengthy sales calls: <a href="mailto:hello@aestco.com">hello@aestco.com</a> (reply within 2 business days).</p>
+        <p>Aesthetic Coherence | <a href="mailto:hello@aestco.com">hello@aestco.com</a> | KvK 82087040</p>
+        <p>Aesthetic Coherence · Eenmanszaak · KvK 82087040 · VAT / BTW-id NL003639351B98 · Moordrecht, Netherlands</p>
       </div>
-      <div>
-        <div class="footer-title">B2B Practices</div>
+      <nav aria-label="Footer navigation">
+        <div class="footer-title">Pages</div>
         <ul class="footer-links">
-          <li><a href="/">Overview</a></li>
-          <li><a href="/accessibility/">US ADA Title II Accessibility</a></li>
-          <li><a href="/tenders/">International Tender &amp; RFP Bid Packs</a></li>
-          <li><a href="/diagnostics/">Operational Bottleneck Diagnosis</a></li>
-          <li><a href="/matchmaking/">Cross-Industry Partner Matchmaking</a></li>
-          <li><a href="/call-xray/">14-Day Call Reality X-Ray &amp; Phone Systems</a></li>
+          <li><a href="../">Margin Signal</a></li>
+          <li><a href="../scorecard/">Free check</a></li>
+          <li><a href="../tenders/">Tenders</a></li>
+          <li><a href="./" aria-current="page">Accessibility</a></li>
+          <li><a href="../matchmaking/">Matchmaking</a></li>
         </ul>
-      </div>
-      <div>
-        <div class="footer-title">Privacy &amp; AI Governance</div>
+      </nav>
+      <div class="legal-small">
+        <div class="footer-title">Privacy</div>
         <p><strong>AVG / GDPR Privacy Notice:</strong> Client and inquiry data is used strictly to deliver ordered B2B services or requested proposals and is never sold or shared with third parties. Explicit opt-in consent is required prior to outreach.</p>
         <p><strong>EU AI Act Art. 50 Disclosure:</strong> Where assisted drafting, transcription or analysis is used in an engagement, this is disclosed and every deliverable is reviewed by a person before delivery. Scorecard results are calculated in your browser from the answers you provide.</p>
       </div>
     </div>
-    <div class="footer-bottom">
-      <span>&copy; 2026 Aesthetic Coherence · Moordrecht, Netherlands</span>
-      <span>Fixed-scope B2B delivery · Direct email desk · No third-party ad trackers</span>
-    </div>
-  </div>
-</footer>
+    <div class="footer-bottom">&copy; 2026 Aesthetic Coherence · Moordrecht, Netherlands</div>
+  </footer>
 
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script>
+    (function () {
+      if (location.hash === "#static" || navigator.webdriver) document.documentElement.classList.add("static");
+
+      var toggle = document.querySelector(".menu-toggle");
+      var nav = document.getElementById("site-nav");
+      if (toggle && nav) {
+        toggle.addEventListener("click", function () {
+          var open = nav.classList.toggle("open");
+          toggle.setAttribute("aria-expanded", open ? "true" : "false");
+        });
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape" && nav.classList.contains("open")) {
+            nav.classList.remove("open");
+            toggle.setAttribute("aria-expanded", "false");
+            toggle.focus();
+          }
+        });
+      }
+
+      var canvas = document.getElementById("particles");
+      var ctx = canvas.getContext("2d");
+      var w, h, dots;
+      function init() {
+        var dpr = Math.min(window.devicePixelRatio || 1, 2);
+        var rect = canvas.parentElement.getBoundingClientRect();
+        w = rect.width; h = rect.height;
+        canvas.width = w * dpr; canvas.height = h * dpr;
+        canvas.style.width = w + "px"; canvas.style.height = h + "px";
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        dots = [];
+        var count = w < 960 ? 40 : 88;
+        for (var i = 0; i < count; i++) {
+          var isIce = i % 3 === 0;
+          dots.push({
+            x: w < 960 ? Math.random() * w : w * (0.34 + Math.random() * 0.64),
+            y: Math.random() * h, r: 0.55 + Math.random() * 1.45,
+            vx: (Math.random() - 0.35) * 0.22, vy: (Math.random() - 0.55) * 0.16,
+            a: 0.18 + Math.random() * 0.50, c: isIce ? "226, 242, 255" : "247, 227, 183"
+          });
+        }
+      }
+      function draw() {
+        ctx.clearRect(0, 0, w, h);
+        for (var i = 0; i < dots.length; i++) {
+          var d = dots[i];
+          d.x += d.vx; d.y += d.vy;
+          if (d.y < -8) d.y = h + 8;
+          ctx.beginPath(); ctx.arc(d.x, d.y, d.r, 0, Math.PI * 2);
+          ctx.fillStyle = "rgba(" + d.c + ", " + d.a.toFixed(2) + ")";
+          ctx.fill();
+        }
+      }
+      init(); draw();
+      if (location.hash !== "#static" && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        (function loop() { draw(); requestAnimationFrame(loop); })();
+      }
+      window.addEventListener("resize", function () { init(); draw(); });
+
+      window.addEventListener("DOMContentLoaded", function () {
+        if (typeof gsap === "undefined" || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+        var tl = gsap.timeline({ defaults: { ease: "power3.out" } });
+        tl.fromTo(".backdrop", { scale: 1.05 }, { scale: 1.0, duration: 2.1 }, 0)
+          .from(".topbar", { y: -10, opacity: 0, duration: 0.85 }, 0.1)
+          .from(".hero-copy > *", { y: 20, opacity: 0, duration: 0.95, stagger: 0.12 }, 0.2)
+          .from(".holo-header", { opacity: 0, duration: 0.9 }, 0.35)
+          .from(".holo-node", { y: 16, opacity: 0, duration: 0.9, stagger: 0.14 }, 0.4)
+          .from(".holo-focal", { y: 22, opacity: 0, duration: 1.0 }, 0.55);
+        if (navigator.webdriver || location.hash === "#static") { tl.progress(1); return; }
+        gsap.to(".holo-focal", { y: -6, duration: 3.6, repeat: -1, yoyo: true, ease: "sine.inOut" });
+        gsap.to(".node-1", { y: 5, duration: 4.2, repeat: -1, yoyo: true, ease: "sine.inOut" });
+        gsap.to(".node-2", { y: -5, duration: 4.6, repeat: -1, yoyo: true, ease: "sine.inOut" });
+        window.addEventListener("pointermove", function (e) {
+          var dx = (e.clientX / window.innerWidth - 0.5) * 7;
+          var dy = (e.clientY / window.innerHeight - 0.5) * -4;
+          gsap.to(".holo-focal", { rotationY: -13 + dx, rotationX: 3 + dy, duration: 1.3, ease: "power2.out", overwrite: "auto" });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

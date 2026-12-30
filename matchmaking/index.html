@@ -1,27 +1,28 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cross-Industry Partner Matchmaking | Aesthetic Coherence</title>
-  <meta name="description" content="Discreet introductions to non-competing businesses serving your customers. Warm partner-referred demand without extra ad spend, and you approve every match.">
-  <link rel="canonical" href="https://aestco.com/matchmaking/">
-  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="en_GB">
-  <meta property="og:site_name" content="Aesthetic Coherence">
-  <meta property="og:title" content="Cross-Industry Partner Matchmaking | Aesthetic Coherence">
-  <meta property="og:description" content="Discreet introductions to non-competing businesses serving your customers. Warm partner-referred demand without extra ad spend, and you approve every match.">
-  <meta property="og:url" content="https://aestco.com/matchmaking/">
-  <meta property="og:image" content="https://aestco.com/matchmaking/assets/matchmaking-desktop.jpg">
-  <meta property="og:image:width" content="1280">
-  <meta property="og:image:height" content="720">
-  <meta property="og:image:alt" content="Two business owners, an interior designer and a furniture maker, smile as they shake hands across a table of fabric, stone and wood samples in a warm, busy studio.">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Cross-Industry Partner Matchmaking | Aesthetic Coherence">
-  <meta name="twitter:description" content="Discreet introductions to non-competing businesses serving your customers. Warm partner-referred demand without extra ad spend, and you approve every match.">
-  <meta name="twitter:image" content="https://aestco.com/matchmaking/assets/matchmaking-desktop.jpg">
-  <script type="application/ld+json">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Cross-Industry Partner Matchmaking | Aesthetic Coherence</title>
+<meta content="Discreet introductions to non-competing businesses serving your customers. Warm partner-referred demand without extra ad spend, and you approve every match." name="description"/>
+<link href="https://aestco.com/matchmaking/" rel="canonical"/>
+<meta content="index, follow, max-snippet:-1, max-image-preview:large" name="robots"/>
+<meta content="website" property="og:type"/>
+<meta content="en_GB" property="og:locale"/>
+<meta content="Aesthetic Coherence" property="og:site_name"/>
+<meta content="Cross-Industry Partner Matchmaking | Aesthetic Coherence" property="og:title"/>
+<meta content="Discreet introductions to non-competing businesses serving your customers. Warm partner-referred demand without extra ad spend, and you approve every match." property="og:description"/>
+<meta content="https://aestco.com/matchmaking/" property="og:url"/>
+<meta content="https://aestco.com/matchmaking/assets/matchmaking-desktop.jpg" property="og:image"/>
+<meta content="1280" property="og:image:width"/>
+<meta content="720" property="og:image:height"/>
+<meta content="Two business owners, an interior designer and a furniture maker, smile as they shake hands across a table of fabric, stone and wood samples in a warm, busy studio." property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Cross-Industry Partner Matchmaking | Aesthetic Coherence" name="twitter:title"/>
+<meta content="Discreet introductions to non-competing businesses serving your customers. Warm partner-referred demand without extra ad spend, and you approve every match." name="twitter:description"/>
+<meta content="https://aestco.com/matchmaking/assets/matchmaking-desktop.jpg" name="twitter:image"/>
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
@@ -120,7 +121,7 @@
   ]
 }
   </script>
-  <style>
+<style>
     :root {
       --navy: #050a16;
       --navy-mid: #091327;
@@ -751,6 +752,250 @@
       .promise-label { font-size: 18px; }
       .backdrop img { object-position: center top; }
     }
+  
+    /* === V4B: BRIGHTENED GLASS LOWER SECTIONS & HERO-TAG CONTRAST === */
+    :is(.band, .band-alt, .closing-band, .check-band, .faq-band, footer) {
+      position: relative;
+      overflow: hidden;
+      isolation: isolate;
+      background: #b9976d !important;
+      border-color: rgba(247, 227, 183, 0.30);
+      color: #100d09;
+    }
+    :is(.band, .band-alt, .closing-band, .check-band, .faq-band, footer) > :not(.band-bg):not(.orbital-bg) {
+      position: relative;
+      z-index: 2;
+    }
+    .band-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+      isolation: isolate;
+      background: #493927;
+      container-type: size;
+    }
+    .band-bg picture { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+    .band-bg picture img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      filter: sepia(0.14) saturate(1.10) brightness(1.22) contrast(0.94);
+      mix-blend-mode: screen;
+      object-view-box: inset(2% 2% 4% 2%);
+    }
+    .band-bg::after { content: none; display: none; }
+    .orbital-bg { opacity: 0.55; z-index: 1; }
+
+    .bg-s2 img { object-position: 35% 42%; transform: scale(1.04); }
+    .bg-s3 img { object-position: 10% 62%; transform: scale(1.06); }
+    .bg-s4 img { object-position: 90% 24%; transform: scale(1.04); }
+    .bg-s5 img { object-position: 55% 45%; transform: scale(1.02); }
+    .bg-s6 img { object-position: 25% 32%; transform: scale(1.05); }
+    .bg-ft img { object-position: 40% 70%; transform: scale(1.02); }
+
+    .ret { position: absolute; width: 11px; height: 11px; border-color: #ffe9b8; border-style: solid; pointer-events: none; }
+    .ret.tl { top: -5px; left: -5px; border-width: 1.5px 0 0 1.5px; }
+    .ret.tr { top: -5px; right: -5px; border-width: 1.5px 1.5px 0 0; }
+    .ret.bl { bottom: -5px; left: -5px; border-width: 0 0 1.5px 1.5px; }
+    .ret.br { bottom: -5px; right: -5px; border-width: 0 1.5px 1.5px 0; }
+
+    :is(.band, .band-alt, .closing-band, .check-band, .faq-band, footer) :is(
+      .glass-panel, .xray-frame, .check-frame, .steps-head, .section-head,
+      .step-card, .card, .price-card, .timing-note, .closing-inner,
+      .faq-list details, .faq-item, .check-shell, .report-glass-frame,
+      .footer-inner, .footer-legal, .footer-grid, .footer-extra, .footer-bottom,
+      .quiet-note-panel, .pricing-side-panel
+    ) {
+      position: relative;
+      background: linear-gradient(145deg, rgba(255, 247, 229, 0.72) 0%, rgba(255, 238, 207, 0.64) 55%, rgba(255, 248, 232, 0.70) 100%) !important;
+      -webkit-backdrop-filter: blur(3px) brightness(1.08) saturate(1.05);
+      backdrop-filter: blur(3px) brightness(1.08) saturate(1.05);
+      border: 1px solid rgba(255, 225, 160, 0.85) !important;
+      box-shadow: 0 16px 42px rgba(75, 47, 20, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.50);
+    }
+    .glass-panel { padding: 34px 36px 32px; }
+    .steps-head, .section-head { padding: 26px 32px; max-width: 720px; margin-bottom: 36px; }
+    .quiet-note-panel { padding: 18px 24px; margin-top: 24px; }
+    .pricing-side-panel { padding: 28px 30px; }
+    .footer-inner, .footer-legal, .footer-grid, .footer-extra, .footer-bottom { padding: 18px 24px; }
+    .footer-legal, .footer-extra, .footer-bottom { margin-top: 12px; }
+
+    :is(.band, .band-alt, .closing-band, .check-band, .faq-band, footer) .ret {
+      border-color: #ffe9b8;
+      filter: drop-shadow(0 0 1px rgba(116, 78, 25, 0.75));
+    }
+
+    body :is(.band, .band-alt, .closing-band, .check-band, .faq-band, footer) :is(h2, h3, h4, p, li, div, span, strong, a, summary, label, dt, dd, button, small):not(.ret) {
+      color: #100d09 !important;
+      text-shadow: none;
+    }
+    body :is(.band, .band-alt, .closing-band, .check-band, .faq-band, footer) :is(
+      h2 em, .band-eyebrow, .xray-head span, .panel-head span,
+      .signal-tag, .signal-tag.gold, .check-state, .step-num, .card-num,
+      .deliv-title, .turn-label, .footer-title, .price-amount, footer a, .timing-link
+    ) {
+      color: #382404 !important;
+      font-weight: 600;
+    }
+    body :is(.band, .band-alt, .closing-band, .check-band, .faq-band, footer) h2 em { font-weight: 500; }
+    body :is(.band, .band-alt, .closing-band, .check-band, .faq-band) .band-eyebrow::before {
+      background: linear-gradient(90deg, #6d4c1b, #a47b3b);
+    }
+    :is(.band, .band-alt, .closing-band, .check-band, .faq-band) :is(.xray-head, .panel-head, .deliv-block, .price-top, .check-row, .price-list li) {
+      border-color: rgba(92, 64, 25, 0.28) !important;
+    }
+    body :is(.band, .band-alt, .closing-band, .check-band, .faq-band) :is(.cta, .cta-secondary, .order-btn, .btn-primary-step, .btn-ghost) {
+      background: rgba(255, 246, 225, 0.78) !important;
+      border: 1px solid #6d4c1b !important;
+      color: #100d09 !important;
+      -webkit-backdrop-filter: blur(3px);
+      backdrop-filter: blur(3px);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.55), 0 4px 16px rgba(90,60,24,.12);
+    }
+    body :is(.band, .band-alt, .closing-band, .check-band, .faq-band) :is(.cta, .cta-secondary, .order-btn, .btn-primary-step, .btn-ghost):hover {
+      background: rgba(255, 246, 225, 0.94) !important;
+    }
+    .faq-list details summary::after { color: #382404 !important; }
+
+    /* Hero tag contrast: darker translucent glass, keeping gold hairlines */
+    .holo-layer .holo-node {
+      background:
+        linear-gradient(rgba(8, 16, 33, 0.72), rgba(8, 16, 33, 0.72)),
+        linear-gradient(135deg, rgba(226, 242, 255, 0.08) 0%, rgba(7, 14, 28, 0.28) 100%) !important;
+    }
+    .holo-layer .holo-focal, .holo-layer .holo-panel {
+      background:
+        linear-gradient(rgba(8, 16, 33, 0.64), rgba(8, 16, 33, 0.64)),
+        linear-gradient(135deg, rgba(247, 227, 183, 0.16) 0%, rgba(8, 16, 33, 0.42) 52%, rgba(8, 16, 33, 0.52) 100%) !important;
+    }
+    .holo-layer .holo-header > span {
+      background: linear-gradient(rgba(8, 16, 33, 0.84), rgba(8, 16, 33, 0.84)); padding: 3px 8px;
+      backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px);
+      box-shadow: 0 0 0 4px rgba(8, 16, 33, 0.76), 0 0 0 5px rgba(247, 227, 183, 0.24);
+    }
+    .hero-preview-card {
+      background: linear-gradient(145deg, rgba(8, 16, 33, 0.86) 0%, rgba(5, 10, 22, 0.90) 100%) !important;
+    }
+    .hero-preview-card .preview-sub {
+      color: rgba(250, 247, 242, 0.90) !important;
+    }
+    .hero-preview-card .preview-head span {
+      color: #f7e3b7 !important;
+    }
+    .lang-switch {
+      background: rgba(5, 10, 22, 0.82) !important;
+    }
+    .lang-switch a {
+      color: rgba(250, 247, 242, 0.88) !important;
+    }
+    .lang-switch .sep {
+      color: #f7e3b7 !important;
+    }
+    .topbar .top-nav a {
+      background: rgba(5, 10, 22, 0.76) !important;
+      padding: 5px 10px !important;
+      color: rgba(250, 247, 242, 0.92) !important;
+      text-shadow: none !important;
+    }
+    .topbar .top-nav a.active {
+      color: #f7e3b7 !important;
+    }
+    .topbar .brand-lockup {
+      background: rgba(5, 10, 22, 0.72) !important;
+      padding: 5px 10px !important;
+    }
+    .kicker {
+      background: rgba(5, 10, 22, 0.72);
+      padding: 4px 10px;
+      display: inline-block;
+    }
+    .faq-list details {
+      padding: 18px 22px !important;
+      background: linear-gradient(145deg, rgba(255, 247, 229, 0.80) 0%, rgba(255, 238, 207, 0.74) 55%, rgba(255, 248, 232, 0.78) 100%) !important;
+    }
+    .topbar .site-nav a, .topbar > a {
+      background: rgba(5, 10, 22, 0.78) !important;
+      padding: 5px 10px !important;
+      color: rgba(250, 247, 242, 0.94) !important;
+      text-shadow: none !important;
+    }
+    .topbar .site-nav a[aria-current="page"] {
+      color: #f7e3b7 !important;
+    }
+    .faq-a {
+      background: rgba(255, 248, 232, 0.94) !important;
+      padding: 14px 18px !important;
+    }
+    .faq-list details, .faq-band details {
+      background: rgba(255, 248, 232, 0.92) !important;
+      padding: 18px 22px !important;
+    }
+    .holo-header {
+      background: rgba(8, 16, 33, 0.90) !important;
+      padding: 7px 14px !important;
+      border: 1px solid rgba(235, 200, 132, 0.48) !important;
+      backdrop-filter: blur(8px) !important;
+      -webkit-backdrop-filter: blur(8px) !important;
+    }
+    .holo-header > span {
+      background: transparent !important;
+      border: none !important;
+      box-shadow: none !important;
+      padding: 0 !important;
+    }
+    .chip-btn {
+      background: rgba(255, 248, 234, 0.94) !important;
+      color: #100d09 !important;
+      border-color: rgba(140, 100, 30, 0.55) !important;
+    }
+    .chip-btn.is-active, .chip-btn[aria-pressed="true"] {
+      background: #100d09 !important;
+      color: #f7e3b7 !important;
+    }
+    .holo-top > span, .holo-head > span, .holo-bar > span, .holo-frame-head > span, .holo-title > span, .holo-stage-head > span, .hud-head > span, .holo-overlay header > span {
+      background: rgba(8, 16, 33, 0.86) !important;
+      padding: 3px 8px !important;
+      border: 1px solid rgba(235, 200, 132, 0.48) !important;
+    }
+    .holo-header > span {
+      background: rgba(8, 16, 33, 0.86) !important;
+      padding: 3px 8px !important;
+      border: 1px solid rgba(235, 200, 132, 0.48) !important;
+    }
+
+    @media (max-width: 960px) {
+      .band-bg { background-color: #35291c; }
+      .band-bg picture, .band-bg picture img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        transform: none;
+        object-view-box: inset(2% 10% 4% 10%);
+        object-position: 50% 35%;
+      }
+      .band-bg picture img {
+        filter: sepia(0.10) saturate(1.08) brightness(1.14) contrast(0.96);
+      }
+      .glass-panel { padding: 24px 20px 22px; }
+      .steps-head, .section-head { padding: 22px 20px; margin-bottom: 24px; }
+      .pricing-side-panel { padding: 22px 20px; }
+      .holo-layer .holo-focal, .holo-layer .holo-panel {
+        background:
+          linear-gradient(rgba(8, 16, 33, 0.68), rgba(8, 16, 33, 0.68)),
+          linear-gradient(135deg, rgba(247, 227, 183, 0.16) 0%, rgba(8, 16, 33, 0.42) 52%, rgba(8, 16, 33, 0.52) 100%) !important;
+      }
+    }
+
+    .topbar .top-nav a { background: rgba(5, 10, 22, 0.55); padding: 4px 8px; }
+    .vignette {
+      background: linear-gradient(90deg, rgba(5, 10, 22, 0.86) 0%, rgba(5, 10, 22, 0.68) 38%, rgba(5, 10, 22, 0.14) 64%, rgba(5, 10, 22, 0.20) 100%) !important;
+    }
+                  
+  
   </style>
 </head>
 <body>
@@ -760,10 +1005,9 @@
 <div class="backdrop">
 <picture>
 <source media="(max-width: 960px)" srcset="assets/matchmaking-mobile.jpg"/>
-<img alt="Two business owners, an interior designer and a furniture maker, smile as they shake hands across a wooden table covered with fabric swatches, stone and wood samples, in a warm, busy studio with other people working behind them." fetchpriority="high" height="720" src="assets/matchmaking-desktop.jpg" width="1280"/>
+<img alt="A warm sunlit studio workshop with timber beams, amber pendant lights, a wooden table covered with fabric swatches, stone and wood samples, ceramic coffee mugs, potted tropical plants, and a floating transparent holographic glass panel with a glowing golden ring." fetchpriority="high" height="720" src="assets/matchmaking-desktop.jpg" width="1280"/>
 </picture>
 </div>
-
 <header class="topbar">
 <a aria-label="Aesthetic Coherence, home" class="brand-lockup" href="../">
 <span class="wordmark">Aesthetic Coherence</span>
@@ -786,26 +1030,24 @@
 <div class="holo-focal"><span class="ret tl"></span><span class="ret tr"></span><span class="ret bl"></span><span class="ret br"></span><div class="focal-row"><span class="focal-title"><span class="pulse-dot"></span>Introduced only when you both say yes</span></div></div>
 </aside>
 <div class="hero-copy">
-
 <h1 id="hero-title">Your customers already trust you. <em>They trust the right partners too.</em></h1>
 <p class="subhead">We introduce established businesses to a small selection of non-competing businesses that serve the same customers, so new clients can come to you through someone they already trust.</p>
-<a class="cta" href="mailto:hello@aestco.com?subject=Match"><span>Reply &ldquo;Match&rdquo; to start</span><span aria-hidden="true" class="cta-arrow">→</span></a>
+<a class="cta" href="mailto:hello@aestco.com?subject=Match"><span>Reply “Match” to start</span><span aria-hidden="true" class="cta-arrow">→</span></a>
 </div>
 </section>
 <!-- BAND 2: THE REAL MOMENT -->
-<section aria-labelledby="moment-title" class="band">
+<section aria-labelledby="moment-title" class="band"><div aria-hidden="true" class="band-bg bg-s2"><picture><source media="(max-width: 960px)" srcset="assets/matchmaking-desktop.jpg"/><img alt="" src="assets/matchmaking-desktop.jpg"/></picture></div>
 <svg aria-hidden="true" class="orbital-bg" fill="none" style="right:-180px; top:-140px; width:640px; height:640px;" viewbox="0 0 600 600">
 <circle cx="300" cy="300" r="250" stroke="rgba(247,227,183,0.16)" stroke-dasharray="4 10" stroke-width="1"></circle>
 <ellipse cx="300" cy="300" rx="280" ry="110" stroke="rgba(226,242,255,0.14)" stroke-width="1" transform="rotate(-18 300 300)"></ellipse>
 </svg>
 <div class="container xray-grid">
-<div>
+<div class="glass-panel"><span class="ret br"></span><span class="ret bl"></span><span class="ret tr"></span><span class="ret tl"></span>
 <div class="band-eyebrow">02 · The real moment</div>
 <h2 id="moment-title">Some of the best new business <em>arrives through a trusted partner.</em></h2>
 <p class="band-lead">Think of the businesses your customers turn to just before or just after they come to you. They are good businesses, they serve the same people, and a kind word from them carries real weight. Yet most of the time, you have never met.</p>
 <p class="band-lead" style="margin-top: 16px; color: var(--ivory-65);">So the introduction that could have brought you a new client never happens. Not because anyone said no, but because nobody brought the two of you together.</p>
 </div>
-
 <div class="xray-perspective">
 <div class="xray-frame">
 <span class="ret tl"></span><span class="ret tr"></span>
@@ -833,12 +1075,12 @@
 </div>
 </section>
 <!-- BAND 3: WHAT YOU RECEIVE -->
-<section aria-labelledby="receive-title" class="band band-alt">
+<section aria-labelledby="receive-title" class="band band-alt"><div aria-hidden="true" class="band-bg bg-s3"><picture><source media="(max-width: 960px)" srcset="assets/matchmaking-desktop.jpg"/><img alt="" src="assets/matchmaking-desktop.jpg"/></picture></div>
 <div class="container">
-<div class="steps-head">
+<div class="steps-head"><span class="ret br"></span><span class="ret bl"></span><span class="ret tr"></span><span class="ret tl"></span>
 <div class="band-eyebrow">03 · What you receive</div>
 <h2 id="receive-title">A warm introduction, <em>on your terms.</em></h2>
-<p class="band-lead">Instead of cold networking, you receive a short, considered introduction to a complementary business whose customers are also yours.</p>
+<p class="band-lead">When another week fills up with client work and there is no time for networking, you receive a short, considered introduction to a complementary business whose customers are also yours.</p>
 </div>
 <div class="steps-grid">
 <article class="step-card">
@@ -860,19 +1102,20 @@
 <p>New clients who come to you through a partner they already trust, without extra ad spend.</p>
 </article>
 </div>
-<p class="quiet-note">Your client list is never shared, pooled or sold. Names are exchanged only after both businesses agree in writing.</p>
+<p class="quiet-note quiet-note-panel">Your client list is never shared, pooled or sold. Names are exchanged only after both businesses agree in writing.</p>
 </div>
 </section>
 <!-- BAND 4: HOW IT WORKS -->
-<section aria-labelledby="steps-title" class="band" id="how-it-works">
+<section aria-labelledby="steps-title" class="band" id="how-it-works"><div aria-hidden="true" class="band-bg bg-s4"><picture><source media="(max-width: 960px)" srcset="assets/matchmaking-desktop.jpg"/><img alt="" src="assets/matchmaking-desktop.jpg"/></picture></div>
 <svg aria-hidden="true" class="orbital-bg" fill="none" style="left:-220px; bottom:-200px; width:640px; height:640px;" viewbox="0 0 600 600">
 <circle cx="300" cy="300" r="250" stroke="rgba(247,227,183,0.16)" stroke-dasharray="4 10" stroke-width="1"></circle>
 <ellipse cx="300" cy="300" rx="280" ry="110" stroke="rgba(226,242,255,0.14)" stroke-width="1" transform="rotate(18 300 300)"></ellipse>
 </svg>
 <div class="container">
-<div class="steps-head">
+<div class="steps-head"><span class="ret br"></span><span class="ret bl"></span><span class="ret tr"></span><span class="ret tl"></span>
 <div class="band-eyebrow">04 · How it works</div>
-<h2 id="steps-title">Three simple steps, <em>and you decide at every one.</em></h2>
+<h2 id="how-heading">Three simple steps, <em>and you decide at every one.</em></h2>
+<p class="band-lead" style="max-width:none;">Finding the right partner on your own usually takes months of coffee meetings with no guarantee of fit.</p>
 </div>
 <div class="steps-grid">
 <article class="step-card">
@@ -897,23 +1140,23 @@
 </div>
 </section>
 <!-- BAND 5: NEXT STEP -->
-<section aria-labelledby="start-title" class="band closing-band" id="start">
-<svg class="orbital-bg" style="left:50%; top:50%; transform:translate(-50%,-50%); width:720px; height:720px;" viewBox="0 0 700 700" fill="none" aria-hidden="true">
-<circle cx="350" cy="350" r="290" stroke="rgba(247,227,183,0.14)" stroke-width="1" stroke-dasharray="3 11"/>
-<ellipse cx="350" cy="350" rx="320" ry="120" transform="rotate(14 350 350)" stroke="rgba(226,242,255,0.12)" stroke-width="1"/>
+<section aria-labelledby="start-title" class="band closing-band" id="start"><div aria-hidden="true" class="band-bg bg-s5"><picture><source media="(max-width: 960px)" srcset="assets/matchmaking-desktop.jpg"/><img alt="" src="assets/matchmaking-desktop.jpg"/></picture></div>
+<svg aria-hidden="true" class="orbital-bg" fill="none" style="left:50%; top:50%; transform:translate(-50%,-50%); width:720px; height:720px;" viewbox="0 0 700 700">
+<circle cx="350" cy="350" r="290" stroke="rgba(247,227,183,0.14)" stroke-dasharray="3 11" stroke-width="1"></circle>
+<ellipse cx="350" cy="350" rx="320" ry="120" stroke="rgba(226,242,255,0.12)" stroke-width="1" transform="rotate(14 350 350)"></ellipse>
 </svg>
-<div class="closing-inner">
+<div class="closing-inner"><span class="ret br"></span><span class="ret bl"></span><span class="ret tr"></span><span class="ret tl"></span>
 <div class="band-eyebrow">05 · Your next step</div>
-<p class="closing-promise">Email <a href="mailto:hello@aestco.com?subject=Match">hello@aestco.com</a> with the word &ldquo;Match&rdquo; and a few lines about what you offer and who your customers are. We reply within 2 business days.</p>
+<p class="closing-promise">Email <a href="mailto:hello@aestco.com?subject=Match">hello@aestco.com</a> with the word “Match” and a few lines about what you offer and who your customers are. We reply within 2 business days.</p>
 <h2 id="start-title">One short note. <em>Then you decide.</em></h2>
-<a class="cta" href="mailto:hello@aestco.com?subject=Match"><span>Reply &ldquo;Match&rdquo; to start</span><span aria-hidden="true" class="cta-arrow">→</span></a>
+<a class="cta" href="mailto:hello@aestco.com?subject=Match"><span>Reply “Match” to start</span><span aria-hidden="true" class="cta-arrow">→</span></a>
 <p class="closing-fine">No introduction happens without your written consent.</p>
 </div>
 </section>
 <!-- FAQ -->
-<section aria-labelledby="faq-title" class="band band-alt" id="faq">
+<section aria-labelledby="faq-title" class="band band-alt" id="faq"><div aria-hidden="true" class="band-bg bg-s6"><picture><source media="(max-width: 960px)" srcset="assets/matchmaking-desktop.jpg"/><img alt="" src="assets/matchmaking-desktop.jpg"/></picture></div>
 <div class="container">
-<div class="steps-head">
+<div class="steps-head"><span class="ret br"></span><span class="ret bl"></span><span class="ret tr"></span><span class="ret tl"></span>
 <div class="band-eyebrow">06 · Questions and answers</div>
 <h2 id="faq-title">Partner introductions: <em>frequently asked questions</em></h2>
 </div>
@@ -938,7 +1181,7 @@
 </div>
 </section>
 </main>
-<footer>
+<footer><div aria-hidden="true" class="band-bg bg-ft"><picture><source media="(max-width: 960px)" srcset="assets/matchmaking-desktop.jpg"/><img alt="" src="assets/matchmaking-desktop.jpg"/></picture></div>
 <div class="footer-inner">
 <span>Aesthetic Coherence | <a href="mailto:hello@aestco.com">hello@aestco.com</a> | KvK 82087040</span>
 <span>Aesthetic Coherence · Eenmanszaak · KvK 82087040 · VAT / BTW-id NL003639351B98 · Moordrecht, Netherlands</span>
@@ -957,9 +1200,8 @@
 <div class="legal-small"><p><strong>AVG / GDPR Privacy Notice:</strong> Client and inquiry data is used strictly to deliver ordered B2B services or requested proposals and is never sold or shared with third parties. Explicit opt-in consent is required prior to outreach.</p><p><strong>EU AI Act Art. 50 Disclosure:</strong> Where assisted drafting, transcription or analysis is used in an engagement, this is disclosed and every deliverable is reviewed by a person before delivery. Scorecard results are calculated in your browser from the answers you provide.</p></div>
 </div>
 </footer>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
-
-  <script>
+<script defer="" src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script>
     (function () {
       if (location.hash === "#static") {
         document.documentElement.classList.add("static");
@@ -981,7 +1223,7 @@
       });
     })();
   </script>
-  <script>
+<script>
     (function () {
       const canvas = document.getElementById("particles");
       const ctx = canvas.getContext("2d");
